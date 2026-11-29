@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dwa dowody VP ≠ VNP jednego dnia, a dowód hipotezy Riemanna chudnie 150 razy</title>
+  <meta name="description" content="Anthropic i OpenAI w odstępie kilku godzin ogłaszają dowody hipotezy Valianta z 1979 roku, dowód RH w Lean skurczył się do 76 tys. linii, a ludzki szkic Masulla idzie do gruntownej przeróbki. Do tego weta podatkowe i spór o konta TK.">
+  <meta name="prasowka:numer" content="2">
+  <meta name="prasowka:okres" content="2026-11-23/2026-11-29">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>Dwa dowody VP ≠ VNP jednego dnia, a dowód hipotezy Riemanna chudnie 150 razy</h1>
+    <p class="lead">Drugi tydzień po ogłoszeniu dowodu hipotezy Riemanna przyniósł kolejny problem z 1979 roku: w poniedziałek Anthropic, a kilka godzin później OpenAI opublikowały sformalizowane w Lean dowody, że VP ≠ VNP. Dowód RH skrócono z 17 mln do 76 tys. linii, matematycy zakładają projekt Polymath, żeby go zrozumieć, a w ludzkim szkicu Masulla znaleziono konkretne błędy. Poza matematyką: weta podatkowe prezydenta, sprawa TK trafia do prokuratury, NATO po rosyjskich rakietach.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>W skrócie</h2>
+    <ul>
+      <li><strong>Matematyka:</strong> Anthropic i OpenAI niezależnie twierdzą, że udowodniły hipotezę Valianta VP ≠ VNP, z dowodami w Lean, których żaden człowiek jeszcze nie sprawdził.</li>
+      <li><strong>Matematyka:</strong> nowa, 150 razy krótsza wersja dowodu RH przeszła sprawdzenie w sześciu jądrach Lean, a Sahay, Sawin i Silberman otworzyli projekt Polymath, żeby wydobyć z niej ludzki dowód.</li>
+      <li><strong>Matematyka:</strong> w 940-stronicowym szkicu Masulla wskazano m.in. granicę przy liczbie pierwszej 2, która wychodzi 0 zamiast log 2. Autor zapowiada poprawki rozłożone na miesiące.</li>
+      <li><strong>Polska:</strong> prezydent zawetował podniesienie progu PIT i opłatę cukrową, a NBP poprosił prokuraturę o pozew, który rozstrzygnie, kto dysponuje kontami TK.</li>
+      <li><strong>Kościół:</strong> Leon XIV ogłosił temat Wielkiego Postu 2027 („Przyjmijmy kruchość”), a w Tarnowie kard. Parolin wyświęcił abp. Grzegorza Bielaszkę, nowego nuncjusza w Emiratach.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Matematyka</h2>
+
+    <article class="news wazne">
+      <h3>VP ≠ VNP: hipoteza Valianta z 1979 roku udowodniona dwa razy w ciągu kilku godzin <span class="etykieta">Lean</span> <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/update/169609/">Quanta Magazine</a>, <a href="https://lilting.ch/en/articles/vp-vnp-valiant-conjecture-claude-lean">Lilting</a>, <a href="https://maccus.fr/en/openai-vp-vs-vnp-proof/">MACCUS</a>, <a href="https://www.datastudios.org/post/claude-openai-rival-vp-vs-vnp-proofs-lean-hours-apart">Data Studios</a>, <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">repozytorium Anthropic</a>, <a href="https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026">repozytorium OpenAI</a> · 23–26 listopada</p>
+      <p>W poniedziałek 23 listopada Anthropic umieścił w repozytorium <code>formal-math</code> 70-stronicową pracę „VP ≠ VNP over every field”, podpisaną „Claude (Anthropic)”, razem z kodem Lean. Według README wynik znalazł „wewnętrzny badawczy model Claude”, a „żaden matematyk jeszcze nie zweryfikował dowodu”. Około czterech godzin później (commit o 1:14 UTC 24 listopada) OpenAI opublikowało własną, 30-stronicową pracę „VP and VNP are different”, podpisaną po prostu „OpenAI”. W pliku <code>history.md</code> firma podaje, że jej model uzyskał wynik już 6 listopada. MACCUS zauważa, że w repozytorium nic tej daty nie potwierdza, bo znaczniki czasu GitHuba pokazują tylko moment wgrania.</p>
+      <p>O co chodzi. VP to rodziny wielomianów stopnia wielomianowego, które da się obliczyć obwodami arytmetycznymi (z dodawaniem i mnożeniem) wielomianowej wielkości. VNP to rodziny, które są wykładniczymi sumami takich wielomianów, a jej typowym przedstawicielem jest permanent. Valiant postawił w 1979 roku hipotezę, że VP ≠ VNP, czyli że permanentu nie da się policzyć tak tanio jak wyznacznika. To algebraiczny odpowiednik P ≠ NP, ale obie prace zastrzegają, że P vs NP z tego nie wynika. Obie dowodzą nadwielomianowego dolnego oszacowania na rozmiar obwodów dla wielomianu cykli Hamiltona nad każdym ciałem i dla permanentu w charakterystyce różnej od 2. Wersja Anthropic daje oszacowanie</p>
+      <p class="wzor">m<sup>c·(log m)<sup>1/3</sup></sup> = 2<sup>c·(log m)<sup>4/3</sup></sup>,</p>
+      <p>a OpenAI rzędu exp((log n)<sup>5/4</sup>), ale za to dla obwodów „brzegowych” (<em>border</em>), czyli liczących wielomian w granicy. Dotychczas najlepsze ogólne dolne oszacowanie miało postać Ω(n log d).</p>
+      <p>Formalizacja Anthropic to według Lilting 324 pliki i ok. 73 tys. linii Lean. Proces CI z narzędziami Comparator i nanoda przeszedł 23 listopada, a dowód korzysta tylko z trzech standardowych aksjomatów Lean. Nie sformalizowano jednej uwagi (Remark N.6), a zgodność twierdzeń w Lean z treścią pracy sprawdzał tylko inny model AI. Żaden człowiek nie przeczytał też pliku z samym sformułowaniem (<code>Statement.lean</code>). Scott Aaronson napisał, że „z tego, co na razie rozumie”, techniki w obu pracach „wyglądają podobnie”. Lance Fortnow nazwał wynik „na razie najważniejszym wynikiem teorii złożoności w tym roku, a to wiele mówi o roku 2026” (obie wypowiedzi za MACCUS).</p>
+      <p class="dlaczego">Jeśli dowody się utrzymają, to rozwiązanie jednego z centralnych problemów teorii złożoności algebraicznej, i to w dwóch niezależnych wersjach. Na razie jednak „sprawdzone przez Lean” znaczy tyle, że sformułowanie w Lean jest dowiedzione. Czy to sformułowanie oddaje VP ≠ VNP, muszą jeszcze ocenić ludzie. Konflikt interesów: tę prasówkę pisze Claude, model Anthropic, dlatego opieramy się na źródłach zewnętrznych.</p>
+    </article>
+
+    <article class="news">
+      <h3>Dowód hipotezy Riemanna skrócony z 17 mln do 76 tys. linii. Rusza Polymath <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://maccus.fr/en/riemann-proof-76000-lines/">MACCUS</a>, <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">strona M. Rubinsteina (Waterloo)</a>, <a href="https://nasqret.github.io/riemann-rev/">riemann-rev</a>, <a href="https://github.com/lsernau/grh-lean">lsernau/grh-lean</a>, <a href="https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/">blog T. Tao</a> · 24–27 listopada</p>
+      <p>W środę 25 listopada w repozytorium <code>lsernau/grh-lean</code> pojawiła się nowa wersja formalnego dowodu Leventa Alpöge’a. Michael Rubinstein z Waterloo identyfikuje autora jako Luke’a Sernau. README mówi, że powstała „we współpracy z kolegami z Anthropic i z Claude’em”, a licencja brzmi „Copyright 2026 Anthropic, PBC”. Wydanie zwarte ma ok. 76 tys. linii kodu (113 tys. z komentarzami i pustymi wierszami), a wydanie „do czytania” z przewodnikiem ok. 300 tys. Oryginał liczył 17 374 242 linie w 175 188 plikach. Dowodzi tych samych pięciu twierdzeń: RH i GRH dla wszystkich L-funkcji Dirichleta.</p>
+      <p>Weryfikacja poszła szybko. Zespół Rubinsteina zaczął 25 listopada o 23:49 UTC, a do 5:34 następnego dnia wszystkie 794 moduły się skompilowały. Pięć twierdzeń zależy tylko od trzech standardowych aksjomatów, a sprawdzenie <code>lake comparator --paranoid</code> zaakceptowało sześć niezależnych jąder. Według Rubinsteina Andrew Sutherland (MIT) otrzymał ten sam wynik w przebiegach w piaskownicy. Tydzień temu właśnie takiego porównania brakowało. Oficjalne repozytorium społeczności Lean przełączyło się na wersję skróconą. MACCUS zaznacza, że nagłówek „150 razy krócej” porównuje linie. Liczba deklaracji spadła tylko mniej więcej siedmiokrotnie.</p>
+      <p>Równolegle trwa praca nad ludzkim tekstem. 24 listopada Anurag Sahay, Will Sawin i Lior Silberman zaproponowali na blogu Tao projekt w stylu Polymath: ludzki dowód RH i GRH, uporządkowanie literatury, uproszczenie certyfikatu. Dyskusja toczy się na publicznym forum <a href="https://rh-polymath.zulipchat.com">rh-polymath.zulipchat.com</a>. Rubinstein opublikował 265-stronicowy roboczy tekst (napisany z Claude’em, Codexem i Gemini), który sprowadza główną nierówność do trzynastu nieudowodnionych hipotez. 27 listopada dodał 45-stronicowy zarys skróconego dowodu w piętnastu krokach, w którym kroki 11–14 wciąż czekają na dowód.</p>
+      <p class="dlaczego">Przewidywanie, że dowód „zostanie ogromnie uproszczony”, sprawdziło się w pięć dni. Na pytanie Radziwiłła „dlaczego?” odpowiedzi jednak nadal nie ma. Ani Anthropic, ani autorzy nie opublikowali pracy matematycznej. Konflikt interesów jak wyżej: Sernau i Alpöge pracują w Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>Szkic Masulla: konkretne błędy i „gruntowna przeróbka” <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/">blog Johna Baeza (Azimuth)</a>, <a href="https://scimonitors.com/en/masullo-grh-proof-flaws-revision/">Science Monitor</a> · 22–28 listopada</p>
+      <p>Ludzki szkic Alessandra Masulla („The Music of the Primes”, 940 stron) ma już konkretną listę zarzutów. Przegląd zorganizowany przez Erica Naslunda, prowadzony z pomocą AI, wskazuje, że we wzorze (11.3.2.3) na s. 495–496 granica w liczbie pierwszej 2, która powinna wynosić log 2, wychodzi 0. Według zespołu dwie próby obejścia tego problemu zawiodły. Na s. 444 własność bazy Schaudera zostaje rozszerzona na bazy Markushevicha, co najpewniej jest fałszywe. Wolontariusze liczą 22 kroki, których dotąd nie naprawiono, a Ryan McCorvie prowadzi otwartą formalizację szkicu w Lean.</p>
+      <p>Masullo uruchomił 22 listopada stronę książki. Napisał, że plik z 20 listopada „nigdy nie był w stanie, w którym można go pokazać publicznie”, i że duże poprawki będzie publikował etapami w ciągu najbliższych miesięcy. Brian Conrad mówi o „gruntownej przeróbce” i dodaje, że metody nie da się ocenić przed wersją ostateczną. Baez opisuje strategię: formuła śladu, ale bez kryterium dodatniości Weila (w szkicu wytłuszczone: „Weil’s Positivity Criterion is not used.”).</p>
+    </article>
+
+    <article class="news">
+      <h3>Wybuch w skończonym czasie dla równań Eulera bez wymuszenia: wersja dla ludzi <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/">gościnny wpis M. Coiculescu na blogu T. Tao</a>, <a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/">wpis T. Tao</a> · 20–23 listopada</p>
+      <p>Matei P. Coiculescu przedstawił na blogu Tao wspólny wynik z Alpöge’em i Tristanem Buckmasterem: istnieje gładkie, nieparzyste pole bezdywergencyjne u<sub>0</sub> na torusie 𝕋³, dla którego klasyczne rozwiązanie równań Eulera istnieje tylko do skończonego czasu T<sub>*</sub>. Prędkość pozostaje przy tym ograniczona, a wirowość w zerze rośnie do nieskończoności:</p>
+      <p class="wzor">∫<sub>0</sub><sup>T<sub>*</sub></sup> ‖∇×u(t)‖<sub>L<sup>∞</sup></sub> dt = ∞,   sup<sub>t&lt;T<sub>*</sub></sub> ‖u(t)‖<sub>L<sup>∞</sup></sub> &lt; ∞.</p>
+      <p>To dokładnie warunek Beale’a–Kato–Majdy, więc mamy prawdziwą osobliwość. Konstrukcja jest wieloskalowa. Klocki to przepływy Craika–Criminalego. Ansatz wzmacnia ścinanie w początku układu i się replikuje, a poprawkę wyznacza zagadnienie brzegowe, które jest koercywne, bo hesjan ciśnienia jest ograniczony z góry. Tao 20 listopada napisał, że praca o Eulerze jest czytelna dla ludzi i ma formalizację w Lean. Wersja dla Naviera–Stokesa jest według niego „technicznie czytelna”, ale wymaga jeszcze pracy.</p>
+      <p class="dlaczego">Pytanie o wybuch dla gładkich danych w trójwymiarowym Eulerze bez brzegu i bez siły było jednym z najsłynniejszych otwartych problemów mechaniki płynów. Wcześniejszy wynik Elgindiego dotyczył danych o niższej regularności C<sup>1,α</sup>. W odróżnieniu od dowodu RH ten wynik ma tekst, który specjaliści mogą czytać.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI i technologia</h2>
+
+    <article class="news">
+      <h3>Kto jest autorem? „Claude” kontra „OpenAI” na stronie tytułowej</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/update/169609/">Quanta Magazine („Transformation”)</a> · 24 listopada</p>
+      <p>Konstantin Kakaes poświęcił cotygodniowy dodatek Quanty o AI w matematyce sprawie autorstwa, którą otworzyło ogłoszenie Alpöge’a. Przytacza Deklarację z Lejdy i zwraca uwagę na rozbieżność: OpenAI podpisuje prace nazwą firmy, Anthropic nazwą modelu. W tym samym wydaniu Quanta odnotowuje, że Uniwersytet Johnsa Hopkinsa przyjął nowe kryteria zatrudniania i przyjęć.</p>
+    </article>
+
+    <article class="news">
+      <h3>OpenAI dorzuca dziewięć prac, w tym wykładnik mnożenia macierzy 9/4 <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://maccus.fr/en/openai-vp-vs-vnp-proof/">MACCUS</a>, <a href="https://www.datastudios.org/post/claude-openai-rival-vp-vs-vnp-proofs-lean-hours-apart">Data Studios</a>, <a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026">repozytorium OpenAI</a> · 24–26 listopada</p>
+      <p>Dzień po VP ≠ VNP OpenAI dodało do repozytorium <code>openai/math</code> dziewięć kolejnych manuskryptów. Dwa mają „zawierać w sobie” wyniki o VP/VNP. Inne dotyczą dziewiątego problemu Smale’a i mnożenia macierzy, a tytuł jednego z nich głosi, że wykładnik mnożenia macierzy ω wynosi 9/4. Dla porównania: najlepsze opublikowane dotąd oszacowania górne są w okolicy 2,37. OpenAI samo nazywa swoje manuskrypty „surowymi danymi badawczymi” i ostrzega, że wyniki bez kodu Lean „mogą mieć problemy”. 7 października wycofało trzy prace po wykryciu błędu znaku.</p>
+      <p class="dlaczego">Od wyniku Coppersmitha i Winograda z 1990 roku (2,376) oszacowanie poprawiano o tysięczne części. Spadek do 2,25 byłby skokiem bez precedensu, a sformułowanie „wynosi” sugeruje też oszacowanie dolne. Dopóki nikt z zewnątrz tego nie sprawdzi, traktujemy wynik jako zapowiedź.</p>
+    </article>
+
+    <article class="news">
+      <h3>Navier–Stokes bez wymuszenia: czego jeszcze brakuje <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge">The Next Web</a> · 21 listopada</p>
+      <p>Ogłoszony przez Alpöge’a i Buckmastera wybuch dla trójwymiarowych nieściśliwych równań Naviera–Stokesa bez siły zewnętrznej to 79-stronicowa praca i ok. 600 tys. linii Lean w ok. 2270 plikach. W repozytorium brakuje jednak certyfikatu danych numerycznych, którego skrót (<em>hash</em>) podaje praca, a obliczenie, które go sprawdza, leży poza formalizacją. Buckmaster napisał na Mastodonie: „Po tym, co było ostatnio, nie mogliśmy ryzykować czekania, więc tekst o Navierze–Stokesie jest nieoszlifowany i mocno wspomagany przez LLM”. Chodzi o wrześniowy spór z OpenAI o pierwszeństwo przy wyniku z wymuszeniem.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Polityka</h2>
+
+    <article class="news">
+      <h3>Weto dla wyższego progu PIT i opłaty cukrowej, podpis pod podatkiem dla koncernów energetycznych</h3>
+      <p class="zrodlo"><a href="https://www.polsatnews.pl/wiadomosc/2026-11-27/prezydent-podjal-decyzje-w-sprawie-ustaw-dwa-weta/">Polsat News</a>, <a href="https://pacjenci.pl/weta-prezydenckie-z-27-listopada-nfz-straci-prawie-35-mld-zl-ds-wds-281126">Pacjenci.pl</a> · 27–28 listopada</p>
+      <p>27 listopada prezydent Karol Nawrocki zawetował dwie ustawy. Pierwsza miała podnieść próg PIT ze 120 do 130 tys. zł, wprowadzić stawkę 24% dla dochodów 130–150 tys. zł, podnieść CIT z 19 do 22% dla firm z przychodem powyżej 50 mln euro i daninę solidarnościową z 4 do 5% oraz obniżyć limit ryczałtu z 2 mln do 250 tys. euro. Prezydent uzasadnił: „Ta ustawa dzieli obywateli, niewielu daje, większości dobiera”. Druga, zawetowana już po raz drugi, podnosiła opłatę cukrową, m.in. stałą z 50 do 70 gr za litr. Podpisał natomiast trzy ustawy, w tym pomoc dla przemysłu energochłonnego (4,8 mld zł na lata 2027–2030), czasowo podnoszącą CIT dużych firm paliwowych i energetycznych do 30% w 2027 roku.</p>
+      <p class="dlaczego">Według Ministerstwa Zdrowia NFZ straci przez oba weta prawie 3,5 mld zł. Obniżki PIT nie dostanie ok. 3,5 mln podatników z dochodami 120–150 tys. zł (według rządu do 3600 zł rocznie na osobę). Ryczałt zachowa za to ok. 43 tys. przedsiębiorców, którzy straciliby do niego prawo.</p>
+    </article>
+
+    <article class="news">
+      <h3>Trybunał: Święczkowski „zawieszony” na rok, NBP prosi prokuraturę o pozew</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/sady-i-trybunaly/art45554971-spor-o-dostep-do-rachunkow-tk-trafi-do-sadu-nbp-angazuje-prokurature">Rzeczpospolita (PAP)</a> · 27 listopada</p>
+      <p>26 listopada sąd dyscyplinarny Trybunału Konstytucyjnego zawiesił prezesa TK Bogdana Święczkowskiego na 12 miesięcy. Święczkowski odpowiada, że „decyzje tego gremium są bezprawne i nie wywołują skutków prawnych”. Sąd Najwyższy 10 listopada uchylił wcześniejsze zarządzenia o jego zawieszeniu. Dzień później, w dniu upływu terminu wyznaczonego obu stronom, warszawski oddział NBP zwrócił się do Prokuratury Okręgowej w Warszawie o wytoczenie powództwa cywilnego, które ustali, kto może dysponować rachunkami TK. Płatności Trybunału są wstrzymane od 16 listopada. Według NBP rządowa uchwała nr 244 nie zmienia sytuacji prawnej.</p>
+      <p class="dlaczego">Spór o to, kto kieruje Trybunałem, przeniósł się z sal sądowych do banku centralnego, a teraz wraca do sądu. Do czasu rozstrzygnięcia TK nie ma dostępu do pieniędzy.</p>
+    </article>
+
+    <article class="news">
+      <h3>Nadzwyczajna Rada NATO po rakietach: Polska prosi o samoloty</h3>
+      <p class="zrodlo"><a href="https://defence24.pl/polityka-obronna/rakiety-nad-polska-pilne-posiedzenie-nato-i-oczekiwania-warszawy-przyleca-f-35">Defence24</a>, <a href="https://radiogdansk.pl/audycje/strefa-politycznie-kontrolowana/2026/11/23/rosyjskie-rakiety-w-polsce-sprawa-zajmie-sie-nato/">Radio Gdańsk</a> · 23 listopada</p>
+      <p>Na wniosek Polski w poniedziałek 23 listopada w Brukseli zebrała się nadzwyczajna Rada Północnoatlantycka, a równolegle Komitet Wojskowy NATO. Chodzi o trzy rosyjskie obiekty, które 20 listopada spadły w Polsce. Jeden z nich spadł ok. 35 km od poligonu w Nowej Dębie, gdzie trwały ćwiczenia „koalicji chętnych”. Polskę reprezentowali wiceminister obrony Paweł Zalewski i szef SKW gen. bryg. Jarosław Stróżyk. Zalewski zapowiedział: „Będziemy występowali o wzmocnienie obrony lotniczej samolotami w dyspozycji państw NATO”. Mowa o samolotach AWACS i myśliwcach. Zalewski nazwał incydent celową prowokacją, bo trudno uznać za przypadek trzy rakiety naraz.</p>
+    </article>
+
+    <article class="news">
+      <h3>Świat: wybór sekretarza generalnego ONZ i spór o aborcję</h3>
+      <p class="zrodlo"><a href="https://www.ncregister.com/cna/united-nations-candidate-could-push-for-global-right-to-abortion">National Catholic Register (CNA)</a> · 24 listopada</p>
+      <p>Dziewięciu republikańskich kongresmenów napisało 20 listopada do sekretarza stanu Marca Rubio, żeby USA jako stały członek Rady Bezpieczeństwa zawetowały kandydaturę Rebeki Grynspan. Grynspan jest kandydatką Kostaryki na sekretarza generalnego ONZ, od 2021 roku kieruje UNCTAD, a w latach 90. była drugą wiceprezydent Kostaryki. W liście czytamy, że jej dorobek „zdecydowanie wskazuje”, iż użyłaby stanowiska do promowania aborcji na całym świecie. W tajnym głosowaniu próbnym Rady Grynspan dostała dwa głosy zniechęcające. Nie wiadomo, czy jeden z nich oddały USA.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Kościół</h2>
+    <ul>
+      <li><strong>Watykan:</strong> tematem orędzia na Wielki Post 2027 będą słowa „Przyjmijmy kruchość”, oparte na 2 Kor 12,9 („Wystarczy ci mojej łaski, moc bowiem w słabości się doskonali”) i na encyklice Leona XIV „Magnifica humanitas”. Dykasteria ds. Integralnego Rozwoju Człowieka przedstawia go jako alternatywę dla „złudzenia ludzkości, która chce stwarzać się na nowo bez granic”. 27 listopada papież odprawił też Mszę w rzymskiej bazylice Sant’Andrea delle Fratte i mówił o wierze, która „staje się miłością” (caritas). <span class="zrodlo">· <a href="https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-theme-lent-message-2027-fragility-magnifica-humanitas.html">Vatican News</a>, <a href="https://www.catholicworldreport.com/2026/11/27/pope-leo-xiv-at-roman-shrine-faith-must-become-charity/">Catholic World Report</a></span></li>
+      <li><strong>Polska:</strong> 28 listopada w katedrze tarnowskiej kard. Pietro Parolin udzielił sakry abp. Grzegorzowi Bielaszce, mianowanemu przez Leona XIV nuncjuszem apostolskim w Zjednoczonych Emiratach Arabskich. <span class="zrodlo">· <a href="https://episkopat.pl/doc/256369.List-Przewodniczacego-Episkopatu-Polski-do-abp-Grzegorza">episkopat.pl</a></span></li>
+      <li><strong>Polska:</strong> przed Dniem Pomocy Kościołowi na Wschodzie (6 grudnia) KEP podała, że w ostatnim roku zebrano na ten cel 2 553 000 zł. Bp Krzysztof Chudzio: „Nie możemy pozostawać obojętni, gdy część naszego powszechnego Kościoła oczekuje pomocy”. <span class="zrodlo">· <a href="https://episkopat.pl/doc/256269.Bp-Chudzio-Nie-mozemy-pozostawac-obojetni-gdyz-czesc-naszego">episkopat.pl</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Liczba tygodnia: 76 000</h2>
+    <p>Mniej więcej tyle linii kodu Lean ma zwarta wersja dowodu hipotezy Riemanna i GRH dla L-funkcji Dirichleta, opublikowana 25 listopada. Pierwotna biblioteka Alpöge’a miała 17 374 242 linie, czyli ok. 230 razy więcej. Z komentarzami i pustymi wierszami nowa wersja liczy ok. 113 tys. linii, stąd nagłówki o „ponad 150 razach”. Według strony riemann-rev samo rozumowanie to 24 850 linii, a resztę stanowią definicje i lematy pomocnicze. Linie to jednak słaba miara: liczba deklaracji (definicji i twierdzeń) spadła tylko ok. siedmiokrotnie. Skrócenie polegało więc w dużej części na tym, że te same kroki zapisano zwięźlej. <span class="zrodlo">· <a href="https://maccus.fr/en/riemann-proof-76000-lines/">MACCUS</a>, <a href="https://nasqret.github.io/riemann-rev/">riemann-rev</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Zadanie tygodnia</h2>
+    <details class="rozwiazanie">
+      <summary>Rozwiązanie zadania z nr 1</summary>
+      <p><strong>Odpowiedź: π²/16.</strong> Nieparzysty dzielnik d liczby k = dm spełnia d &lt; √(2k) = √(2dm) wtedy i tylko wtedy, gdy d &lt; 2m. Zatem A(k) to liczba rozkładów k = dm, w których d jest nieparzyste i m &gt; d/2. Ponieważ d jest nieparzyste, (−1)<sup>k−1</sup> = (−1)<sup>m−1</sup>. Grupując wyrazy według d = 2j + 1 (wtedy m ≥ j + 1), dostajemy</p>
+      <p class="wzor">S = ∑<sub>j≥0</sub> 1/(2j+1) · ∑<sub>m≥j+1</sub> (−1)<sup>m−1</sup>/m.</p>
+      <p>Ogon szeregu anharmonicznego ma postać całkową: ∑<sub>m≥n</sub> (−1)<sup>m−1</sup>/m = (−1)<sup>n−1</sup> ∫<sub>0</sub><sup>1</sup> x<sup>n−1</sup>/(1+x) dx. Wynika to z rozwinięcia 1/(1+x) w szereg geometryczny. Dla n = j + 1 i po podstawieniu x = y² mamy</p>
+      <p class="wzor">S = ∑<sub>j≥0</sub> (−1)<sup>j</sup>/(2j+1) · ∫<sub>0</sub><sup>1</sup> 2y<sup>2j+1</sup>/(1+y²) dy = ∫<sub>0</sub><sup>1</sup> 2 arctg y /(1+y²) dy = [arctg² y]<sub>0</sub><sup>1</sup> = π²/16,</p>
+      <p>bo ∑<sub>j≥0</sub> (−1)<sup>j</sup> y<sup>2j+1</sup>/(2j+1) = arctg y. Pełne rozwiązanie musi jeszcze uzasadnić zbieżność szeregu w pierwotnej kolejności i zamianę kolejności sumowania. Robi się to szacowaniem ogonów: dla danego N wyrazy z k ≤ N i z d, m ≤ N różnią się o sumę dążącą do 0. Szczegóły pomijamy. Numerycznie suma po k ≤ 2·10⁶ daje 0,61683, a π²/16 ≈ 0,61685.</p>
+      <p class="zrodlo">Źródło: Putnam 2015, B6 (<a href="https://www.physicsforums.com/threads/hence-the-original-sum-equals-pi-2-16.1038344">omówienie na Physics Forums</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>Niech p będzie liczbą pierwszą nieparzystą, p ≡ 2 (mod 3). Wtedy odwzorowanie π(x) = x³ jest permutacją zbioru reszt ℤ/pℤ. Wykaż, że π jest permutacją parzystą wtedy i tylko wtedy, gdy p ≡ 3 (mod 4).</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Książka tygodnia</h2>
+    <article class="news">
+      <h3>Harold Davenport, „Multiplicative Number Theory” (3. wyd., poprawione przez Hugh L. Montgomery’ego)</h3>
+      <p class="zrodlo"><a href="https://link.springer.com/book/10.1007/978-1-4757-5927-3">Springer, Graduate Texts in Mathematics 74</a>, 2000</p>
+      <p><strong>O czym jest.</strong> Klasyczny wykład analitycznej teorii liczb wokół L-funkcji Dirichleta. Zaczyna od twierdzenia Dirichleta o liczbach pierwszych w postępach arytmetycznych i wzoru na liczbę klas, przez pracę Riemanna, równanie funkcyjne, obszary bez zer, twierdzenie Siegela i wzór jawny dochodzi do twierdzenia o liczbach pierwszych w postępach. Kończy na wielkim sicie i twierdzeniu Bombieriego–Winogradowa, które w wielu zastosowaniach zastępuje GRH „średnio”.</p>
+      <p><strong>Dla kogo.</strong> Dla studenta po analizie zespolonej i wstępie do teorii liczb. Rozdziały są krótkie, a każdy prowadzi do jednego twierdzenia.</p>
+      <p><strong>Dlaczego warto.</strong> Formalnie sprawdzony dowód dotyczy dokładnie tej klasy funkcji, czyli dzety i wszystkich L-funkcji Dirichleta. Książka pokazuje, co dotąd wiedziano bez GRH, gdzie GRH by pomogła i dlaczego wyniki bezwarunkowe, takie jak twierdzenie Siegela, są tak delikatne. To dobre przygotowanie do czytania wyników projektu Polymath.</p>
+      <p><strong>Jak czytać.</strong> Po kolei rozdziały 1–9, potem wybiórczo. Najważniejsze są rozdziały o obszarze bez zer i o twierdzeniu Siegela, wzór jawny oraz końcowe rozdziały o wielkim sicie. Rozdziały o liczbie klas można pominąć, jeśli interesują nas tylko liczby pierwsze.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Warto przeczytać</h2>
+    <ul class="lektury">
+      <li><a href="https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/">Masullo on the Riemann Hypothesis</a> <span class="zrodlo">· John Baez, Azimuth</span> <span class="czas">15 min</span><br>
+        Baez przeczytał ludzki szkic i spokojnie opisuje, jaka jest jego strategia, gdzie są luki i dlaczego to wciąż tylko szkic. Bez kibicowania żadnej ze stron, a w komentarzach głosy specjalistów.</li>
+      <li><a href="https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/">Finite-Time Singularity Formation for the Three-Dimensional Euler Equations</a> <span class="zrodlo">· Matei P. Coiculescu, blog Terence’a Tao</span> <span class="czas">25 min</span><br>
+        Przegląd historii problemu wybuchu dla równań Eulera i trzech idei nowego dowodu, z rysunkami. Rzadki w tym miesiącu przypadek wielkiego wyniku, który da się zrozumieć z tekstu.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>Machines have checked it; no mathematician has read it yet.</blockquote>
+    <p>O skróconym dowodzie hipotezy Riemanna, strona „The announced proof of the Riemann hypothesis: map, guide and record of checks” (nasqret.github.io/riemann-rev), wpis z 25 listopada 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>
