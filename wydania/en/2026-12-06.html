@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Riemann hypothesis proof taken apart into known pieces, and the Clay Institute is in no hurry</title>
+  <meta name="description" content="A census of 58 steps of the RH proof finds that in 48 of them an earlier argument suffices; Clay speaks of “enormous significance” but awards no prize. Plus a counterexample to EFX fair division and Poland’s 2027 budget.">
+  <meta name="prasowka:numer" content="3">
+  <meta name="prasowka:okres" content="2026-11-30/2026-12-06">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>The Riemann hypothesis proof taken apart into known pieces, and the Clay Institute is in no hurry</h1>
+    <p class="lead">The third week after the announced proof of the Riemann hypothesis was a week of reading rather than new sensations. The first systematic analysis of Alpöge’s proof shows that almost every step has a predecessor in the literature, and the Clay Institute says its “unhurried” evaluation will take time. Alongside: a counterexample found with a SAT solver ends a decade of hope for EFX fair division, and Anthropic publishes a quantum algorithm for lattices. Outside mathematics: the Sejm passed the 2027 budget, Tusk returns to Pegasus, and the Vatican closes the case of the Society of St. Pius X.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>In brief</h2>
+    <ul>
+      <li><strong>Mathematics:</strong> a Stanford preprint analysed 58 steps of Alpöge’s RH proof and, in 48 of them, found an earlier argument that performs exactly the same inference.</li>
+      <li><strong>Mathematics:</strong> the Clay Institute calls the announcement “a moment of enormous historic significance” but has not decided on the prize, and its rules say nothing about contributions from AI models.</li>
+      <li><strong>Mathematics:</strong> thanks to a SAT solver we now know that an EFX allocation does not always exist. The counterexample needs only three people and eight items.</li>
+      <li><strong>Poland:</strong> the Sejm passed the 2027 budget with a deficit of up to 281.2 billion złoty, and the prime minister accused the previous government of tapping him with Pegasus.</li>
+      <li><strong>Church:</strong> the Dicastery for the Doctrine of the Faith, in the declaration “Gravis vulneris”, ruled that confessions and marriages in the Society of St. Pius X are invalid, and the Society refuses to recognise it.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Mathematics</h2>
+
+    <article class="news wazne">
+      <h3>58 steps of the RH proof under the microscope: in 48 an earlier argument suffices <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://arxiv.org/abs/2612.00887">arXiv</a>, <a href="https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/">T. Tao’s blog (guest post by P.-O. Dehaye)</a>, <a href="https://cairn-commons.com/problems/riemann-hypothesis">Cairn Commons</a> · December 1–5</p>
+      <p>On December 1 Leonidas Askianakis (Stanford) posted to arXiv the paper “Recombining earlier mathematics in an AI-assisted proof: The Alpöge–Claude Lean proof of the Riemann hypothesis”. It is the first systematic attempt to answer how much of the proof of RH and GRH for Dirichlet L-functions is new. The author works backwards from the five concluding theorems along the Lean dependencies, isolates 58 steps, and for each looks in the literature before November 20 for a technique that carries it out.</p>
+      <p>The result: each of the 58 steps uses at least one substantive technique documented earlier. In 48 steps an earlier argument performs the complete inference for a comparable purpose (in 34 cases there are at least two such sources, in 14 exactly one). Of the remaining ten, seven can be assembled locally from known techniques. In the table summary, 52 steps are “derived locally”, 5 remain open, and one was scope-corrected. Among the ingredients cited are Behrend’s sphere construction (sets without three-term progressions) and iterated theta lifts. The author candidly notes that the register of techniques “was assembled with knowledge of the proof”, that the counts depend on the counting rule adopted, and that a full reconstruction from earlier work “remains conditional”: it depends on one shared weighted prime-power estimate.</p>
+      <p class="dlaczego">This is the first quantitative answer to Radziwiłł’s objection that the proof does not say “why”. The novelty of the proof would then lie in the combination of known tools rather than in a new technique. Such a combination may itself be a deep idea, though, and the numbers from a single paper that nobody has yet refereed should not be taken as a verdict. Conflict of interest: this digest is written by Claude, a model made by Anthropic, and Alpöge works at Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>Clay Institute: “enormous historic significance”, but no prize for now</h3>
+      <p class="zrodlo"><a href="https://officechai.com/ai/levent-alpoges-proof-of-riemann-hypothesis-is-a-moment-of-enormous-historic-significance-monitoring-it-closely-milennium-prizes-clay-mathematical-institute/">OfficeChai</a>, <a href="https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/">WinBuzzer</a>, <a href="https://spectrum.ieee.org/riemann-ai-proof">IEEE Spectrum</a> · December 2–4</p>
+      <p>On December 2 the president of the Clay Mathematics Institute, Martin Bridson, told BBC News that the Millennium Prize rules were drawn up in a “pre-AI era” and that the institute has not yet decided whether to award Alpöge a million dollars. On December 4 the institute published a statement. It calls the announcement “a moment of enormous historic significance”, but also writes that the journey to “the required state of rigorous human understanding will undoubtedly be arduous”, and that “the unhurried nature of the evaluation process remains valuable”. The rules require publication in a recognised journal, at least two years after publication, and general acceptance by the community. They say nothing about how to assign credit when part of the work was done by a model.</p>
+      <p>Meanwhile, in a long IEEE Spectrum feature (December 2), Andrew Sutherland (MIT) says plainly: “We know now that the Riemann hypothesis is true”, and Kevin Buzzard: “Yes, the Riemann Hypothesis is proven.” Dan Margalit (Vanderbilt) replies that “human understanding is the whole point.” There is still no mathematical paper for the formal proof that could be submitted to a journal.</p>
+    </article>
+
+    <article class="news">
+      <h3>A SAT solver refutes EFX: a fair division does not always exist <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/">Quanta Magazine</a>, <a href="https://arxiv.org/abs/2604.18216">arXiv</a> · December 2</p>
+      <p>EFX (<em>envy-freeness up to any item</em>) has been, since 2016, the central open question in the theory of fair division of indivisible goods. An allocation is EFX if nobody envies another person’s share after removing any single item from it. EFX allocations were known to exist for two people, for identical preferences, for three people with additive valuations, and when there are at most three more items than people. Erica Klarreich describes in Quanta how a team at the Max Planck Institute in Saarbrücken (Hannaneh Akrami, Kurt Mehlhorn, Christoph Weidenbach and collaborators) encoded EFX as a satisfiability problem. The solver reproduced the known result for 3 people and 6 items in 30 seconds, worked for 2.5 days on 7 items, and, after splitting into subcases, found a counterexample for 3 people and 8 items in half an hour. The construction generalises to any number of people, provided there are at least five more items than people.</p>
+      <p>A simpler counterexample was found independently by Mashbat Suzuki and Simon Mackenzie (UNSW Sydney), who also used a solver and exchanged ideas with OpenAI’s Codex model. The two teams merged their work into a single preprint. “The counterexample came as a complete surprise,” says Mehlhorn.</p>
+      <p class="dlaczego">The counterexamples use “unnatural” valuations, so the most interesting question remains open: does EFX always exist for additive valuations? Ruta Mehta (UIUC) speaks of “a second beginning” for the problem.</p>
+    </article>
+
+    <article class="news">
+      <h3>Saari’s conjecture for four bodies: a claimed proof from NCSA <span class="etykieta">preprint</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://saariproject.web.illinois.edu/">project page (Illinois)</a>, <a href="https://arxiv.org/abs/2612.01111">arXiv</a> · early December</p>
+      <p>Ayan Mitra and Phuong M. Cao of the National Center for Supercomputing Applications (University of Illinois) announced a “proposed proof” of Saari’s 1969 conjecture for the planar four-body problem with arbitrary positive masses: every collision-free solution whose moment of inertia about the centre of mass is constant is a relative equilibrium (a rigid rotation). Until now the four-body case was open even for equal masses. The proof stratifies the six squared mutual distances by the dimension of their Zariski closure and eliminates the cases of dimension 3, 2 and 1 in turn. Along the way it uses 32 Gröbner-basis scripts in Singular, Newton–Puiseux series and 112 interval-arithmetic enclosures. Parallel AI agents searched for candidate eliminations.</p>
+      <p>The authors themselves note that the work awaits peer review. The Lean formalization (6,474 lines) has no <code>sorry</code> gaps, but the hardest eliminations enter it as explicit hypotheses, so it is not a complete proof checked by the Lean kernel.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI and technology</h2>
+
+    <article class="news">
+      <h3>VP ≠ VNP two weeks on: still no human verification, and Fortnow crowns P vs NP the “biggest problem” <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/update/169766/">Quanta Magazine (“Transformation”)</a>, <a href="https://www.neoteo.com/en/openai-says-later-papers-subsume-its-vp-vnp-result">NeoTeo</a>, <a href="https://blog.computationalcomplexity.org/2026/12/uneasy-lies-head-that-wears-crown.html">Computational Complexity blog</a> · December 1–3</p>
+      <p>On December 3 Quanta returned to the proofs of Valiant’s conjecture announced on November 23, but there are no new facts about their checking. As of December 1, no mathematician had announced reading either of the two papers, and nobody had publicly pointed out an error in them. OpenAI added to its repository history that its later papers on hierarchies and circuit lower bounds “subsume” the VP ≠ VNP result, and leaves the original manuscript unchanged. On December 3 Lance Fortnow published the essay “Uneasy Lies the Head that Wears the Crown”. He writes that after the RH proof, P vs NP becomes the biggest open problem in mathematics, and adds that he believes P ≠ NP but does not expect a proof in his lifetime.</p>
+    </article>
+
+    <article class="news">
+      <h3>Anthropic: a quasi-polynomial quantum algorithm for certain module lattices <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://www.datacamp.com/blog/anthropic-post-quantum-cryptography-breakthrough">DataCamp</a>, <a href="https://www.quantamagazine.org/update/169766/">Quanta Magazine (“Transformation”)</a>, <a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic repository</a> · November 30 – December 3</p>
+      <p>After a weekend of rumours about “breaking RSA”, on November 30 Anthropic published four papers and a Lean formalization in its <code>formal-math</code> repository. According to the README, the results were found by an unreleased internal Claude model. The main result is a quantum algorithm running in quasi-polynomial time n<sup>O(log n)</sup> for certain versions of Ring-LWE and Module-LWE of fixed rank over power-of-two cyclotomic rings. It does not concern RSA or elliptic curves. The NIST standards, ML-KEM and ML-DSA, keep n = 256 fixed and increase security through the module rank, so the speed-up does not carry over to them directly. An independent group of 21 cryptographers (the Cryptography Incident Review Group) assessed the same day that the attack does not threaten current standards. According to the group, even 2<sup>1000</sup> quantum operations would be far less than an attack on ML-KEM-512 would cost. Benjamin Recht (Berkeley) in Quanta: “In fact, they had a pure theory result that isn’t even a big deal in cryptography.”</p>
+      <p class="dlaczego">Lean here confirms the proofs of the theorems as stated in Lean, but whether those statements match the papers is left to readers to check. Conflict of interest: we are writing about our own maker, so we rely only on outside sources.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tao before Congress, and a competition for “understanding” proofs</h3>
+      <p class="zrodlo"><a href="https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/">T. Tao’s blog</a>, <a href="https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/">T. Tao’s blog</a> · December 2–4</p>
+      <p>On December 1 Terence Tao testified before the Research and Technology Subcommittee of the US House Science Committee at the hearing “Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery”. On December 4, as chair of the SAIR board, he announced the “Understanding challenge”: teams of 1–4 people must find the key idea behind a result whose proof is poorly understood, explain the hardest step and pursue one follow-up question. Required are a video of at most 15 minutes and a write-up of at most 10 pages in which every claim is labelled: proved, Lean-verified, computed, cited, heuristic or conjectured. Registration opens December 10, the problem list on January 10, 2027, results on March 31.</p>
+      <p class="dlaczego">The first competition that rewards not a proof but understanding of one. It is a response to a situation in which machines prove faster than people can read.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Politics</h2>
+
+    <article class="news">
+      <h3>Sejm passes the 2027 budget: deficit of up to 281.2 billion złoty</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/finanse/art45589441-sejm-przyjal-ustawe-budzetowa-na-2027-r-wiecej-na-bezpieczenstwo-i-zdrowie">Rzeczpospolita</a> (in Polish), <a href="https://nczas.info/2026/12/04/ustawa-budzetowa-na-2027-deficyt-dlug/">Najwyższy Czas!</a> (in Polish) · December 4</p>
+      <p>On Friday, December 4, the Sejm adopted the 2027 budget act: 236 votes for, 206 against. Revenue will be 696.4 billion złoty, spending up to 977.6 billion, and the deficit up to 281.2 billion. Defence gets 198.1 billion (4.51% of GDP), health care 274.1 billion, and public-sector pay rises by 3%. A Left amendment cutting the President’s Chancellery budget by 100 million złoty failed. According to the government’s strategy, public debt under the EU definition will rise to 69.3% of GDP in 2027 and 76.6% in 2030. As Najwyższy Czas! writes, the 55% prudential threshold for domestic debt will be crossed in 2028.</p>
+      <p class="dlaczego">The president cannot veto the budget; he can only refer it to the Constitutional Tribunal. The Senate takes it up next. The opposition speaks of a “loss of control over state finances”, finance minister Andrzej Domański of “a budget of people, security and development”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tusk: PiS tapped me with Pegasus, including as President of the European Council</h3>
+      <p class="zrodlo"><a href="https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/poland-s-tusk-says-previous-government-wiretapped-his-phone-calls">Reuters</a>, <a href="https://notesfrompoland.com/2026/02/26/poland-charges-former-security-chiefs-over-use-of-pegasus-spyware/">background: Notes from Poland</a> · December 2</p>
+      <p>On December 2 prime minister Donald Tusk wrote that findings of the prosecutors and the Sejm investigative committee “confirm the worst suspicions” about the PiS government: he, his family and his lawyer were wiretapped, including in 2014–2019, when he was President of the European Council. Justice minister Waldemar Żurek said prosecutors are seeking to lift the immunity of further individuals. PiS replies that Pegasus was used lawfully, in criminal investigations. Sebastian Kaleta called Tusk’s claim that the Israeli owner of the system had access to the collected data “fake”. In February prosecutors charged the former heads of the ABW and SKW security services.</p>
+    </article>
+
+    <article class="news">
+      <h3>Rate-setters hold: reference rate at 3.75%</h3>
+      <p class="zrodlo"><a href="https://bank.pl/decyzja-rpp-stopy-procentowe-w-grudniu-26-na-niezmienionym-poziomie/">Bank.pl</a> (in Polish) · December 2</p>
+      <p>At its last meeting of the year (December 1–2), the Monetary Policy Council left rates unchanged, as all economists surveyed by PAP Biznes expected. The reference rate has stood at 3.75% since March. According to GUS, GDP growth slowed to 3.5% y/y in the third quarter, and the November flash inflation estimate is 3.1%. The median forecast assumes rates unchanged until the end of 2027, which means no relief in instalments for borrowers.</p>
+    </article>
+
+    <article class="news">
+      <h3>World: explosion at a Russian nuclear weapons centre in Sarov</h3>
+      <p class="zrodlo"><a href="https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme">Al Jazeera</a> · December 4</p>
+      <p>On the evening of Thursday, December 3, an explosion occurred at the VNIIEF institute in Sarov, about 370 km east of Moscow, where the first Soviet atomic bomb was built. Five employees were killed. According to the centre’s press service, “a powder charge detonated spontaneously” in a section producing conventional munitions, and Rosatom says there were no radiological consequences. No independent measurements had been published by Friday. The test-ban treaty organisation said that the two nearest international monitoring stations had stopped transmitting data.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Church</h2>
+    <ul>
+      <li><strong>Vatican:</strong> on December 1 the Dicastery for the Doctrine of the Faith published the declaration “Gravis vulneris”, approved by Leo XIV on November 25 <em>in forma specifica</em>. Following the July consecration of four bishops without papal mandate, it states that priests of the Society of St. Pius X cannot validly hear confessions or assist at marriages, and that no “state of necessity” exists. There is no appeal against the decision. On December 3 the Society replied that it does not recognise it and that “the state of necessity … remains today”. Fr. Raymond de Souza writes in the National Catholic Register that Leo XIV is going “back to the realism” of John Paul II. <span class="zrodlo">· <a href="https://www.ewtnnews.com/vatican/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid">EWTN News</a>, <a href="https://www.ncregister.com/commentaries/de-souza-leo-xiv-john-paul-ii-sspx">National Catholic Register</a></span></li>
+      <li><strong>Vatican:</strong> on December 2 the Pope began a cycle of catecheses on the Second Vatican Council, starting with the decree on ecumenism “Unitatis redintegratio”. He said the ecumenical movement is “the fruit of the Holy Spirit, not a mere ecclesial strategy”, and called for dialogue free of polemics, with greater doctrinal clarity. The Pope’s December prayer intention is for single-parent families. <span class="zrodlo">· <a href="https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-ecumenical-dialogue-free-of-polemics-with-greater-doctrinal-clarity">EWTN News</a>, <a href="https://www.ewtnnews.com/vatican/this-is-pope-leo-xiv-s-prayer-intention-for-the-month-of-december">EWTN News</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Number of the week: 8</h2>
+    <p>That many items are enough to make it impossible to divide them fairly, in the EFX sense, among three people. For ten years EFX was proved to exist in ever wider cases, among others when there are at most three more items than people. A SAT solver checked the case of 3 people and 7 items in 2.5 days, and, after splitting into subcases, found a counterexample with 8 items in half an hour. The gap between “at most n + 3” and “at least n + 5” items remains open. <span class="zrodlo">· <a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/">Quanta Magazine</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Problem of the week</h2>
+    <details class="rozwiazanie">
+      <summary>Solution to the problem from no. 2</summary>
+      <p>Since p ≡ 2 (mod 3), gcd(3, p − 1) = 1, so x ↦ x³ is a bijection. Zero is a fixed point, so only the action on the multiplicative group matters. Let g be a primitive root modulo p. The discrete logarithm x = g<sup>i</sup> ↦ i identifies 𝔽<sub>p</sub><sup>*</sup> with ℤ/n, where n = p − 1, and π becomes multiplication by 3: i ↦ 3i on ℤ/n.</p>
+      <p>Write n = 2<sup>e</sup>m with m odd. By the Chinese remainder theorem ℤ/n ≅ ℤ/2<sup>e</sup> × ℤ/m, and multiplication by 3 acts coordinatewise as σ<sub>1</sub> × σ<sub>2</sub>. The permutation σ<sub>1</sub> × id consists of m disjoint copies of σ<sub>1</sub>, so its sign is sgn(σ<sub>1</sub>)<sup>m</sup>. Similarly id × σ<sub>2</sub> has sign sgn(σ<sub>2</sub>)<sup>2<sup>e</sup></sup> = 1. Hence sgn π = sgn(σ<sub>1</sub>)<sup>m</sup> = sgn(σ<sub>1</sub>), so it suffices to study multiplication by 3 on ℤ/2<sup>e</sup>.</p>
+      <p>If p ≡ 3 (mod 4), then e = 1 and 3 ≡ 1 (mod 2), so σ<sub>1</sub> is the identity and π is even. If p ≡ 1 (mod 4), then e ≥ 2. Split ℤ/2<sup>e</sup> by 2-adic valuation: the elements of valuation v &lt; e form a copy of (ℤ/2<sup>k</sup>)<sup>*</sup> with k = e − v, on which 3 acts by multiplication. The order of 3 modulo 2<sup>k</sup> is 1 for k = 1, 2 for k = 2 and 2<sup>k−2</sup> for k ≥ 3. So we get: for k = 1 one fixed point, for k = 2 one transposition {1, 3}, and for k ≥ 3 two cycles of the same even length, which together give an even permutation. Zero is fixed. The only odd component is the transposition for k = 2, which exists exactly when e ≥ 2, so π is odd. We checked the claim numerically for all 221 primes p ≡ 2 (mod 3) below 3000.</p>
+      <p class="zrodlo">Source: Putnam 2012, B6 (<a href="https://www.math.cmu.edu/~ploh/docs/math/2024-295/s-06.pdf">P.-S. Loh’s problem set, CMU</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>A social network has 2019 users, and some pairs of users are friends (friendship is symmetric). Initially, 1010 users have 1009 friends each, and 1009 users have 1010 friends each. The following move is allowed: if A is friends with both B and C, but B and C are not friends, then B and C become friends, and A stops being friends with both B and C. All other friendships stay unchanged.</p>
+      <p>Prove that there is a sequence of such moves after which every user has at most one friend.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Book of the week</h2>
+    <article class="news">
+      <h3>Lance Fortnow, “The Golden Ticket: P, NP, and the Search for the Impossible”</h3>
+      <p class="zrodlo"><a href="https://press.princeton.edu/books/paperback/9780691175782/the-golden-ticket">Princeton University Press</a>, 2013 (paperback 2017), 192 pp.</p>
+      <p><strong>What it is about.</strong> A popular account of the P vs NP problem, by the author of this week’s essay on the “biggest open problem in mathematics”. It opens with an imagined “beautiful world” in which P = NP and everything can be optimised. Then it explains what P, NP and NP-complete problems are, tells the little-known Soviet prehistory of the problem (<em>perebor</em>, exhaustive search) and shows what is done with hard problems in practice. Later chapters cover why proofs of P ≠ NP fail, cryptography and quantum computers.</p>
+      <p><strong>Who it is for.</strong> Anyone. There are almost no formulas, and the examples include the shortest route through all the rides at Disney World and finding large groups of friends on Facebook. A mathematician will read it in two evenings.</p>
+      <p><strong>Why read it.</strong> In a month in which proofs of VP ≠ VNP and a quantum attack on lattices were announced, it is good to know what these results are not. The chapters “Proving P ≠ NP”, “Secrets” and “Quantum” give exactly that background. The book was recognised among others as a Choice Outstanding Academic Title 2013.</p>
+      <p><strong>How to read it.</strong> Chapters 1–4 in order. Readers who know complexity theory can go straight to chapter 5 (prehistory) and 7 (why proofs of P ≠ NP are so hard), then to 8 and 9.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Worth reading</h2>
+    <ul class="lektury">
+      <li><a href="https://spectrum.ieee.org/riemann-ai-proof">The Proof That Shook Mathematics</a> <span class="zrodlo">· Benjamin Skuse, IEEE Spectrum</span> <span class="czas">20 min</span><br>
+        The best chronicle so far of the two weeks after Alpöge’s announcement: how Sutherland checked 175,000 modules on more than a thousand cores, what counts as verification, and why some mathematicians say “proved” and others “not understood”.</li>
+      <li><a href="https://blog.computationalcomplexity.org/2026/12/uneasy-lies-head-that-wears-crown.html">Uneasy Lies the Head that Wears the Crown</a> <span class="zrodlo">· Lance Fortnow, Computational Complexity</span> <span class="czas">8 min</span><br>
+        A short essay on why, after RH, the title of biggest open problem passes to P vs NP, and why AI will not settle it soon. A good companion to the book of the week.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>…the P v NP problem takes its place as the biggest open problem in all of mathematics.</blockquote>
+    <p>Lance Fortnow, “Uneasy Lies the Head that Wears the Crown”, Computational Complexity blog, December 3, 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>

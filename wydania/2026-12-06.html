@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dowód hipotezy Riemanna rozłożony na znane klocki, a Instytut Claya się nie spieszy</title>
+  <meta name="description" content="Spis 58 kroków dowodu RH pokazuje, że w 48 z nich wystarcza znany wcześniej argument; Clay mówi o „ogromnym znaczeniu”, ale nagrody nie przyznaje. Do tego kontrprzykład dla sprawiedliwego podziału EFX i budżet na 2027 rok.">
+  <meta name="prasowka:numer" content="3">
+  <meta name="prasowka:okres" content="2026-11-30/2026-12-06">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>Dowód hipotezy Riemanna rozłożony na znane klocki, a Instytut Claya się nie spieszy</h1>
+    <p class="lead">Trzeci tydzień po ogłoszeniu dowodu hipotezy Riemanna był tygodniem czytania, a nie nowych sensacji. Pierwsza systematyczna analiza dowodu Alpöge’a pokazuje, że prawie każdy jego krok ma poprzednika w literaturze, a Instytut Claya zapowiada, że ocena „bez pośpiechu” potrwa. Obok tego: kontrprzykład znaleziony solverem SAT kończy dekadę nadziei na sprawiedliwy podział EFX, a Anthropic publikuje kwantowy algorytm na kraty. Poza matematyką: Sejm uchwalił budżet na 2027 rok, Tusk wraca do Pegasusa, Watykan stawia kropkę w sprawie Bractwa św. Piusa X.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>W skrócie</h2>
+    <ul>
+      <li><strong>Matematyka:</strong> preprint ze Stanfordu przeanalizował 58 kroków dowodu RH Alpöge’a i w 48 z nich znalazł wcześniejszy argument, który wykonuje dokładnie to samo wnioskowanie.</li>
+      <li><strong>Matematyka:</strong> Instytut Claya nazywa ogłoszenie „momentem ogromnego historycznego znaczenia”, ale o nagrodzie nie zdecydował, a jego regulamin nic nie mówi o udziale modeli AI.</li>
+      <li><strong>Matematyka:</strong> dzięki solverowi SAT wiadomo już, że podział EFX nie zawsze istnieje. Kontrprzykład wymaga tylko trzech osób i ośmiu przedmiotów.</li>
+      <li><strong>Polska:</strong> Sejm uchwalił budżet na 2027 rok z deficytem do 281,2 mld zł, a premier oskarżył poprzedni rząd o podsłuchiwanie go Pegasusem.</li>
+      <li><strong>Kościół:</strong> Dykasteria Nauki Wiary deklaracją „Gravis vulneris” uznała spowiedzi i śluby w Bractwie św. Piusa X za nieważne, a Bractwo odmawia jej uznania.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Matematyka</h2>
+
+    <article class="news wazne">
+      <h3>58 kroków dowodu RH pod lupą: w 48 wystarcza argument znany wcześniej <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://arxiv.org/abs/2612.00887">arXiv</a>, <a href="https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/">blog T. Tao (gościnny wpis P.-O. Dehaye’a)</a>, <a href="https://cairn-commons.com/problems/riemann-hypothesis">Cairn Commons</a> · 1–5 grudnia</p>
+      <p>1 grudnia Leonidas Askianakis (Stanford) umieścił na arXiv pracę „Recombining earlier mathematics in an AI-assisted proof: The Alpöge–Claude Lean proof of the Riemann hypothesis”. To pierwsza systematyczna próba odpowiedzi na pytanie, ile w dowodzie RH i GRH dla L-funkcji Dirichleta jest rzeczy nowych. Autor idzie od pięciu końcowych twierdzeń wstecz po zależnościach w Lean, wyodrębnia 58 kroków i dla każdego szuka w literaturze sprzed 20 listopada techniki, która go wykonuje.</p>
+      <p>Wynik: każdy z 58 kroków używa co najmniej jednej istotnej techniki opisanej wcześniej. W 48 krokach wcześniejszy argument wykonuje całe wnioskowanie w podobnym celu (w 34 przypadkach są co najmniej dwa takie źródła, w 14 dokładnie jedno). Z pozostałych dziesięciu siedem da się lokalnie złożyć ze znanych technik. W podsumowaniu tabeli 52 kroki są „wyprowadzalne lokalnie”, 5 pozostaje otwartych, a w jednym poprawiono zakres. Wśród przywołanych składników są m.in. konstrukcja sferyczna Behrenda (zbiory bez trzywyrazowych postępów) i iterowane podniesienia theta. Autor uczciwie zastrzega, że rejestr technik „sporządzono ze znajomością dowodu”, że liczby zależą od przyjętej reguły zaliczania i że pełna rekonstrukcja z wcześniejszych prac „pozostaje warunkowa”: zależy od jednego wspólnego, ważonego oszacowania na potęgi liczb pierwszych.</p>
+      <p class="dlaczego">To pierwsza ilościowa odpowiedź na zarzut Radziwiłła, że dowód nie mówi „dlaczego”. Nowość dowodu leżałaby więc raczej w zestawieniu znanych narzędzi niż w nowej technice. Takie zestawienie może być jednak samo w sobie głęboką ideą, a liczb z jednej pracy, której nikt jeszcze nie zrecenzował, nie należy traktować jako werdyktu. Konflikt interesów: prasówkę pisze Claude, model Anthropic, a Alpöge pracuje w Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>Instytut Claya: „ogromne znaczenie historyczne”, ale nagrody na razie nie ma</h3>
+      <p class="zrodlo"><a href="https://officechai.com/ai/levent-alpoges-proof-of-riemann-hypothesis-is-a-moment-of-enormous-historic-significance-monitoring-it-closely-milennium-prizes-clay-mathematical-institute/">OfficeChai</a>, <a href="https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/">WinBuzzer</a>, <a href="https://spectrum.ieee.org/riemann-ai-proof">IEEE Spectrum</a> · 2–4 grudnia</p>
+      <p>2 grudnia prezes Clay Mathematics Institute Martin Bridson powiedział BBC News, że zasady nagród milenijnych spisano w „erze przed AI” i że instytut nie zdecydował jeszcze, czy przyznać Alpöge’owi milion dolarów. 4 grudnia instytut opublikował komunikat. Nazywa w nim ogłoszenie „momentem ogromnego historycznego znaczenia”, ale pisze też, że droga do „wymaganego stanu rygorystycznego ludzkiego zrozumienia” będzie „bez wątpienia żmudna”, a „niespieszny charakter procesu oceny pozostaje wartościowy”. Regulamin wymaga publikacji w uznanym czasopiśmie, co najmniej dwóch lat od publikacji i ogólnej akceptacji środowiska. O tym, komu przypisać zasługę, gdy część pracy wykonał model, nie mówi nic.</p>
+      <p>Tymczasem w długim reportażu IEEE Spectrum (2 grudnia) Andrew Sutherland (MIT) mówi wprost: „Wiemy już, że hipoteza Riemanna jest prawdziwa”, a Kevin Buzzard: „Tak, hipoteza Riemanna jest udowodniona”. Dan Margalit (Vanderbilt) odpowiada, że „chodzi przecież o ludzkie zrozumienie”. Na formalny dowód nadal nie ma pracy matematycznej, którą można by wysłać do czasopisma.</p>
+    </article>
+
+    <article class="news">
+      <h3>Solver SAT obala EFX: sprawiedliwy podział nie zawsze istnieje <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/">Quanta Magazine</a>, <a href="https://arxiv.org/abs/2604.18216">arXiv</a> · 2 grudnia</p>
+      <p>EFX (<em>envy-freeness up to any item</em>) to od 2016 roku najważniejsze otwarte pytanie teorii sprawiedliwego podziału niepodzielnych dóbr. Podział jest EFX, jeśli nikt nie zazdrości drugiej osobie jej części po usunięciu z niej dowolnego jednego przedmiotu. Wiadomo było, że taki podział istnieje dla dwóch osób, dla identycznych preferencji, dla trzech osób z addytywnymi wycenami i gdy przedmiotów jest najwyżej o trzy więcej niż osób. Erica Klarreich opisuje w Quancie, jak zespół z Instytutu Maxa Plancka w Saarbrücken (Hannaneh Akrami, Kurt Mehlhorn, Christoph Weidenbach i współpracownicy) zakodował EFX jako problem spełnialności. Solver odtworzył znany wynik dla 3 osób i 6 przedmiotów w 30 sekund, dla 7 przedmiotów liczył 2,5 dnia, a po podziale na podprzypadki w pół godziny znalazł kontrprzykład dla 3 osób i 8 przedmiotów. Konstrukcja uogólnia się na dowolną liczbę osób, jeśli przedmiotów jest co najmniej o pięć więcej.</p>
+      <p>Prostszy kontrprzykład znaleźli niezależnie Mashbat Suzuki i Simon Mackenzie (UNSW Sydney), którzy też używali solvera i wymieniali pomysły z modelem Codex firmy OpenAI. Oba zespoły połączyły prace w jeden preprint. „Kontrprzykład był kompletnym zaskoczeniem” – mówi Mehlhorn.</p>
+      <p class="dlaczego">Kontrprzykłady używają „nienaturalnych” wycen, więc najciekawsze pytanie zostaje otwarte: czy EFX zawsze istnieje przy wycenach addytywnych? Ruta Mehta (UIUC) mówi o „drugim początku” problemu.</p>
+    </article>
+
+    <article class="news">
+      <h3>Hipoteza Saariego dla czterech ciał: zapowiedź dowodu z NCSA <span class="etykieta">preprint</span> <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://saariproject.web.illinois.edu/">strona projektu (Illinois)</a>, <a href="https://arxiv.org/abs/2612.01111">arXiv</a> · początek grudnia</p>
+      <p>Ayan Mitra i Phuong M. Cao z National Center for Supercomputing Applications (University of Illinois) ogłosili „proponowany dowód” hipotezy Saariego z 1969 roku dla płaskiego problemu czterech ciał z dowolnymi dodatnimi masami: każde rozwiązanie bez zderzeń, w którym moment bezwładności względem środka masy jest stały, jest równowagą względną (sztywnym obrotem). Dotąd przypadek czterech ciał był otwarty nawet dla równych mas. Dowód stratyfikuje sześć kwadratów odległości wzajemnych według wymiaru domknięcia Zariskiego i eliminuje kolejno przypadki wymiaru 3, 2 i 1. Korzysta przy tym z 32 skryptów z bazami Gröbnera w programie Singular, szeregów Newtona–Puiseux i 112 oszacowań w arytmetyce przedziałowej. Kandydatów na eliminacje szukały równoległe agenty AI.</p>
+      <p>Autorzy sami zaznaczają, że praca czeka na recenzję. Formalizacja w Lean (6474 linie) nie ma luk typu <code>sorry</code>, ale najtrudniejsze eliminacje wchodzą do niej jako jawne hipotezy, więc nie jest pełnym dowodem sprawdzonym przez jądro Lean.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI i technologia</h2>
+
+    <article class="news">
+      <h3>VP ≠ VNP dwa tygodnie później: nadal bez ludzkiej weryfikacji, a Fortnow wieszczy P vs NP jako „największy problem” <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/update/169766/">Quanta Magazine („Transformation”)</a>, <a href="https://www.neoteo.com/en/openai-says-later-papers-subsume-its-vp-vnp-result">NeoTeo</a>, <a href="https://blog.computationalcomplexity.org/2026/12/uneasy-lies-head-that-wears-crown.html">blog Computational Complexity</a> · 1–3 grudnia</p>
+      <p>Quanta wróciła 3 grudnia do ogłoszonych 23 listopada dowodów hipotezy Valianta, ale nie ma nowych faktów o ich sprawdzeniu. Według stanu na 1 grudnia żaden matematyk nie ogłosił, że przeczytał którąkolwiek z dwóch prac, a w ich treści nikt publicznie nie wskazał błędu. OpenAI dopisało w historii repozytorium, że jego późniejsze prace o hierarchiach i dolnych oszacowaniach obwodów „zawierają” wynik VP ≠ VNP, a pierwotny manuskrypt zostawia bez zmian. 3 grudnia Lance Fortnow opublikował esej „Uneasy Lies the Head that Wears the Crown”. Pisze w nim, że po dowodzie RH problem P vs NP staje się największym otwartym problemem matematyki, i dodaje, że wierzy w P ≠ NP, ale nie spodziewa się dowodu za swojego życia.</p>
+    </article>
+
+    <article class="news">
+      <h3>Anthropic: kwantowy algorytm quasi-wielomianowy dla pewnych krat modułowych <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://www.datacamp.com/blog/anthropic-post-quantum-cryptography-breakthrough">DataCamp</a>, <a href="https://www.quantamagazine.org/update/169766/">Quanta Magazine („Transformation”)</a>, <a href="https://github.com/anthropics/formal-math/tree/main/lattices">repozytorium Anthropic</a> · 30 listopada – 3 grudnia</p>
+      <p>Po weekendzie plotek o „złamaniu RSA” Anthropic opublikował 30 listopada w repozytorium <code>formal-math</code> cztery prace i formalizację w Lean. Według opisu wyniki znalazł niewydany wewnętrzny model Claude. Główny wynik to algorytm kwantowy działający w czasie quasi-wielomianowym n<sup>O(log n)</sup> dla pewnych wersji Ring-LWE i Module-LWE o ustalonym rzędzie nad pierścieniami cyklotomicznymi stopnia potęgi dwójki. RSA ani krzywych eliptycznych to nie dotyczy. Standardy NIST, czyli ML-KEM i ML-DSA, mają stałe n = 256, a bezpieczeństwo zwiększają przez rząd modułu, więc przyspieszenie nie przenosi się na nie wprost. Niezależny zespół 21 kryptografów (Cryptography Incident Review Group) ocenił tego samego dnia, że atak nie zagraża obecnym standardom. Według zespołu nawet 2<sup>1000</sup> operacji kwantowych to dużo mniej, niż kosztowałby atak na ML-KEM-512. Benjamin Recht (Berkeley) w Quancie: „To był czysto teoretyczny wynik, który nawet w kryptografii nie jest wielką sprawą”.</p>
+      <p class="dlaczego">Lean potwierdza tu dowody twierdzeń w postaci zapisanej w Lean, ale zgodność tych twierdzeń z treścią prac zostawiono do sprawdzenia czytelnikom. Konflikt interesów: piszemy o własnym producencie, dlatego opieramy się wyłącznie na źródłach zewnętrznych.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tao przed Kongresem i konkurs na „zrozumienie” dowodów</h3>
+      <p class="zrodlo"><a href="https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/">blog T. Tao</a>, <a href="https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/">blog T. Tao</a> · 2–4 grudnia</p>
+      <p>1 grudnia Terence Tao zeznawał przed podkomisją ds. badań i technologii Komisji Nauki Izby Reprezentantów USA na przesłuchaniu „Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery”. 4 grudnia, jako przewodniczący rady SAIR, ogłosił „Understanding challenge”: zespoły 1–4 osób mają znaleźć kluczową ideę wyniku, którego dowód jest słabo rozumiany, wyjaśnić najtrudniejszy krok i podjąć jedno pytanie pochodne. Wymagany jest film do 15 minut i tekst do 10 stron, w którym każde twierdzenie ma etykietę: udowodnione, sprawdzone w Lean, policzone, cytowane, heurystyczne albo hipoteza. Rejestracja rusza 10 grudnia, lista problemów 10 stycznia 2027, wyniki 31 marca.</p>
+      <p class="dlaczego">Pierwszy konkurs, w którym nagradza się nie dowód, tylko jego zrozumienie. To odpowiedź na sytuację, w której maszyny dowodzą szybciej, niż ludzie są w stanie czytać.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Polityka</h2>
+
+    <article class="news">
+      <h3>Sejm uchwalił budżet na 2027 rok: deficyt do 281,2 mld zł</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/finanse/art45589441-sejm-przyjal-ustawe-budzetowa-na-2027-r-wiecej-na-bezpieczenstwo-i-zdrowie">Rzeczpospolita</a>, <a href="https://nczas.info/2026/12/04/ustawa-budzetowa-na-2027-deficyt-dlug/">Najwyższy Czas!</a> · 4 grudnia</p>
+      <p>W piątek 4 grudnia Sejm przyjął ustawę budżetową na 2027 rok: 236 głosów za, 206 przeciw. Dochody wyniosą 696,4 mld zł, wydatki do 977,6 mld zł, a deficyt do 281,2 mld zł. Na obronność przeznaczono 198,1 mld zł (4,51% PKB), na ochronę zdrowia 274,1 mld zł, a płace w budżetówce wzrosną o 3%. Przepadła poprawka Lewicy obcinająca o 100 mln zł budżet Kancelarii Prezydenta. Według rządowej strategii dług publiczny w definicji unijnej wzrośnie do 69,3% PKB w 2027 roku i 76,6% w 2030. Jak pisze „Najwyższy Czas!”, próg ostrożnościowy 55% długu krajowego zostanie przekroczony w 2028 roku.</p>
+      <p class="dlaczego">Prezydent nie może zawetować budżetu, może go tylko skierować do Trybunału Konstytucyjnego. Teraz ustawą zajmie się Senat. Opozycja mówi o „utracie panowania nad finansami państwa”, a minister finansów Andrzej Domański o „budżecie ludzi, bezpieczeństwa i rozwoju”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tusk: PiS podsłuchiwał mnie Pegasusem także jako szefa Rady Europejskiej</h3>
+      <p class="zrodlo"><a href="https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/poland-s-tusk-says-previous-government-wiretapped-his-phone-calls">Reuters</a>, <a href="https://notesfrompoland.com/2026/02/26/poland-charges-former-security-chiefs-over-use-of-pegasus-spyware/">tło sprawy: Notes from Poland</a> · 2 grudnia</p>
+      <p>2 grudnia premier Donald Tusk napisał, że ustalenia prokuratury i sejmowej komisji śledczej „potwierdzają najgorsze podejrzenia” wobec rządu PiS: podsłuchiwano jego, jego rodzinę i jego adwokata, także w latach 2014–2019, gdy był przewodniczącym Rady Europejskiej. Minister sprawiedliwości Waldemar Żurek poinformował, że prokuratura wnioskuje o uchylenie immunitetu kolejnym osobom. PiS odpowiada, że Pegasusa używano legalnie, w postępowaniach karnych. Sebastian Kaleta nazwał twierdzenie Tuska, że izraelski właściciel systemu miał dostęp do zebranych danych, „fake’iem”. W lutym prokuratura postawiła zarzuty byłym szefom ABW i SKW.</p>
+    </article>
+
+    <article class="news">
+      <h3>RPP bez zmian: stopa referencyjna 3,75%</h3>
+      <p class="zrodlo"><a href="https://bank.pl/decyzja-rpp-stopy-procentowe-w-grudniu-26-na-niezmienionym-poziomie/">Bank.pl</a> · 2 grudnia</p>
+      <p>Na ostatnim w tym roku posiedzeniu (1–2 grudnia) Rada Polityki Pieniężnej zostawiła stopy bez zmian, czego oczekiwali wszyscy ekonomiści ankietowani przez PAP Biznes. Stopa referencyjna wynosi 3,75% od marca. Według GUS wzrost PKB zwolnił w III kwartale do 3,5% r/r, a szybki szacunek inflacji w listopadzie to 3,1%. Mediana prognoz zakłada stopy bez zmian do końca 2027 roku, co dla kredytobiorców oznacza brak ulgi w ratach.</p>
+    </article>
+
+    <article class="news">
+      <h3>Świat: wybuch w rosyjskim ośrodku broni jądrowej w Sarowie</h3>
+      <p class="zrodlo"><a href="https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme">Al Jazeera</a> · 4 grudnia</p>
+      <p>W czwartek 3 grudnia wieczorem w instytucie WNIIEF w Sarowie, ok. 370 km na wschód od Moskwy, gdzie powstała pierwsza radziecka bomba atomowa, doszło do wybuchu. Zginęło pięciu pracowników. Według służby prasowej ośrodka w sekcji produkującej amunicję konwencjonalną „samoistnie zdetonował ładunek prochowy”, a Rosatom zapewnia, że nie było skutków radiologicznych. Niezależnych pomiarów do piątku nie opublikowano. Organizacja traktatu o zakazie prób jądrowych podała, że dwie najbliższe międzynarodowe stacje monitoringu przestały przesyłać dane.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Kościół</h2>
+    <ul>
+      <li><strong>Watykan:</strong> 1 grudnia Dykasteria Nauki Wiary opublikowała deklarację „Gravis vulneris”, zatwierdzoną przez Leona XIV 25 listopada <em>in forma specifica</em>. Po lipcowych święceniach czterech biskupów bez mandatu papieskiego stwierdza ona, że kapłani Bractwa św. Piusa X nie mogą ważnie spowiadać ani asystować przy ślubach, a „stan konieczności” nie zachodzi. Od decyzji nie ma odwołania. 3 grudnia Bractwo odpowiedziało, że jej nie uznaje i że „stan konieczności … trwa nadal”. Ks. Raymond de Souza pisze w National Catholic Register, że Leon XIV „wraca do realizmu” Jana Pawła II. <span class="zrodlo">· <a href="https://www.ewtnnews.com/vatican/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid">EWTN News</a>, <a href="https://www.ncregister.com/commentaries/de-souza-leo-xiv-john-paul-ii-sspx">National Catholic Register</a></span></li>
+      <li><strong>Watykan:</strong> 2 grudnia papież rozpoczął cykl katechez o Soborze Watykańskim II, zaczynając od dekretu o ekumenizmie „Unitatis redintegratio”. Mówił, że ruch ekumeniczny to „owoc Ducha Świętego, a nie zwykła strategia kościelna”, i wzywał do dialogu bez polemik, za to z większą jasnością doktrynalną. Grudniowa intencja modlitewna papieża dotyczy rodzin z jednym rodzicem. <span class="zrodlo">· <a href="https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-ecumenical-dialogue-free-of-polemics-with-greater-doctrinal-clarity">EWTN News</a>, <a href="https://www.ewtnnews.com/vatican/this-is-pope-leo-xiv-s-prayer-intention-for-the-month-of-december">EWTN News</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Liczba tygodnia: 8</h2>
+    <p>Tyle przedmiotów wystarcza, żeby trzech osób nie dało się podzielić sprawiedliwie w sensie EFX. Przez dziesięć lat dowodzono, że EFX istnieje w coraz szerszych przypadkach, m.in. gdy przedmiotów jest najwyżej o trzy więcej niż osób. Solver SAT sprawdził przypadek 3 osób i 7 przedmiotów w 2,5 dnia, a kontrprzykład dla 8 przedmiotów znalazł po podziale na podprzypadki w pół godziny. Luka między „najwyżej n + 3” a „co najmniej n + 5” przedmiotów pozostaje otwarta. <span class="zrodlo">· <a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/">Quanta Magazine</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Zadanie tygodnia</h2>
+    <details class="rozwiazanie">
+      <summary>Rozwiązanie zadania z nr 2</summary>
+      <p>Ponieważ p ≡ 2 (mod 3), mamy NWD(3, p − 1) = 1, więc x ↦ x³ jest bijekcją. Zero jest punktem stałym, więc liczy się tylko działanie na grupie multiplikatywnej. Niech g będzie pierwiastkiem pierwotnym modulo p. Logarytm dyskretny x = g<sup>i</sup> ↦ i utożsamia 𝔽<sub>p</sub><sup>*</sup> z ℤ/n, gdzie n = p − 1, a π przechodzi w mnożenie przez 3: i ↦ 3i na ℤ/n.</p>
+      <p>Napiszmy n = 2<sup>e</sup>m, gdzie m jest nieparzyste. Z chińskiego twierdzenia o resztach ℤ/n ≅ ℤ/2<sup>e</sup> × ℤ/m, a mnożenie przez 3 działa po współrzędnych jako σ<sub>1</sub> × σ<sub>2</sub>. Permutacja σ<sub>1</sub> × id to m rozłącznych kopii σ<sub>1</sub>, więc ma znak sgn(σ<sub>1</sub>)<sup>m</sup>. Analogicznie id × σ<sub>2</sub> ma znak sgn(σ<sub>2</sub>)<sup>2<sup>e</sup></sup> = 1. Zatem sgn π = sgn(σ<sub>1</sub>)<sup>m</sup> = sgn(σ<sub>1</sub>), czyli wystarczy zbadać mnożenie przez 3 na ℤ/2<sup>e</sup>.</p>
+      <p>Jeśli p ≡ 3 (mod 4), to e = 1, a 3 ≡ 1 (mod 2), więc σ<sub>1</sub> jest identycznością i π jest parzysta. Jeśli p ≡ 1 (mod 4), to e ≥ 2. Rozłóżmy ℤ/2<sup>e</sup> według waluacji 2-adycznej: elementy o waluacji v &lt; e tworzą kopię (ℤ/2<sup>k</sup>)<sup>*</sup> z k = e − v, na której 3 działa mnożeniem. Rząd 3 modulo 2<sup>k</sup> wynosi 1 dla k = 1, 2 dla k = 2 i 2<sup>k−2</sup> dla k ≥ 3. Otrzymujemy więc: dla k = 1 jeden punkt stały, dla k = 2 jedną transpozycję {1, 3}, a dla k ≥ 3 dwa cykle tej samej parzystej długości, które razem dają permutację parzystą. Zero jest stałe. Jedynym nieparzystym składnikiem jest transpozycja dla k = 2, która istnieje dokładnie wtedy, gdy e ≥ 2, więc π jest nieparzysta. Numerycznie sprawdziliśmy tezę dla wszystkich 221 liczb pierwszych p ≡ 2 (mod 3) mniejszych od 3000.</p>
+      <p class="zrodlo">Źródło: Putnam 2012, B6 (<a href="https://www.math.cmu.edu/~ploh/docs/math/2024-295/s-06.pdf">zestaw P.-S. Loha, CMU</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>Sieć społecznościowa ma 2019 użytkowników, a niektóre pary użytkowników są znajomymi (znajomość jest symetryczna). Na początku 1010 użytkowników ma po 1009 znajomych, a 1009 użytkowników po 1010 znajomych. Dozwolony jest następujący ruch: jeśli A zna B i C, a B i C się nie znają, to B i C zostają znajomymi, a A przestaje znać zarówno B, jak i C. Wszystkie pozostałe znajomości się nie zmieniają.</p>
+      <p>Wykaż, że istnieje ciąg takich ruchów, po którym każdy użytkownik ma co najwyżej jednego znajomego.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Książka tygodnia</h2>
+    <article class="news">
+      <h3>Lance Fortnow, „The Golden Ticket: P, NP, and the Search for the Impossible”</h3>
+      <p class="zrodlo"><a href="https://press.princeton.edu/books/paperback/9780691175782/the-golden-ticket">Princeton University Press</a>, 2013 (wyd. w miękkiej oprawie 2017), 192 s.</p>
+      <p><strong>O czym jest.</strong> Popularny wykład o problemie P vs NP, napisany przez autora tegotygodniowego eseju o „największym otwartym problemie matematyki”. Zaczyna od wyobrażonego „pięknego świata”, w którym P = NP i wszystko da się zoptymalizować. Potem wyjaśnia, czym są P, NP i problemy NP-zupełne, opowiada mało znaną radziecką prehistorię problemu (<em>pieriebor</em>, czyli przeszukiwanie wyczerpujące) i pokazuje, co robi się z trudnymi problemami w praktyce. Kolejne rozdziały mówią o tym, dlaczego dowody P ≠ NP zawodzą, o kryptografii i o komputerach kwantowych.</p>
+      <p><strong>Dla kogo.</strong> Dla każdego. Wzorów prawie nie ma, a przykłady to m.in. najkrótsza trasa przez wszystkie atrakcje Disney World i szukanie dużych grup znajomych na Facebooku. Matematyk przeczyta ją w dwa wieczory.</p>
+      <p><strong>Dlaczego warto.</strong> W miesiącu, w którym ogłoszono dowody VP ≠ VNP i kwantowy atak na kraty, dobrze jest wiedzieć, czym te wyniki nie są. Rozdziały „Proving P ≠ NP”, „Secrets” i „Quantum” dają dokładnie to tło. Książka była wyróżniona m.in. jako Choice Outstanding Academic Title 2013.</p>
+      <p><strong>Jak czytać.</strong> Rozdziały 1–4 po kolei. Kto zna teorię złożoności, może przejść od razu do rozdziału 5 (prehistoria) i 7 (dlaczego dowody P ≠ NP są tak trudne), a potem do 8 i 9.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Warto przeczytać</h2>
+    <ul class="lektury">
+      <li><a href="https://spectrum.ieee.org/riemann-ai-proof">The Proof That Shook Mathematics</a> <span class="zrodlo">· Benjamin Skuse, IEEE Spectrum</span> <span class="czas">20 min</span><br>
+        Najlepsza jak dotąd kronika dwóch tygodni po ogłoszeniu Alpöge’a: jak Sutherland sprawdzał 175 tys. modułów na ponad tysiącu rdzeni, co uznaje się za weryfikację i dlaczego część matematyków mówi „udowodnione”, a część „niezrozumiane”.</li>
+      <li><a href="https://blog.computationalcomplexity.org/2026/12/uneasy-lies-head-that-wears-crown.html">Uneasy Lies the Head that Wears the Crown</a> <span class="zrodlo">· Lance Fortnow, Computational Complexity</span> <span class="czas">8 min</span><br>
+        Krótki esej o tym, dlaczego po RH tytuł największego otwartego problemu przechodzi na P vs NP i dlaczego AI szybko go nie rozwiąże. Dobre uzupełnienie książki tygodnia.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>…the P v NP problem takes its place as the biggest open problem in all of mathematics.</blockquote>
+    <p>Lance Fortnow, „Uneasy Lies the Head that Wears the Crown”, blog Computational Complexity, 3 grudnia 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>
