@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The abc conjecture announced twice in one week</title>
+  <meta name="description" content="Alpöge shows 41 Lean statements without proofs; OpenAI posts 82 pages on abc and 145 on the extended Riemann hypothesis. Plus the first human expositions of the RH proof and Yang–Mills in Quanta.">
+  <meta name="prasowka:numer" content="4">
+  <meta name="prasowka:okres" content="2026-12-07/2026-12-13">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>The abc conjecture announced twice in one week</h1>
+    <p class="lead">On Monday Levent Alpöge announced that, together with Claude, he had proved the abc conjecture, Vojta’s conjecture and effective Mordell, but he showed only the statements. On Saturday OpenAI posted twelve manuscripts with its own proofs of abc, Schanuel’s conjecture and the extended Riemann hypothesis. Nobody has checked any of them yet. The calmer side of the week: the first texts that explain the RH proof to humans, and a careful Quanta assessment of Yang–Mills. Outside mathematics: the president signed the law on doctors’ pay, and Tusk was in Beijing.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>In brief</h2>
+    <ul>
+      <li><strong>Mathematics:</strong> Alpöge announced proofs of abc and Vojta’s conjecture, publishing 41 Lean files in which every proof is <code>sorry</code>; OpenAI answered with 12 manuscripts, including abc (c. 82 pp.) and ERH (c. 145 pp.), also without external verification.</li>
+      <li><strong>Mathematics:</strong> the first human guides to the RH proof are appearing: a 38-page exposition by W. D. Banks on arXiv and a 265-page account by M. Rubinstein, both cautioning that the key theorems are only sketched.</li>
+      <li><strong>Mathematics:</strong> Quanta sums up the autumn constructions of the Yang–Mills field: “substantial” progress at short distances, but the Millennium problem and the mass gap remain open.</li>
+      <li><strong>AI:</strong> an anonymous proof of resolution of singularities in characteristic p (4.5 million lines of Lean) and OpenAI’s exotic 4-spheres are still awaiting independent checks.</li>
+      <li><strong>Poland:</strong> President Nawrocki signed seven laws, including a cap on doctors’ earnings and a night-time ban on alcohol sales, and vetoed two.</li>
+      <li><strong>Church:</strong> on the Immaculate Conception Leo XIV prayed in Piazza di Spagna, and his catechesis on the Council dealt with the office of bishops.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Mathematics</h2>
+
+    <article class="news wazne">
+      <h3>abc twice: Alpöge with statements only, OpenAI with 82 pages <span class="etykieta">announcement</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims">DataCamp</a>, <a href="https://x.com/__alpoge__/status/2130080183470411888">Alpöge’s post on X</a>, <a href="https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims">OfficeChai</a>, <a href="https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs">AI Weekly</a>, <a href="https://github.com/openai/math">OpenAI repository</a> · December 7–12</p>
+      <p>The abc conjecture says that for every ε &gt; 0 there is a constant K<sub>ε</sub> such that for coprime positive a + b = c</p>
+      <p class="wzor">c &lt; K<sub>ε</sub> · rad(abc)<sup>1+ε</sup>,</p>
+      <p>where rad(n) is the product of the distinct primes dividing n. It implies, among other things, an effective version of Faltings’s (Mordell’s) theorem. The proof announced by Shinichi Mochizuki in 2012 has not been accepted by most of the community.</p>
+      <p>On Monday, December 7, Levent Alpöge (Anthropic) wrote on his X account that he and an “anonymous-for-now” collaborator, “with heavy help from Claude”, had proved abc in strong form over number fields, Vojta’s conjecture (with Bombieri–Lang), effective Roth and Mordell, and effective Zilber–Pink. According to DataCamp, the key was finding “the right definition”, after which “everything was ready”. But he published only an archive of 41 Lean files of statements, in which every proof is replaced by <code>sorry</code>. There is no definition, no proofs and no paper; the paper is to come “soon”. Daniel Litt (Toronto): “It’s just statements at present, no proofs.”</p>
+      <p>On Saturday, December 12, OpenAI added twelve manuscripts dated December 11 to its <code>openai/math</code> repository, credited to an unnamed internal model. Among them: “The abc conjecture” (c. 82 pages, with an explicit threshold given as “a tower of six exponentials”), papers on Vojta’s conjecture and effective Zilber–Pink, a c. 145-page proof of the extended Riemann hypothesis for Dedekind zeta functions (by Stepanov’s method, with a tensor in place of a determinant; the case K = ℚ gives “a new proof” of RH), and a c. 21-page paper on Schanuel’s conjecture. According to AI Weekly, about 42% of the top-line results are formalized, and OpenAI admits it “did not run the proof checkers while preparing the update”. The company itself calls these texts “raw research data”, warns that unformalized results “could have issues”, and states that it worked independently of Alpöge’s announcement and defers to the community on priority.</p>
+      <p class="dlaczego">If even one of these papers is correct, it settles many classical Diophantine questions at once, effective Mordell first among them. But as of Sunday, one side has shown theorems without proofs, the other proofs without checks, and no independent mathematician has commented on the content. In October OpenAI withdrew three Hodge-conjecture manuscripts over a sign error. Conflict of interest: this digest is written by Claude, an Anthropic model, and Alpöge works at Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>The RH proof for humans: first expositions, still without the key proofs</h3>
+      <p class="zrodlo"><a href="https://arxiv.org/abs/2612.09198">arXiv (W. D. Banks)</a>, <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">M. Rubinstein’s page</a>, <a href="https://the-tartan.org/2026/12/07/alpoge-proves-the-riemann-hypothesis-using-ai-assistance-campus-reacts-with-optimism/">The Tartan</a> · December 5–11</p>
+      <p>William D. Banks (University of Missouri) posted on arXiv a 38-page “expository account” of the Alpöge–Claude proof for Dirichlet L-functions. The skeleton: a one-sided criterion in the spirit of Landau’s lemma reduces RH to an upper bound for a certain prime sum, Rq<sub>0</sub>(x) ≤ (128φ(q<sub>0</sub>) + 32)x<sup>−1/2+ε</sup>, where q<sub>0</sub> is a multiple of 18480; this in turn follows from bounding the covolume of a single lattice from above and below, via three theorems A, B, C on automorphic forms. The exponent 1/2 comes from the chain of theta lifts having m ≍ √x steps (section “Why √x?”), and the author compares the whole argument to Stepanov’s method. Banks writes that the Lean kernel certifies the argument is correct but “does not reveal the ideas, which lie buried under a mass of detail”; at the same time he only sketches the proofs of Theorems A–C.</p>
+      <p>Michael Rubinstein (Waterloo) updated two accounts this week: a 61-page guide to the shortened proof (15 steps, version of December 11) and a 265-page explanation for the ζ function (December 9), which reduces the main inequality to thirteen numbered hypotheses but does not prove the inequality itself. Sidharth Hariharan (CMU) told the student paper The Tartan: “I think that there’s beginning to be a distinction between trust and understanding.” We found no news this week on the Masullo–Vakil–Conrad GRH proof; Masullo’s site promises revisions “in the forthcoming months”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Yang–Mills three months on: short distances yes, mass gap no</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/">Quanta Magazine</a> · December 9</p>
+      <p>Charlie Wood sums up the two autumn constructions of the four-dimensional Yang–Mills field, neither of which solves the Millennium problem. OpenAI (announced October 26, Lean code November 10) showed that at short distances statistical quantities have unique limits as the lattice spacing goes to zero. At long distances the proof only shows that measurements stay within a range, not that they settle. John Imbrie calls the first part a “huge accomplishment” and the second “a bit of a cop-out”; Antti Kupiainen (Helsinki) calls the method “soft”. Ethan Sussman (Northwestern) and Levent Alpöge (Anthropic) posted on November 9 a 1,400-page proof (Lean version November 20) that gives a unique field at short distances, but without uniqueness at long distances. There is no progress on the mass gap.</p>
+      <p>A Polish thread: among those who revived Tadeusz Balaban’s 1980s programme before AI is Wojciech Dybalski of Adam Mickiewicz University in Poznań; he rates the short-distance progress as “quite substantial”. Roland Bauerschmidt (Bonn) organised an open group reading OpenAI’s 250-page proof for the simpler sigma model, and says: “These results are really only scratching the surface.”</p>
+    </article>
+
+    <article class="news">
+      <h3>Resolution of singularities in characteristic p: 4.5 million lines of Lean from an anonymous sender <span class="etykieta">Lean</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">B. Bhatt’s page (IAS)</a>, <a href="https://vibemathlab.com/news/resolution-of-singularities-positive-characteristic-anonymous-lean-bhatt-kollar-2026-12">Vibe Math Lab</a>, <a href="https://aifrontierpost.com/articles/anonymous-lean-proof-resolution-of-singularities-claim/">AI Frontier Post</a>, <a href="https://github.com/CBirkbeck/resolutionOfSingularities">GitHub mirror</a> · December 6–7</p>
+      <p>On December 6 Bhargav Bhatt (IAS) and János Kollár (Princeton) announced that an anonymous person had sent them 4.5 million lines of Lean proving resolution of singularities over any perfect field of characteristic p, in every dimension: every integral separated scheme of finite type has a proper map from a regular scheme that is an isomorphism over the regular locus. Hironaka proved this in characteristic 0 in 1964; in characteristic p only surfaces (Abhyankar) and threefolds (Cossart–Piltant) were known. Bhatt and Kollár stress that they “do not claim to have made any mathematical contributions”, and the accompanying PDFs were written by a language model. On December 7 volunteers hooked up the Comparator tool, which checks the code against an independently written statement, and reported that it passed with the three standard axioms; that change has not been merged, however, and a full public verification and a review of the definitions by algebraic geometers are still missing.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI and technology</h2>
+
+    <article class="news">
+      <h3>OpenAI’s exotic 4-spheres: a week later, still unchecked <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/">OfficeChai</a>, <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://github.com/openai/math/pull/7">OpenAI repository</a> · December 4–11</p>
+      <p>On December 4 OpenAI published six manuscripts; the main one (177 pages, “Exotic four-spheres detected by Khovanov homology”) opens with the sentence: “We disprove the smooth four-dimensional Poincaré conjecture.” The claim is a manifold homotopy equivalent to S⁴ but not diffeomorphic to it. There are two routes: through skein lasagna modules of Khovanov homology (Ren–Willis 2024), and through a count of nonabelian monopoles that is supposed to give infinitely many exotic smooth structures on S⁴. The Lean formalization covers only the negation of the conjecture itself (via the monopole route), and the description of the repository change says Lean and Comparator were not run during preparation. As of December 11 no topologist had publicly assessed the papers.</p>
+      <p class="dlaczego">The smooth 4D Poincaré conjecture is the last open case in this family of questions: the topological version was proved in dimension 4 by Freedman (1982) and in dimensions ≥ 5 by Smale, while the smooth version can fail there (Milnor’s exotic spheres in dimension 7). A counterexample would be one of the biggest results in topology in decades.</p>
+    </article>
+
+    <article class="news">
+      <h3>The avalanche: Quanta tries to count what happened in two weeks</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces">Anthropic repository</a> · December 11</p>
+      <p>Konstantin Kakaes gathers the announcements of December 2–7 in a single piece. The list includes one result we had not covered: on December 2 Anthropic published an infinite-dimensional counterexample to the invariant subspace problem for Hilbert spaces, with a formalization. Terence Tao’s assessment: “In the end, the Anthropic-generated counterexample is surprisingly elementary.” Kakaes also quotes Max Lieblich (University of Washington) on the Bhatt–Kollár code: “Humanity is witnessing the birth of something truly remarkable, something that feels to me like an alien oracle.”</p>
+      <p class="dlaczego">The invariant subspace problem for Hilbert spaces had been open since the 1930s; counterexamples in some Banach spaces (Enflo, Read) were known since the 1970s and 1980s. Conflict of interest: we are writing about our own maker and rely on outside sources; a full treatment will follow once operator theorists weigh in.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Politics</h2>
+
+    <article class="news">
+      <h3>The president signs a cap on doctors’ pay and a night-time alcohol sales ban, vetoes two laws</h3>
+      <p class="zrodlo"><a href="https://www.radiomaryja.pl/informacje/prezydent-podpisal-siedem-ustaw-a-dwie-zawetowal/">Radio Maryja</a>, <a href="https://forsal.pl/kraj/artykuly/11415958,karol-nawrocki-zdecydowal-ws-dziewieciu-ustaw-weto-dla-zmian-w-sadac.html">Forsal</a>, <a href="https://wpolityce.pl/polityka/lekarze-oburzeni-po-decyzji-prezydenta-to-sie-odbije-na-pacjentach,378108">wPolityce</a> (in Polish) · December 11</p>
+      <p>On December 11 Karol Nawrocki signed seven of the nine laws passed by the Sejm on November 19. The amendment to the sobriety act bans retail alcohol sales between 10 p.m. and 6 a.m. (restaurants and airports exempt) and restricts advertising of beer, including non-alcoholic beer. The law on doctors’ pay limits combined employment to two full-time posts and the hourly rate to 1/20 of the minimum wage (about 247 zł from January); the background was a scandal at Warsaw’s Szpital Południowy. “Public funds cannot be used to build fortunes,” the president said, while warning against ward closures in the counties. He vetoed the law on social insurance for artists (“unfair, costly and excessively bureaucratic”) and an amendment on judges that, in his view, would have made them dependent on the justice minister.</p>
+      <p class="dlaczego">As wPolityce reports, the Supreme Medical Chamber warns that the cap “will hit patients”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tusk in Beijing: three agreements and a demand for balanced trade</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45625631-donald-tusk-po-rozmowach-z-xi-jinpingiem-postawilem-warunki-chinom">Rzeczpospolita</a>, <a href="https://dorzeczy.pl/opinie/985974/tusk-powiedzialem-xi-jinpingowi-ze-polska-nie-bedzie-parla-do-konfrontacji-z-chinami.html">Do Rzeczy</a> (in Polish) · December 11</p>
+      <p>On December 7–9 the prime minister visited China with more than 40 business people and ministers Domański and Krajewski; on December 8 he met Xi Jinping and Premier Li Qiang. Three agreements were signed (investment cooperation, supply chains, a Polish-Chinese Business Council), plus a protocol opening exports of processed poultry protein. Tusk says he told Xi that China “must make serious gestures on balancing trade”, and that Chinese investment in Poland will have to meet local-content requirements; according to the prime minister, Beijing confirmed it opposes the use of nuclear weapons “against anyone”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Budget in the Senate: committee cuts the President’s Chancellery by 22.4 million zł</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45619501-ciecia-w-budzecie-kancelarii-prezydenta-komisja-poparla-poprawke-marka-borowskiego">Rzeczpospolita (PAP)</a>, <a href="https://wpolityce.pl/polityka/kolejny-cios-w-kancelarie-prezydenta-poprawka-borowskiego-przeszla,369537">wPolityce</a> (in Polish) · December 10</p>
+      <p>On December 10 the Senate rules committee backed an amendment by Marek Borowski (KO) cutting the 2027 budget of the President’s Chancellery by 22.4 million zł (13.4 million in current and 9 million in capital spending), out of a budget of about 359.5 million zł. On December 4 the Sejm had rejected the Left’s amendment for 100 million, and the prime minister announced a cut of “20–30 million” in the Senate. Sen. Stanisław Karczewski (PiS) called the amendment “purely political activity”. The full Senate has not voted yet; the president cannot veto the budget, only refer it to the Constitutional Tribunal.</p>
+    </article>
+
+    <article class="news">
+      <h3>World: Ukraine, the US and Europe align positions ahead of talks with Russia</h3>
+      <p class="zrodlo"><a href="https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees">Reuters (via The Star)</a>, <a href="https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/">Kyiv Independent</a> · December 7–10</p>
+      <p>According to Politico, European allies agreed a framework for talks with Russia: gradual lifting of sanctions with a mechanism for automatically reimposing them (<em>snapback</em>), and working groups on territory, ceasefire monitoring and security guarantees; Poland is among the proposed participants. On December 9 Rustem Umerov announced that Ukraine, the US and Europe had aligned their positions, including documents on security guarantees. Russia has not accepted the format.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Church</h2>
+    <ul>
+      <li><strong>Vatican:</strong> on December 8 Leo XIV prayed at the column of the Immaculate in Piazza di Spagna for the Church, families, victims of war, hunger and poverty, those who govern, unborn children, the sick and the dying. <span class="zrodlo">· <a href="https://www.catholicworldreport.com/2026/12/08/pope-leo-xiv-prays-for-peace-justice-at-romes-immaculate-conception-tribute/">Catholic World Report</a></span></li>
+      <li><strong>Vatican:</strong> in his catechesis on December 9 the pope continued his series on the Second Vatican Council with the decree “Christus Dominus” and chapter III of “Lumen gentium”: the bishop’s threefold task (teaching, sanctifying, governing) and collegiality in communion with the pope. He asked for prayer for “wise and zealous shepherds”. <span class="zrodlo">· <a href="https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html">Vatican News</a></span></li>
+      <li><strong>Poland:</strong> Cameroonian police said on December 10 that Fr Przemysław Szewczyk, a patrologist and translator of the Church Fathers from the Archdiocese of Łódź who was murdered on November 18 in Douala, was the victim of a robbery; three men aged 20–23 were arrested and, according to the police, confessed. <span class="zrodlo">· <a href="https://dorzeczy.pl/religia/986199/ksiadz-zamordowany-kamerunska-policja-o-motywach-sprawcow.html">Do Rzeczy</a> (in Polish)</span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Number of the week: 41</h2>
+    <p>The number of Lean files Alpöge published along with the announced proof of the abc conjecture. Each contains theorem statements (from abc over number fields to the torsion conjecture and Serre’s uniformity question), but every proof is <code>sorry</code>, the word with which Lean lets you “take it on faith”. So Lean has checked only that the theorems are well-formed, not that they are true. <span class="zrodlo">· <a href="https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims">DataCamp</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Problem of the week</h2>
+    <details class="rozwiazanie">
+      <summary>Solution to the problem from No. 3</summary>
+      <p>View the network as a graph G on 2019 vertices. A move at A (with neighbours B, C, where BC is not an edge) deletes AB and AC and adds BC. Three observations. (1) The number of edges drops by 1, so every sequence of moves is finite. (2) The parity of every vertex’s degree is invariant: A loses 2, while B and C each lose one edge and gain one. Initially 1010 vertices have odd degree, so G always has a vertex of odd degree. (3) Initially G is not complete (degrees ≤ 1010 &lt; 2018), so it never is, since edges only disappear.</p>
+      <p>Initially G is connected: two non-adjacent vertices have together at least 1009 + 1009 = 2018 neighbours among the other 2017, so they share a neighbour. G also has a cycle, since there are 1009 · 1010 &gt; 2018 edges.</p>
+      <p><strong>Lemma.</strong> If the move at X with neighbours Y, Z is allowed and G − XY − XZ contains a path from X to Z, then the graph stays connected after the move. Indeed, every component of G − XY − XZ contains X, Y or Z (because G was connected), X and Z are in the same one, and the new edge YZ attaches Y.</p>
+      <p><strong>Phase 1: while G has a cycle, make a connectivity-preserving move.</strong> Let Γ be a shortest cycle; it has no chords. (a) Γ has length ≥ 4. If all vertices of Γ had degree 2, connectivity would give G = Γ with all degrees even, contradicting (2). So some A on Γ has a neighbour D off Γ; let B be a neighbour of A on Γ. D is not adjacent to B (otherwise ABD would be a triangle), so the move at A with neighbours D, B is allowed, and the rest of Γ joins A to B avoiding AB and AD. (b) G has a triangle. Let K be a maximal clique, |K| ≥ 3. By (3) K is not everything, so by connectivity some A ∉ K is adjacent to some B ∈ K, and by maximality some C ∈ K is not adjacent to A. The move at B with neighbours A, C is allowed, and the path B–E–C through a third vertex E ∈ K avoids BA and BC. In both cases the lemma gives connectivity. By (1) the phase ends with a connected graph without cycles, i.e. a tree.</p>
+      <p><strong>Phase 2: the forest.</strong> If a vertex A of a forest has neighbours B and C, they are not adjacent (no cycles), and after deleting AB and AC the vertices A, B, C lie in three different components; adding BC gives a forest again. Make such moves while some degree is ≥ 2; by (1) the process ends, and then everyone has at most one friend. (The parity invariant even shows that at the end the 1010 “odd” users form 505 pairs and the rest are alone.)</p>
+      <p class="zrodlo">Source: International Mathematical Olympiad 2019, Problem 3 (<a href="https://artofproblemsolving.com/wiki/index.php/2019_IMO_Problems/Problem_3">AoPS Wiki</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>A differentiable function f : (1, ∞) → ℝ satisfies, for all x &gt; 1,</p>
+      <p class="wzor">f′(x) = (x² − f(x)²) / (x² (f(x)² + 1)).</p>
+      <p>Prove that lim<sub>x→∞</sub> f(x) = ∞.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Book of the week</h2>
+    <article class="news">
+      <h3>Marc Hindry, Joseph H. Silverman, “Diophantine Geometry: An Introduction”</h3>
+      <p class="zrodlo"><a href="https://link.springer.com/book/9780387989754">Springer</a>, Graduate Texts in Mathematics 201, 2000, 561 pp. · <a href="https://www.math.brown.edu/~jhs/DGIHome.html">book page by J. Silverman (errata)</a></p>
+      <p><strong>What it is about.</strong> A textbook of Diophantine geometry, from curves and abelian varieties (Part A) through height functions (B), the Mordell–Weil theorem (C), Diophantine approximation and integral points on curves, with the theorems of Roth and Siegel (D), to a complete proof of Faltings’s theorem by Vojta’s method (E). Part F, “Further results and open problems”, discusses the conjectures someone claims to have proved this week: Vojta’s and abc.</p>
+      <p><strong>Who it is for.</strong> Students who have had commutative algebra and basic algebraic geometry; Part A summarises the geometry needed, so a thorough knowledge of schemes is not required.</p>
+      <p><strong>Why read it.</strong> To judge what the announced proofs of abc and Vojta would mean, you need to understand how heights work in this field and why “effective Mordell” is more than Faltings. This is the standard, carefully written introduction to that language, with plenty of exercises.</p>
+      <p><strong>How to read it.</strong> Start with Part B (heights), then C and D; use Part A as a dictionary. Part E is the hardest. If you only want context for this week’s news, you can jump from Part B straight to F.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Worth reading</h2>
+    <ul class="lektury">
+      <li><a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/">AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</a> <span class="zrodlo">· Charlie Wood, Quanta Magazine</span> <span class="czas">20 min</span><br>
+        A model piece on an AI result: it carefully separates what has been proved from what is still open, and gives the floor to mathematical physicists who have known the problem for decades.</li>
+      <li><a href="https://arxiv.org/abs/2612.09198">The Alpöge–Claude proof of the Riemann hypothesis</a> <span class="zrodlo">· William D. Banks, arXiv</span> <span class="czas">90 min</span><br>
+        The first attempt to tell the RH proof in human language; if you are short of time, read sections 2 (“The shape of the argument”) and 9 (“Why √x?”).</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>It feels like finally being able to meet the integers for the first time.</blockquote>
+    <p>Levent Alpöge on the announced proof of the abc conjecture, post on X, December 7, 2026, quoted by Quanta Magazine</p>
+  </aside>
+
+</main>
+</body>
+</html>

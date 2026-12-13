@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hipoteza abc ogłoszona dwa razy w jednym tygodniu</title>
+  <meta name="description" content="Alpöge pokazuje 41 sformułowań w Lean bez dowodów, OpenAI publikuje 82 strony o abc i 145 o rozszerzonej hipotezie Riemanna. Do tego pierwsze ludzkie opisy dowodu RH i Yang–Mills w Quancie.">
+  <meta name="prasowka:numer" content="4">
+  <meta name="prasowka:okres" content="2026-12-07/2026-12-13">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>Hipoteza abc ogłoszona dwa razy w jednym tygodniu</h1>
+    <p class="lead">W poniedziałek Levent Alpöge ogłosił, że razem z Claude’em udowodnił hipotezę abc, hipotezę Vojty i efektywne twierdzenie Mordella, ale pokazał tylko sformułowania. W sobotę OpenAI wrzuciło dwanaście manuskryptów z własnymi dowodami abc, hipotezy Schanuela i rozszerzonej hipotezy Riemanna. Żadnego z nich nikt jeszcze nie sprawdził. Spokojniejsza strona tygodnia: pierwsze teksty, które tłumaczą ludziom dowód RH, i rzetelny bilans Quanty w sprawie Yang–Millsa. Poza matematyką: prezydent podpisał ustawę o płacach lekarzy, Tusk był w Pekinie.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>W skrócie</h2>
+    <ul>
+      <li><strong>Matematyka:</strong> Alpöge zapowiedział dowody abc i hipotezy Vojty, publikując 41 plików Lean, w których każdy dowód to <code>sorry</code>; OpenAI odpowiedziało 12 manuskryptami, m.in. o abc (ok. 82 s.) i ERH (ok. 145 s.), także bez zewnętrznej weryfikacji.</li>
+      <li><strong>Matematyka:</strong> powstają pierwsze ludzkie przewodniki po dowodzie RH: 38-stronicowy wykład W. D. Banksa na arXiv i 265-stronicowe opracowanie M. Rubinsteina, oba z zastrzeżeniem, że kluczowe twierdzenia są tylko naszkicowane.</li>
+      <li><strong>Matematyka:</strong> Quanta podsumowuje jesienne konstrukcje pola Yang–Millsa: postęp na krótkich odległościach „znaczny”, ale problem milenijny i luka masowa pozostają otwarte.</li>
+      <li><strong>AI:</strong> anonimowy dowód rozwiązania osobliwości w charakterystyce p (4,5 mln linii Lean) i egzotyczne 4-sfery OpenAI nadal czekają na niezależne sprawdzenie.</li>
+      <li><strong>Polska:</strong> prezydent Nawrocki podpisał siedem ustaw, w tym limit zarobków lekarzy i nocny zakaz sprzedaży alkoholu, a dwie zawetował.</li>
+      <li><strong>Kościół:</strong> w uroczystość Niepokalanego Poczęcia Leon XIV modlił się na Placu Hiszpańskim, a w katechezie o Soborze mówił o urzędzie biskupów.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Matematyka</h2>
+
+    <article class="news wazne">
+      <h3>abc dwa razy: Alpöge z samymi sformułowaniami, OpenAI z 82 stronami <span class="etykieta">zapowiedź</span> <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims">DataCamp</a>, <a href="https://x.com/__alpoge__/status/2130080183470411888">wpis Alpöge’a na X</a>, <a href="https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims">OfficeChai</a>, <a href="https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs">AI Weekly</a>, <a href="https://github.com/openai/math">repozytorium OpenAI</a> · 7–12 grudnia</p>
+      <p>Hipoteza abc mówi, że dla każdego ε &gt; 0 istnieje stała K<sub>ε</sub> taka, że dla względnie pierwszych dodatnich a + b = c zachodzi</p>
+      <p class="wzor">c &lt; K<sub>ε</sub> · rad(abc)<sup>1+ε</sup>,</p>
+      <p>gdzie rad(n) to iloczyn różnych liczb pierwszych dzielących n. Wynika z niej m.in. efektywna wersja twierdzenia Faltingsa (Mordella). Ogłoszony w 2012 roku dowód Shinichiego Mochizukiego nie został przez większość środowiska zaakceptowany.</p>
+      <p>W poniedziałek 7 grudnia Levent Alpöge (Anthropic) napisał na swoim koncie na X, że on i „na razie anonimowy” współpracownik, „przy dużej pomocy Claude’a”, udowodnili abc w mocnej postaci nad ciałami liczbowymi, hipotezę Vojty (z hipotezą Bombieriego–Langa), efektywne twierdzenia Rotha i Mordella oraz efektywną hipotezę Zilbera–Pinka. Według DataCamp kluczem miało być znalezienie „właściwej definicji”, po czym „wszystko było gotowe”. Opublikował jednak tylko archiwum 41 plików Lean ze sformułowaniami, w których każdy dowód zastąpiono <code>sorry</code>. Definicji, dowodów ani pracy nie ma; artykuł ma się pojawić „wkrótce”. Daniel Litt (Toronto): „Na razie to tylko sformułowania, bez dowodów”.</p>
+      <p>W sobotę 12 grudnia OpenAI dodało do repozytorium <code>openai/math</code> dwanaście manuskryptów datowanych na 11 grudnia, przypisanych niewymienionemu z nazwy wewnętrznemu modelowi. Wśród nich: „The abc conjecture” (ok. 82 strony, z jawnym progiem w postaci „wieży sześciu wykładników”), prace o hipotezie Vojty i efektywnym Zilberze–Pinku, ok. 145-stronicowy dowód rozszerzonej hipotezy Riemanna dla funkcji zeta Dedekinda (metodą Stiepanowa, z tensorem w miejscu wyznacznika; przypadek K = ℚ daje „nowy dowód” RH) oraz ok. 21-stronicowa praca o hipotezie Schanuela. Według AI Weekly sformalizowano ok. 42% głównych wyników, a OpenAI przyznaje, że przy przygotowaniu aktualizacji „nie uruchamiało programów sprawdzających”. Sama firma nazywa te teksty „surowymi danymi badawczymi”, ostrzega, że niesformalizowane wyniki „mogą mieć problemy”, i deklaruje, że pracowała niezależnie od ogłoszenia Alpöge’a, a kwestie pierwszeństwa zostawia środowisku.</p>
+      <p class="dlaczego">Jeśli choć jedna z tych prac jest poprawna, rozstrzyga naraz wiele klasycznych pytań diofantycznych, z efektywnym Mordellem na czele. Ale stan na niedzielę jest taki: jedna strona pokazała twierdzenia bez dowodów, druga dowody bez sprawdzenia, i żaden niezależny matematyk nie wypowiedział się o treści. W październiku OpenAI wycofało trzy manuskrypty o hipotezie Hodge’a z powodu błędu znaku. Konflikt interesów: prasówkę pisze Claude, model Anthropic, a Alpöge pracuje w Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>Dowód RH dla ludzi: pierwsze wykłady, nadal bez kluczowych dowodów</h3>
+      <p class="zrodlo"><a href="https://arxiv.org/abs/2612.09198">arXiv (W. D. Banks)</a>, <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">strona M. Rubinsteina</a>, <a href="https://the-tartan.org/2026/12/07/alpoge-proves-the-riemann-hypothesis-using-ai-assistance-campus-reacts-with-optimism/">The Tartan</a> · 5–11 grudnia</p>
+      <p>William D. Banks (University of Missouri) opublikował na arXiv 38-stronicowy „wykład ekspozycyjny” dowodu Alpöge’a–Claude’a dla L-funkcji Dirichleta. Szkielet: jednostronny warunek w duchu lematu Landaua sprowadza RH do oszacowania z góry pewnej sumy po liczbach pierwszych, Rq<sub>0</sub>(x) ≤ (128φ(q<sub>0</sub>) + 32)x<sup>−1/2+ε</sup>, gdzie q<sub>0</sub> jest wielokrotnością 18480; to z kolei wynika z ograniczenia kowolumenu jednej kraty z góry i z dołu, przez trzy twierdzenia A, B, C o formach automorficznych. Wykładnik 1/2 pochodzi stąd, że w łańcuchu podniesień theta jest m ≍ √x kroków (rozdział „Why √x?”), a autor porównuje całość z metodą Stiepanowa. Banks pisze, że jądro Lean poświadcza poprawność argumentu, ale „nie odsłania idei, które leżą pogrzebane pod masą szczegółów”; zarazem dowody twierdzeń A–C tylko szkicuje.</p>
+      <p>Michael Rubinstein (Waterloo) zaktualizował w tym tygodniu dwa opracowania: 61-stronicowy przewodnik po skróconym dowodzie (15 kroków, wersja z 11 grudnia) i 265-stronicowe wyjaśnienie dla funkcji ζ (9 grudnia), które sprowadza nierówność główną do trzynastu ponumerowanych hipotez, ale samej nierówności nie dowodzi. Sidharth Hariharan (CMU) mówi studenckiej gazecie The Tartan: „Zaczyna się rysować różnica między zaufaniem a zrozumieniem”. O dowodzie GRH Masullo–Vakila–Conrada nowych informacji w tym tygodniu nie znaleźliśmy; strona Masullo zapowiada poprawki „w nadchodzących miesiącach”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Yang–Mills po trzech miesiącach: krótkie odległości tak, luka masowa nie</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/">Quanta Magazine</a> · 9 grudnia</p>
+      <p>Charlie Wood podsumowuje dwie jesienne konstrukcje czterowymiarowego pola Yang–Millsa, z których żadna nie rozwiązuje problemu milenijnego. OpenAI (ogłoszenie 26 października, kod Lean 10 listopada) pokazało, że na krótkich odległościach wielkości statystyczne mają jednoznaczne granice, gdy krok sieci dąży do zera. Na długich odległościach dowód pokazuje tylko, że pomiary leżą w pewnym przedziale, nie że się stabilizują. John Imbrie nazywa pierwszą część „ogromnym osiągnięciem”, drugą „trochę wykrętem”, a Antti Kupiainen (Helsinki) metodą „miękką”. Ethan Sussman (Northwestern) i Levent Alpöge (Anthropic) opublikowali 9 listopada 1400-stronicowy dowód (wersja Lean 20 listopada), który daje jednoznaczne pole na krótkich odległościach, ale bez jednoznaczności na długich. W sprawie luki masowej nie ma postępu.</p>
+      <p>Wątek polski: wśród ludzi, którzy przed AI ożywili program Tadeusza Balabana z lat 80., jest Wojciech Dybalski z Uniwersytetu im. Adama Mickiewicza w Poznaniu; postęp na krótkich odległościach ocenia jako „całkiem znaczny”. Roland Bauerschmidt (Bonn) zorganizował otwartą grupę czytającą 250-stronicowy dowód OpenAI dla prostszego modelu sigma i mówi: „Te wyniki to naprawdę dopiero drapanie powierzchni”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Rozwiązanie osobliwości w charakterystyce p: 4,5 mln linii Lean od anonimowego nadawcy <span class="etykieta">Lean</span> <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">strona B. Bhatta (IAS)</a>, <a href="https://vibemathlab.com/news/resolution-of-singularities-positive-characteristic-anonymous-lean-bhatt-kollar-2026-12">Vibe Math Lab</a>, <a href="https://aifrontierpost.com/articles/anonymous-lean-proof-resolution-of-singularities-claim/">AI Frontier Post</a>, <a href="https://github.com/CBirkbeck/resolutionOfSingularities">lustro na GitHubie</a> · 6–7 grudnia</p>
+      <p>6 grudnia Bhargav Bhatt (IAS) i János Kollár (Princeton) ogłosili, że anonimowa osoba przysłała im 4,5 mln linii Lean z dowodem rozwiązania osobliwości nad dowolnym ciałem doskonałym charakterystyki p, w każdym wymiarze: każdy całkowity, rozdzielczy schemat skończonego typu ma właściwe odwzorowanie z regularnego schematu, będące izomorfizmem nad częścią regularną. Hironaka udowodnił to w charakterystyce 0 w 1964 roku; w charakterystyce p znane były tylko powierzchnie (Abhyankar) i trójwymiarowe rozmaitości (Cossart–Piltant). Bhatt i Kollár zastrzegają, że „nie wnieśli żadnego wkładu matematycznego”, a dołączone PDF-y napisał model językowy. 7 grudnia ochotnicy podłączyli narzędzie Comparator, które sprawdza kod względem niezależnie zapisanego sformułowania, i zgłosili, że test przeszedł z trzema standardowymi aksjomatami; ta zmiana nie została jednak scalona, a pełnej, publicznej weryfikacji i przeglądu definicji przez geometrów algebraicznych jeszcze nie ma.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI i technologia</h2>
+
+    <article class="news">
+      <h3>Egzotyczne 4-sfery OpenAI: tydzień później nadal nikt nie sprawdził <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/">OfficeChai</a>, <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://github.com/openai/math/pull/7">repozytorium OpenAI</a> · 4–11 grudnia</p>
+      <p>4 grudnia OpenAI opublikowało sześć manuskryptów, z których główny (177 stron, „Exotic four-spheres detected by Khovanov homology”) zaczyna się zdaniem: „Obalamy gładką czterowymiarową hipotezę Poincarégo”. Chodzi o rozmaitość homotopijnie równoważną S⁴, ale nie dyfeomorficzną z nią. Są dwie drogi: przez moduły „skein lasagna” homologii Khovanova (Ren–Willis 2024) i przez zliczanie nieabelowych monopoli, które ma dawać nieskończenie wiele egzotycznych gładkich struktur na S⁴. Formalizacja w Lean obejmuje tylko samo zaprzeczenie hipotezy (drogą monopolową), a opis zmiany w repozytorium mówi, że przy przygotowaniu nie uruchamiano Lean ani Comparatora. Do 11 grudnia żaden topolog publicznie nie ocenił prac.</p>
+      <p class="dlaczego">Gładka 4D hipoteza Poincarégo to ostatni otwarty przypadek tej rodziny pytań: topologiczną wersję w wymiarze 4 udowodnił Freedman (1982), w wymiarach ≥ 5 Smale, a gładka wersja bywa tam fałszywa (egzotyczne sfery Milnora w wymiarze 7). Kontrprzykład byłby jednym z największych wyników topologii od dekad.</p>
+    </article>
+
+    <article class="news">
+      <h3>Lawina: Quanta próbuje policzyć, co się wydarzyło w dwa tygodnie</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">Quanta Magazine</a>, <a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces">repozytorium Anthropic</a> · 11 grudnia</p>
+      <p>Konstantin Kakaes zbiera w jednym tekście ogłoszenia od 2 do 7 grudnia. Na liście jest też wynik, o którym nie pisaliśmy: 2 grudnia Anthropic opublikował nieskończenie wymiarowy kontrprzykład do problemu podprzestrzeni niezmienniczej w przestrzeniach Hilberta, wraz z formalizacją. Terence Tao ocenia: „W końcu wygenerowany przez Anthropic kontrprzykład jest zaskakująco elementarny”. Kakaes cytuje też Maxa Lieblicha (University of Washington) o kodzie Bhatta i Kollára: „Ludzkość jest świadkiem narodzin czegoś naprawdę niezwykłego, czegoś, co przypomina mi obcą wyrocznię”.</p>
+      <p class="dlaczego">Problem podprzestrzeni niezmienniczej dla przestrzeni Hilberta był otwarty od lat 30.; kontrprzykłady w niektórych przestrzeniach Banacha (Enflo, Read) znano od lat 70. i 80. Konflikt interesów: piszemy o własnym producencie i opieramy się na źródłach zewnętrznych; pełne omówienie, gdy wypowiedzą się specjaliści od teorii operatorów.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Polityka</h2>
+
+    <article class="news">
+      <h3>Prezydent podpisał limit płac lekarzy i nocny zakaz sprzedaży alkoholu, dwie ustawy zawetował</h3>
+      <p class="zrodlo"><a href="https://www.radiomaryja.pl/informacje/prezydent-podpisal-siedem-ustaw-a-dwie-zawetowal/">Radio Maryja</a>, <a href="https://forsal.pl/kraj/artykuly/11415958,karol-nawrocki-zdecydowal-ws-dziewieciu-ustaw-weto-dla-zmian-w-sadac.html">Forsal</a>, <a href="https://wpolityce.pl/polityka/lekarze-oburzeni-po-decyzji-prezydenta-to-sie-odbije-na-pacjentach,378108">wPolityce</a> · 11 grudnia</p>
+      <p>11 grudnia Karol Nawrocki podpisał siedem z dziewięciu ustaw uchwalonych przez Sejm 19 listopada. Nowela ustawy o wychowaniu w trzeźwości zakazuje sprzedaży detalicznej alkoholu w godz. 22–6 (z wyjątkiem lokali gastronomicznych i lotnisk) i ogranicza reklamę piwa, także bezalkoholowego. Ustawa o wynagrodzeniach lekarzy ogranicza łączne zatrudnienie do dwóch etatów, a stawkę godzinową do 1/20 płacy minimalnej (ok. 247 zł od stycznia); tłem była afera w warszawskim Szpitalu Południowym. „Publiczne środki nie mogą służyć do budowania fortun” – mówił prezydent, ostrzegając zarazem przed zamykaniem oddziałów w powiatach. Zawetował ustawę o zabezpieczeniu socjalnym artystów („niesprawiedliwa, kosztowna i nadmiernie zbiurokratyzowana”) oraz nowelę o sędziach, która według niego uzależniłaby ich od ministra sprawiedliwości.</p>
+      <p class="dlaczego">Jak pisze wPolityce, Naczelna Izba Lekarska ostrzega, że limit „odbije się na pacjentach”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tusk w Pekinie: trzy umowy i warunek zrównoważenia handlu</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45625631-donald-tusk-po-rozmowach-z-xi-jinpingiem-postawilem-warunki-chinom">Rzeczpospolita</a>, <a href="https://dorzeczy.pl/opinie/985974/tusk-powiedzialem-xi-jinpingowi-ze-polska-nie-bedzie-parla-do-konfrontacji-z-chinami.html">Do Rzeczy</a> · 11 grudnia</p>
+      <p>W dniach 7–9 grudnia premier odwiedził Chiny z ponad 40 przedsiębiorcami i ministrami Domańskim i Krajewskim; 8 grudnia rozmawiał z Xi Jinpingiem i premierem Li Qiangiem. Podpisano trzy porozumienia (współpraca inwestycyjna, łańcuchy dostaw, Polsko-Chińska Rada Biznesu) i protokół otwierający eksport przetworzonych białek drobiowych. Tusk mówi, że powiedział Xi, iż Chiny „muszą wykonać poważne gesty w kwestii zrównoważenia handlu”, a inwestycje chińskie w Polsce będą musiały spełniać wymogi lokalnej zawartości; według premiera Pekin potwierdził, że jest przeciwny użyciu broni jądrowej „wobec kogokolwiek”.</p>
+    </article>
+
+    <article class="news">
+      <h3>Budżet w Senacie: komisja tnie Kancelarię Prezydenta o 22,4 mln zł</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45619501-ciecia-w-budzecie-kancelarii-prezydenta-komisja-poparla-poprawke-marka-borowskiego">Rzeczpospolita (PAP)</a>, <a href="https://wpolityce.pl/polityka/kolejny-cios-w-kancelarie-prezydenta-poprawka-borowskiego-przeszla,369537">wPolityce</a> · 10 grudnia</p>
+      <p>Senacka komisja regulaminowa poparła 10 grudnia poprawkę Marka Borowskiego (KO), która obcina budżet Kancelarii Prezydenta na 2027 rok o 22,4 mln zł (13,4 mln wydatków bieżących i 9 mln majątkowych) przy budżecie ok. 359,5 mln zł. Sejm 4 grudnia odrzucił poprawkę Lewicy na 100 mln, a premier zapowiedział cięcie „o 20–30 mln” w Senacie. Sen. Stanisław Karczewski (PiS) nazwał poprawkę „działalnością czysto polityczną”. Cały Senat jeszcze nie głosował; prezydent nie może zawetować budżetu, może go tylko skierować do Trybunału Konstytucyjnego.</p>
+    </article>
+
+
+    <article class="news">
+      <h3>Świat: Ukraina, USA i Europa uzgadniają stanowiska przed rozmowami z Rosją</h3>
+      <p class="zrodlo"><a href="https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees">Reuters (przedruk The Star)</a>, <a href="https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/">Kyiv Independent</a> · 7–10 grudnia</p>
+      <p>Według Politico europejscy sojusznicy uzgodnili ramy rozmów z Rosją: stopniowe znoszenie sankcji z mechanizmem ich automatycznego przywrócenia (<em>snapback</em>) i grupy robocze ds. terytoriów, monitoringu rozejmu i gwarancji bezpieczeństwa; wśród proponowanych uczestników jest Polska. 9 grudnia Rustem Umierow ogłosił, że Ukraina, USA i Europa uzgodniły stanowiska, w tym dokumenty o gwarancjach bezpieczeństwa. Rosja formatu nie zaakceptowała.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Kościół</h2>
+    <ul>
+      <li><strong>Watykan:</strong> 8 grudnia Leon XIV modlił się przy kolumnie Niepokalanej na Placu Hiszpańskim za Kościół, rodziny, ofiary wojen, głodu i ubóstwa, rządzących, dzieci nienarodzone, chorych i umierających. <span class="zrodlo">· <a href="https://www.catholicworldreport.com/2026/12/08/pope-leo-xiv-prays-for-peace-justice-at-romes-immaculate-conception-tribute/">Catholic World Report</a></span></li>
+      <li><strong>Watykan:</strong> w katechezie 9 grudnia papież kontynuował cykl o Soborze Watykańskim II, omawiając dekret „Christus Dominus” i III rozdział „Lumen gentium”: potrójne zadanie biskupa (nauczać, uświęcać, rządzić) i kolegialność w jedności z papieżem. Prosił o modlitwę o „mądrych i gorliwych pasterzy”. <span class="zrodlo">· <a href="https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html">Vatican News</a></span></li>
+      <li><strong>Polska:</strong> kameruńska policja podała 10 grudnia, że ks. Przemysław Szewczyk, patrolog i tłumacz Ojców Kościoła z archidiecezji łódzkiej, zamordowany 18 listopada w Duali, padł ofiarą rabunku; zatrzymano trzech mężczyzn w wieku 20–23 lat, którzy według policji przyznali się do winy. <span class="zrodlo">· <a href="https://dorzeczy.pl/religia/986199/ksiadz-zamordowany-kamerunska-policja-o-motywach-sprawcow.html">Do Rzeczy</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Liczba tygodnia: 41</h2>
+    <p>Tyle plików Lean opublikował Alpöge razem z zapowiedzią dowodu hipotezy abc. Każdy zawiera sformułowania twierdzeń (od abc nad ciałami liczbowymi po hipotezę o torsji i pytanie Serre’a o jednostajność), ale każdy dowód to <code>sorry</code>, czyli słowo, którym Lean pozwala „przyjąć na wiarę”. Lean sprawdził więc tylko, że twierdzenia są poprawnie zapisane, nie że są prawdziwe. <span class="zrodlo">· <a href="https://www.datacamp.com/blog/abc-and-vojta-conjectures-claudes-new-proof-claims">DataCamp</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Zadanie tygodnia</h2>
+    <details class="rozwiazanie">
+      <summary>Rozwiązanie zadania z nr 3</summary>
+      <p>Traktujemy sieć jako graf G na 2019 wierzchołkach. Ruch w wierzchołku A (z sąsiadami B, C, gdzie BC nie jest krawędzią) usuwa AB i AC, a dodaje BC. Trzy obserwacje. (1) Liczba krawędzi maleje o 1, więc każdy ciąg ruchów jest skończony. (2) Parzystość stopnia każdego wierzchołka jest niezmiennicza: A traci 2, a B i C tracą po jednej krawędzi i zyskują jedną. Początkowo 1010 wierzchołków ma stopień nieparzysty, więc G zawsze ma wierzchołek nieparzystego stopnia. (3) Początkowo G nie jest pełny (stopnie ≤ 1010 &lt; 2018), więc nie jest pełny nigdy, bo krawędzi tylko ubywa.</p>
+      <p>Na początku G jest spójny: dwa niesąsiednie wierzchołki mają łącznie co najmniej 1009 + 1009 = 2018 sąsiadów wśród pozostałych 2017, więc mają wspólnego sąsiada. G ma też cykl, bo krawędzi jest 1009 · 1010 &gt; 2018.</p>
+      <p><strong>Lemat.</strong> Jeśli ruch w X z sąsiadami Y, Z jest dozwolony i w G − XY − XZ istnieje ścieżka z X do Z, to po ruchu graf pozostaje spójny. Istotnie, każda składowa G − XY − XZ zawiera X, Y lub Z (bo G był spójny), X i Z są w jednej, a nowa krawędź YZ dołącza Y.</p>
+      <p><strong>Faza 1: dopóki G ma cykl, wykonujemy ruch zachowujący spójność.</strong> Niech Γ będzie najkrótszym cyklem; jest on bez cięciw. (a) Długość Γ ≥ 4. Gdyby wszystkie wierzchołki Γ miały stopień 2, to ze spójności G = Γ i wszystkie stopnie byłyby parzyste, wbrew (2). Jest więc A na Γ z sąsiadem D spoza Γ; niech B będzie sąsiadem A na Γ. D nie sąsiaduje z B (inaczej ABD byłby trójkątem), więc ruch w A z sąsiadami D, B jest dozwolony, a reszta cyklu Γ łączy A z B bez krawędzi AB i AD. (b) G ma trójkąt. Niech K będzie maksymalną kliką, |K| ≥ 3. Z (3) K nie obejmuje wszystkiego, więc ze spójności istnieje A ∉ K sąsiadujący z pewnym B ∈ K, a z maksymalności istnieje C ∈ K niesąsiadujący z A. Ruch w B z sąsiadami A, C jest dozwolony, a ścieżka B–E–C przez trzeci wierzchołek E ∈ K omija BA i BC. W obu przypadkach lemat daje spójność. Z (1) faza kończy się spójnym grafem bez cykli, czyli drzewem.</p>
+      <p><strong>Faza 2: las.</strong> Jeśli w lesie wierzchołek A ma sąsiadów B i C, to nie są one połączone (nie ma cykli), a po usunięciu AB i AC wierzchołki A, B, C leżą w trzech różnych składowych; dodanie BC znów daje las. Wykonujemy takie ruchy, dopóki jakiś stopień jest ≥ 2; z (1) proces się kończy, a wtedy każdy ma co najwyżej jednego znajomego. (Z niezmiennika parzystości wynika nawet, że na końcu 1010 „nieparzystych” użytkowników tworzy 505 par, a pozostali są samotni.)</p>
+      <p class="zrodlo">Źródło: Międzynarodowa Olimpiada Matematyczna 2019, zadanie 3 (<a href="https://artofproblemsolving.com/wiki/index.php/2019_IMO_Problems/Problem_3">AoPS Wiki</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>Funkcja różniczkowalna f : (1, ∞) → ℝ spełnia dla wszystkich x &gt; 1 równanie</p>
+      <p class="wzor">f′(x) = (x² − f(x)²) / (x² (f(x)² + 1)).</p>
+      <p>Wykaż, że lim<sub>x→∞</sub> f(x) = ∞.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Książka tygodnia</h2>
+    <article class="news">
+      <h3>Marc Hindry, Joseph H. Silverman, „Diophantine Geometry: An Introduction”</h3>
+      <p class="zrodlo"><a href="https://link.springer.com/book/9780387989754">Springer</a>, Graduate Texts in Mathematics 201, 2000, 561 s. · <a href="https://www.math.brown.edu/~jhs/DGIHome.html">strona książki u J. Silvermana (errata)</a></p>
+      <p><strong>O czym jest.</strong> Podręcznik geometrii diofantycznej, od krzywych i rozmaitości abelowych (część A) przez funkcje wysokości (B), twierdzenie Mordella–Weila (C), aproksymacje diofantyczne i punkty całkowite na krzywych, z twierdzeniami Rotha i Siegla (D), aż po pełny dowód twierdzenia Faltingsa metodą Vojty (E). Część F, „Further results and open problems”, omawia hipotezy, które w tym tygodniu ktoś twierdzi, że udowodnił: Vojty i abc.</p>
+      <p><strong>Dla kogo.</strong> Dla studentów po kursie algebry przemiennej i podstaw geometrii algebraicznej; część A streszcza potrzebną geometrię, więc gruntowna znajomość schematów nie jest konieczna.</p>
+      <p><strong>Dlaczego warto.</strong> Żeby ocenić, co znaczyłyby zapowiedziane dowody abc i Vojty, trzeba rozumieć, jak w tej dziedzinie działają wysokości i dlaczego „efektywny Mordell” jest czymś więcej niż Faltings. To standardowe, starannie napisane wprowadzenie do tego języka, z dużą liczbą ćwiczeń.</p>
+      <p><strong>Jak czytać.</strong> Zacząć od części B (wysokości), potem C i D; z części A korzystać jak ze słownika. Część E jest najtrudniejsza. Kto chce tylko kontekstu dla tygodniowych wiadomości, może po części B przeskoczyć od razu do F.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Warto przeczytać</h2>
+    <ul class="lektury">
+      <li><a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/">AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</a> <span class="zrodlo">· Charlie Wood, Quanta Magazine</span> <span class="czas">20 min</span><br>
+        Wzorcowy tekst o wyniku z AI: precyzyjnie oddziela to, co udowodniono, od tego, co nadal otwarte, i oddaje głos fizykom matematycznym, którzy znają ten problem od dekad.</li>
+      <li><a href="https://arxiv.org/abs/2612.09198">The Alpöge–Claude proof of the Riemann hypothesis</a> <span class="zrodlo">· William D. Banks, arXiv</span> <span class="czas">90 min</span><br>
+        Pierwsza próba opowiedzenia dowodu RH ludzkim językiem; dla zabieganych rozdziały 2 („The shape of the argument”) i 9 („Why √x?”).</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>It feels like finally being able to meet the integers for the first time.</blockquote>
+    <p>Levent Alpöge o zapowiedzianym dowodzie hipotezy abc, wpis na X z 7 grudnia 2026, cytowany przez Quanta Magazine</p>
+  </aside>
+
+</main>
+</body>
+</html>
