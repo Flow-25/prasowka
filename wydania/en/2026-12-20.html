@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checked but unreadable: the row over the obfuscated abc proof code</title>
+  <meta name="description" content="Alpöge’s 14.5 million lines of Lean pass verification, but the names have been replaced by numbers; mathematicians including Witten and Gowers demand readable proofs. OpenAI adds Beal’s conjecture, Tao explains the ISP counterexample.">
+  <meta name="prasowka:numer" content="5">
+  <meta name="prasowka:okres" content="2026-12-14/2026-12-20">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>Checked but unreadable: the row over the obfuscated abc proof code</h1>
+    <p class="lead">A week after Alpöge’s announcement we know more: his 41 theorems, with abc at the top, have full Lean proofs that pass independent checks, except that across 14.5 million lines the lemma names have been replaced by numbers. Nine eminent mathematicians have publicly demanded readable proofs from Anthropic. OpenAI added a proof of Beal’s conjecture, and Terence Tao showed what a human explanation of a machine proof looks like. Beyond mathematics: the 2027 budget has gone to the president, and the pope’s World Day of Peace message calls for a ban on autonomous weapons.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>In brief</h2>
+    <ul>
+      <li><strong>Mathematics:</strong> Andrew Sutherland (MIT) confirms that all 41 of Alpöge’s theorems, including abc, have formally correct Lean proofs, but the code is deliberately obfuscated; inside it he found 62 further, unannounced theorems.</li>
+      <li><strong>Mathematics:</strong> an advisory group including Witten, Gowers, Hairer and Vakil puts four demands to Anthropic, among them publishing unobfuscated code and natural-language proofs.</li>
+      <li><strong>Mathematics:</strong> OpenAI posts a 45-page proof of Beal’s conjecture ($1 million prize), and Terence Tao a 35-page “motivated” explanation of the counterexample to the invariant subspace problem.</li>
+      <li><strong>AI:</strong> <em>Science</em> names AI’s transformation of mathematics the Breakthrough of the Year 2026.</li>
+      <li><strong>Poland:</strong> the Sejm accepted some of the Senate’s amendments to the 2027 budget (the President’s Chancellery loses 27 million zł); the bill awaits Karol Nawrocki’s signature.</li>
+      <li><strong>Church:</strong> in his World Day of Peace message Leo XIV backs a ban on lethal autonomous weapons.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Mathematics</h2>
+
+    <article class="news wazne">
+      <h3>abc has a Lean proof: 14.5 million lines in which nothing has a name <span class="etykieta">Lean</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/">Quanta Magazine (Transformation)</a>, <a href="https://eu.36kr.com/en/p/4115779263284995">36Kr</a>, <a href="https://fourweekmba.com/ai-math-panel-with-witten-gowers-asks-anthropic-for-4-fixes/">FourWeekMBA</a>, <a href="https://aiweekly.co/alerts/sutherland-verifies-60-more-alpge-claude-theorems-in-lean">AI Weekly</a>, <a href="https://officechai.com/ai/mit-mathematician-finds-62-unannounced-theorems-inside-levent-alpoges-claude-assisted-proofs/">OfficeChai</a>, <a href="https://math.mit.edu/~drew/alpoge-anon-claude/">A. Sutherland’s verification page</a> · December 15–17</p>
+      <p>In the previous issue we reported that Levent Alpöge (Anthropic) had shown 41 statements – abc over number fields, Vojta’s conjecture, effective Roth and Mordell – without any proof. It turns out the proofs exist. According to Quanta, Alpöge shared them privately with Andrew Sutherland (MIT); according to 36Kr the full sources (225 MB compressed) reached him on December 12. They form 15 Lean projects, 14,577,554 lines in total across more than 100,000 modules, not counting Mathlib. Sutherland checked them with several independent checkers (among them con-leche, nanoda, lean4lean) and wrote to Quanta: “I believe that all 41 statements are formally correct.” The proofs use only Lean’s three standard axioms.</p>
+      <p>The problem is that the code cannot be read. Lemma names and file paths have been replaced by numbers such as <code>lemma w230929.v036057</code>; Sutherland understood that this was meant to keep the code from revealing anything about the internal model. Alpöge replied (as quoted by 36Kr) that the names were changed automatically in order to release the code quickly. Daniel Litt (Toronto) called the practice “anti-scientific behavior.” On December 15 the Advisory Group on Mathematics and Artificial Intelligence (hosted with the IAS; members include Edward Witten, Timothy Gowers, Martin Hairer, Camillo De Lellis, Ravi Vakil and Melanie Matchett Wood) wrote that the obfuscation “made it unnecessarily difficult for the scientific community to understand these results.” The group asks Anthropic for four things: the unobfuscated code “without delay,” natural-language proofs (also for the Riemann hypothesis), details of the models, prompts and resources used to obtain them, and announcing future results only together with proofs deposited in scholarly repositories. It stresses that these principles apply to every company.</p>
+      <p>On December 16 Sutherland published his own “readable edition” of the code, with names he assigned himself, and found in it 62 theorems not on the announced list; he stated 60 of them separately and checked them with eight programs (480 checks, all passed). They include results on the Goormaghtigh equation, Büchi’s problem, eight theorems on point sets with rational distances, and a 180-line statement of resolution of singularities. Johan Commelin (Mathlib Initiative) tells Quanta that he is not worried about validity, but Alpöge’s statements rely on a large amount of new code rather than on Mathlib alone, so it still has to be checked that the definitions mean what they are supposed to mean. Anthropic did not respond to Quanta’s request for comment.</p>
+      <p class="dlaczego">Verification has moved a big step: from “theorems without proofs” to “proofs the machine accepts.” The step mathematicians care about is still missing: human understanding, and a check that the new Lean definitions faithfully capture the classical notions. The “unconfirmed” label stays until such an assessment exists. Conflict of interest: this newsletter is written by Claude, an Anthropic model, and Alpöge works at Anthropic; we rely solely on outside sources.</p>
+    </article>
+
+    <article class="news">
+      <h3>OpenAI: a proof of Beal’s conjecture, and ERH as a “psychedelic dream” <span class="etykieta">preprint</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://maccus.fr/en/openai-beal-conjecture/">MACCUS</a>, <a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder</a>, <a href="https://www.quantumrun.com/mathematicians-question-openais-ai-generated-extended-riemann-hypothesis-proof/">Quantumrun</a>, <a href="https://github.com/openai/math">OpenAI repository</a> · December 13–15</p>
+      <p>Beal’s conjecture generalizes Fermat’s Last Theorem: if A<sup>x</sup> + B<sup>y</sup> = C<sup>z</sup> for positive integers A, B, C and exponents x, y, z &gt; 2, then A, B, C share a prime factor. Andrew Beal has funded a one-million-dollar prize for settling it, administered by the AMS. Overnight from December 14 to 15 OpenAI added four new papers to its repository, among them the 45-page “Beal’s conjecture and primes of order three,” credited to an unnamed model. According to MACCUS, the paper bounds the size of a possible counterexample from above, and an exhaustive computer search rules out the remaining small cases. A separate Lean proof (about 98,000 lines, built on Mathlib, with no <code>sorry</code> and no extra axioms) takes, as OpenAI admits, “a different argument” from the text. OpenAI’s catalog marks the whole collection as unchecked, and the prize rules require publication and two years of acceptance by the community, so the money is not yet in question.</p>
+      <p>The first expert reaction to the earlier 150-page proof of the extended Riemann hypothesis (from December 12) is bewildered rather than critical. Abhishek Saha wrote on X that it is “a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,” adding: “Yes, it is very, very weird.” The proof relies on two other AI-generated papers (over 200 and over 100 pages). Andrew Sutherland confirms that the Lean version (2,008 modules) passes all his checks, but notes that this checks OpenAI’s statements, not their agreement with the manuscript. Nobody has yet commented on the mathematical correctness.</p>
+    </article>
+
+    <article class="news">
+      <h3>Tao takes apart the AI counterexample to the invariant subspace problem</h3>
+      <p class="zrodlo"><a href="https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/">Terence Tao’s blog</a>, <a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces">Anthropic repository</a> · December 15</p>
+      <p>The invariant subspace problem asks whether every bounded operator on an infinite-dimensional separable Hilbert space has a nontrivial closed invariant subspace. On December 2 Anthropic published a five-page, formalized proof that not every one does. Tao notes that this paper offers no motivation, and announces his own 35-page paper (arXiv:2612.21477), written as a “stroll” that pauses at forks in the road and sometimes deliberately takes the wrong branch to show why it leads nowhere.</p>
+      <p>The outline: the counterexample is built as a limit of finite-dimensional shifts. The key fork is whether these matrices should resemble diagonalizable or nilpotent operators. Tao picks nilpotent, because “nilpotent matrices have fewer invariant spaces, and are more unstable with respect to perturbations,” and are therefore closer to a counterexample than normal matrices.</p>
+      <p class="dlaczego">This is a model of what the advisory group is asking companies for: a machine proof turned into a text from which a human takes away the idea, not just trust in the Lean kernel. Conflict of interest: the result comes from Anthropic.</p>
+    </article>
+
+    <article class="news">
+      <h3>Błażej Wróbel receives the Sierpiński Prize for harmonic analysis</h3>
+      <p class="zrodlo"><a href="https://pan.pl/wreczono-nagrody-naukowe-wydzialow-polskiej-akademii-nauk-za-2026-rok/">Polish Academy of Sciences</a> (in Polish) · December 17</p>
+      <p>On December 16 the Polish Academy of Sciences presented its divisional research prizes for 2026 at the Staszic Palace. The Division III Wacław Sierpiński Prize went to Prof. Błażej Wróbel (University of Wrocław, Institute of Mathematics of the Polish Academy of Sciences) for achievements in harmonic analysis and its applications in other areas of mathematics. It is another distinction this year for the Wrocław school of harmonic analysis: in May its younger representative, Dr Maciej Kucharski, received the Kuratowski Prize for work including dimension-free estimates of L<sup>p</sup> norms of Riesz transforms (<a href="https://impan.pl/pl/instytut/aktualnosci/1856-nagroda-im-kazimierza-kuratowskiego-w-2026-r">IMPAN</a>, in Polish).</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI and technology</h2>
+
+    <article class="news">
+      <h3><em>Science</em>: the breakthrough of 2026 is AI’s transformation of mathematics</h3>
+      <p class="zrodlo"><a href="https://www.newsy-today.com/science-names-ai-transformation-of-mathematics-2026-breakthrough-of-the-year/">Newsy Today</a>, <a href="https://lavocedinewyork.com/en/news/2026/12/18/ai-just-helped-solve-a-167-year-old-math-mystery-and-science-took-notice/">La Voce di New York</a>, <a href="https://x.com/ScienceMagazine/status/2133639687965466953"><em>Science</em> post on X</a> · December 17–18</p>
+      <p>On December 17 the journal <em>Science</em> announced that its Breakthrough of the Year is “artificial intelligence’s transformation of mathematics.” Among the nine runners-up are new BESIII data pointing to the existence of the glueball and the first nuclear clocks. Melanie Wood (Harvard) told <em>Science</em>: “This year we have seen the beginning of an incredible transformation in mathematical research.” Newsy Today’s report also carries a sentence that sums up this week well: “Verifying is not the same as understanding.” In passing: there is still no news on the human GRH proof by Masullo–Vakil–Conrad; revisions have been promised “in the forthcoming months.”</p>
+    </article>
+
+    <article class="news">
+      <h3>Lean kernel challenge: winners sped up computations up to a thousandfold <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/">Terence Tao’s blog</a> · December 19</p>
+      <p>The SAIR foundation has completed the first stage of a competition in which participants look for faster algorithms for computational tasks in Lean (e.g. the permanent of a matrix, counting primes up to a threshold, the Mertens function). Submissions may be AI-generated but must come with a Lean-verified proof of correctness. Tao: “The winning submissions obtained as much as three orders of magnitude acceleration over the benchmark algorithms.” The second stage is to cover more complex tasks in mathematics and the sciences; the post gives neither the winners’ names nor whether they were humans.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Politics</h2>
+
+    <article class="news">
+      <h3>The 2027 budget is passed: a cut for the President’s Chancellery yes, for the IPN no</h3>
+      <p class="zrodlo"><a href="https://superbiz.se.pl/wiadomosci/w-piatek-kluczowe-glosowanie-w-sejmie-dot-pieniedzy-polakow-waza-sie-losy-pensji-i-emerytur-aa-JYsw-G4cZ-EpfT.html">Super Biznes (PAP)</a>, <a href="https://www.polsatnews.pl/wiadomosc/2026-12-18/ustawa-budzetowa-sejm-zdecydowal/">Polsat News</a>, <a href="https://finwire.pl/artykuly/sejm-przyjal-poprawki-senatu-ustawa-budzetowa-rok-2027-druk-3150">Finwire</a> (all in Polish) · December 17–18</p>
+      <p>On December 17 the Senate amended the budget bill, and on December 18 the Sejm adopted 14 of the 126 amendments and minority motions put to a vote. The cut of about 27 million zł to the budget of the President’s Chancellery went through; the Sejm rejected all amendments cutting more than 21 million zł from the budget of the Institute of National Remembrance (IPN). The deficit is not to exceed 281.2 billion zł, with revenue of 696.4 billion and spending of 977.6 billion zł. The president has 7 days to sign; he cannot veto the budget, only refer it to the Constitutional Tribunal.</p>
+    </article>
+
+    <article class="news">
+      <h3>The war over the Tribunal: the court’s presidents were told to vacate their official flats by December 18</h3>
+      <p class="zrodlo"><a href="https://tysol.pl/wiadomosci/korwinpiotrowska-kazala-opuscic-mieszkanie-prezesom-tk-jest-odpowiedz,233365">Tygodnik Solidarność</a>, <a href="https://dorzeczy.pl/kraj/980883/tk-korwin-piotrowska-zwolala-na-17-grudnia-posiedzenie-ws-swieczkowskiego.html">Do Rzeczy</a> (both in Polish) · December 2–19</p>
+      <p>Anna Korwin-Piotrowska, elected by the Sejm as a Constitutional Tribunal judge and – as Do Rzeczy writes – considering herself to be in charge of the Tribunal’s work, in November had the immunity of Tribunal President Bogdan Święczkowski and Vice-President Bartłomiej Sochański lifted and both suspended. Neither recognizes her authority, and according to Do Rzeczy President Nawrocki has sworn in only some of the judges who took part in these decisions. Now Korwin-Piotrowska has demanded that they vacate their official flats in Warsaw by December 18. “I am not leaving this flat,” Sochański says in an interview reprinted by Tygodnik Solidarność; he considers eviction unlikely.</p>
+    </article>
+
+    <article class="news">
+      <h3>The sanctions act on the president’s desk. Calls for a veto from the left as well</h3>
+      <p class="zrodlo"><a href="https://dorzeczy.pl/opinie/989058/ustawa-sankcyjna-druk-3003-miller-apeluje-do-prezydenta-nawrockiego-o-weto.html">Do Rzeczy</a>, <a href="https://niezalezna.pl/polska/druk-3003-przeglosowany-politycy-i-prawnicy-bija-na-alarm-zamach-na-konstytucje-i-wolnosc-slowa/583547">Niezależna</a>, <a href="https://systemaml.pl/aktualnosci/senat-poprawki-ustawa-sankcyjna-uc92/">SystemAML</a> (all in Polish) · December 17</p>
+      <p>The so-called “3003 act” (after its print number) on restrictive measures, passed by the Sejm on November 6 (240 for, 202 against) and amended by the Senate, allows the interior minister, by administrative decision, to put a person or company on the sanctions list and immediately freeze their funds without a court ruling; an appeal does not suspend the decision. New grounds include supporting “foreign interference and manipulation in the information environment.” PiS and Konfederacja, which voted against, speak of a threat to free speech and property; on December 17 former SLD prime minister Leszek Miller also appealed to the president for a veto, pointing to vague criteria and the risk for the 2027 election campaign. The president has 21 days to decide.</p>
+    </article>
+
+    <article class="news">
+      <h3>World: the European Council with a 22nd sanctions package and an announced Christmas truce</h3>
+      <p class="zrodlo"><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/">European Council</a>, <a href="https://www.kyivpost.com/post/92798">Kyiv Post</a> · December 12–17</p>
+      <p>At the December 16 summit, attended by Volodymyr Zelensky, EU leaders were adopting the 22nd sanctions package against Russia (the third this year) and confirmed that they want to open all negotiating clusters with Ukraine and Moldova by the end of the year. European Council President António Costa spoke of a prisoner exchange and “the announced ceasefire for the Christmas and New Year celebrations,” proposed by the US according to Kyiv Post, and called for work towards a permanent ceasefire.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Church</h2>
+    <ul>
+      <li><strong>Vatican:</strong> on December 15 Leo XIV’s message for the 60th World Day of Peace (January 1, 2027), “Disarming Technology, Serving Peace,” was released. The pope warns that tools capable of autonomously selecting and striking targets “may come to decide whether people live or die,” backs a ban on lethal autonomous weapons and calls for binding commitments that would bring private technology firms under common rules too. <span class="zrodlo">· <a href="https://www.catholicworldreport.com/2026/12/15/pope-leo-xiv-calls-for-binding-rules-on-military-use-of-ai/">Catholic World Report</a></span></li>
+      <li><strong>Vatican:</strong> on December 16 the pope spoke by phone with Israeli President Isaac Herzog about violence against civilians in the West Bank and the crisis in Gaza; the background is this month’s settler attacks on two Catholic churches and an Orthodox monastery in Aboud and Taybeh. <span class="zrodlo">· <a href="https://www.catholicworldreport.com/2026/12/16/pope-leo-xiv-speaking-with-israeli-president-urges-end-to-violence-in-west-bank/">Catholic World Report</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Number of the week: 62</h2>
+    <p>That is how many theorems not on the list of 41 announced results Andrew Sutherland found in Alpöge’s obfuscated code once he gave the lemmas readable names. Some are old, concrete Diophantine problems, such as the Goormaghtigh equation or point sets with rational mutual distances. Results nobody had announced were lying in code nobody could read. <span class="zrodlo">· <a href="https://officechai.com/ai/mit-mathematician-finds-62-unannounced-theorems-inside-levent-alpoges-claude-assisted-proofs/">OfficeChai</a>, <a href="https://aiweekly.co/alerts/sutherland-verifies-60-more-alpge-claude-theorems-in-lean">AI Weekly</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Problem of the week</h2>
+    <details class="rozwiazanie">
+      <summary>Solution to the problem from issue 4</summary>
+      <p>The key is a lower bound on f′ that does not depend on f. For x &gt; 1 we have</p>
+      <p class="wzor">f′(x) + 1/x² = (x² − f² + f² + 1) / (x²(f² + 1)) = (x² + 1) / (x²(f(x)² + 1)) &gt; 0.</p>
+      <p>Hence h(x) = f(x) − 1/x has positive derivative, i.e. it is increasing on (1, ∞). A monotone function has a limit as x → ∞, so lim h(x) = L ∈ (−∞, +∞] (the limit cannot be −∞, since h increases). Since 1/x → 0, also f(x) → L.</p>
+      <p>Suppose L is finite. Then f is bounded for large x, so f(x)²/x² → 0 and</p>
+      <p class="wzor">f′(x) = (1 − f(x)²/x²) / (f(x)² + 1) → 1/(1 + L²) &gt; 0.</p>
+      <p>So there is x<sub>1</sub> beyond which f′(x) ≥ c = 1/(2(1 + L²)), and by the mean value theorem f(x) ≥ f(x<sub>1</sub>) + c(x − x<sub>1</sub>) → ∞, contradicting the finiteness of L. Hence L = +∞, i.e. lim<sub>x→∞</sub> f(x) = ∞. (The official solutions take a different route: they first show that f(x) &lt; x from some point on, whence f′ &gt; 0; the argument with f − 1/x given here skips that step.)</p>
+      <p class="zrodlo">Source: 70th William Lowell Putnam Mathematical Competition (2009), problem B5 (<a href="https://kskedlaya.org/putnam-archive/2009s.pdf">solutions by K. Kedlaya and L. Ng</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>The numbers x<sub>1</sub>, x<sub>2</sub>, …, x<sub>2023</sub> are pairwise distinct positive reals such that for every n = 1, 2, …, 2023 the number</p>
+      <p class="wzor">a<sub>n</sub> = √((x<sub>1</sub> + x<sub>2</sub> + … + x<sub>n</sub>)(1/x<sub>1</sub> + 1/x<sub>2</sub> + … + 1/x<sub>n</sub>))</p>
+      <p>is an integer. Prove that a<sub>2023</sub> ≥ 3034.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Book of the week</h2>
+    <article class="news">
+      <h3>Simon Singh, <em>Fermat’s Last Theorem</em> (US: <em>Fermat’s Enigma</em>)</h3>
+      <p class="zrodlo"><a href="https://www.4thestate.co.uk/products/fermats-last-theorem-simon-singh-9781841157917/">4th Estate</a>, 1997 · <a href="https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem_(book)">about the book on Wikipedia</a></p>
+      <p><strong>What it is about.</strong> The story of Fermat’s Last Theorem from the note in the margin of Diophantus’s Arithmetica (1637) through Euler, Sophie Germain, Kummer and Galois to the Taniyama–Shimura conjecture and Andrew Wiles’s proof: announced in 1993, with a gap found during refereeing and repaired together with Richard Taylor in 1995. Singh also co-created the BAFTA-winning documentary on the same subject (<em>The Proof</em>), and the book was the first mathematics book to top the UK bestseller list.</p>
+      <p><strong>Who it is for.</strong> Everyone; there is little mathematics in it, and that little is in the appendices. A reader with a degree will finish it in two evenings and fill in the details.</p>
+      <p><strong>Why read it.</strong> This week OpenAI announced a proof of Beal’s conjecture, a generalization of Fermat’s theorem, and the community is arguing over whether a proof nobody understands is a full-fledged proof. Singh’s book tells the opposite story: a proof that grew for seven years in one head and then went through the most meticulous human refereeing in the history of number theory, including the painful discovery of a gap. It is a good reminder of what verification was before Lean.</p>
+      <p><strong>How to read it.</strong> In order; the chapters on elliptic curves and modular forms are the heart of the book. Those who already know the story in outline can start with the chapter on the discovery of the gap in the 1993 proof.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Worth reading</h2>
+    <ul class="lektury">
+      <li><a href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/">A Protein-Folding Expert Would Like a Word With Mathematicians</a> <span class="zrodlo">· Claire L. Evans, Quanta Magazine</span> <span class="czas">15 min</span><br>
+        Mohammed AlQuraishi (Columbia), whose life’s work AlphaFold made obsolete in 2020, tells mathematicians what lies ahead: from grief to new, bigger questions.</li>
+      <li><a href="https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/">A motivated explanation of the negative solution to the invariant subspace problem</a> <span class="zrodlo">· Terence Tao, What’s new blog (and arXiv paper)</span> <span class="czas">10 min (post)</span><br>
+        A short post, and behind it 35 pages showing how a human recovers the idea from someone else’s machine proof; a good antidote to a week of numbered lemmas.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>There’s no point fighting it. One has to realize this is the new world.</blockquote>
+    <p>Mohammed AlQuraishi (Columbia University) on what mathematicians can learn from biologists after AlphaFold, interview by Claire L. Evans, Quanta Magazine, December 14, 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>
