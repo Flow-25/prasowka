@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI announces a proof of the Birch and Swinnerton-Dyer conjecture</title>
+  <meta name="description" content="896 pages and 23,600 Lean files: OpenAI claims to have proved the rank part of BSD. The formal proof passes 48 checks at MIT; no human has read it yet. Quanta looks back on the year.">
+  <meta name="prasowka:numer" content="6">
+  <meta name="prasowka:okres" content="2026-12-21/2026-12-27">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>OpenAI announces a proof of the Birch and Swinnerton-Dyer conjecture</h1>
+    <p class="lead">On the Saturday before this week, the evening of December 19, OpenAI pushed to its repository an 896-page proof of the rank part of the BSD conjecture – the third Millennium Prize Problem announced since September as solved by AI. The formal version in Lean passed all of Andrew Sutherland’s checks, but no one has yet checked the text, and the Clay Institute has taken no position. Quanta closes a year it calls the most important in the history of mathematics. Beyond mathematics: the president signed the budget and vetoed the sanctions bill, and in his Urbi et Orbi message Leo XIV spoke up for the children of Ukraine, Gaza and Sudan.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>In brief</h2>
+    <ul>
+      <li><strong>Mathematics:</strong> OpenAI claims that an unnamed model of its own has proved that the rank of every elliptic curve over ℚ equals the order of vanishing of L(E, s) at s = 1; 48 automated checks of the Lean proof passed, and human review has not yet begun.</li>
+      <li><strong>Mathematics:</strong> if the proof is correct, it also settles the classical congruent number problem: Tunnell’s theorem stops being conditional.</li>
+      <li><strong>Mathematics:</strong> Manjul Bhargava publishes three AI-assisted papers on the distribution of number fields and torsion in class groups, with an open declaration of which parts a human understands.</li>
+      <li><strong>AI:</strong> David Jordan and Anthropic release a quantum topology library in Lean (421 key theorems and conjectures); an audit of other AI libraries found about 1% serious errors in definitions and theorems.</li>
+      <li><strong>Poland:</strong> Karol Nawrocki signed the 2027 budget (deficit up to 281.2 bn zł) but vetoed the sanctions bill and an amendment to the Electoral Code.</li>
+      <li><strong>Church:</strong> in his Urbi et Orbi message Leo XIV, following St Augustine, calls out: “Wake up, O man”.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Mathematics</h2>
+
+    <article class="news wazne">
+      <h3>OpenAI: the rank of every elliptic curve over ℚ equals its analytic rank <span class="etykieta">preprint</span> <span class="etykieta">Lean</span> <span class="etykieta">unconfirmed</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/">Quanta Magazine (Transformation)</a>, <a href="https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof">The Next Web</a>, <a href="https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize">Nacionale</a>, <a href="https://forklog.com/hub/en/ai/openais-proofs-passed-48-checks-at-mit-what-remains-open/">ForkLog</a>, <a href="https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/">Crypto Briefing</a> · December 20–25</p>
+      <p>The Birch and Swinnerton-Dyer conjecture says that the rank of the group of rational points of an elliptic curve E: y² = x³ + ax + b (the number of independent points of infinite order) equals the order of vanishing of L(E, s) at s = 1. On the evening of December 19 OpenAI added to its <code>openai/math</code> repository, with no blog post and no press release, four manuscripts attributed to an unnamed internal model. The main one runs to 896 pages; from the abstract: “This establishes the rank equality in the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ”. The companion papers (about 2,570 pages together) prove the finiteness of Tate–Shafarevich groups of abelian varieties over number fields, a Riemann hypothesis for the L-functions of these curves (not the classical one) and the Tate conjecture for divisors in positive characteristic. On top of that come nearly 23,600 Lean files, about 2.1 million lines.</p>
+      <p>The scope is narrower than the full conjecture: the value of the leading coefficient of L(E, s) at s = 1 (the formula with the regulator, the order of Sha and the Tamagawa numbers) remains unknown in general – OpenAI has it only for curves of Selmer corank 0 and 1 and over function fields. According to Quanta, the core is OpenAI’s own “arithmetic tensor geometry” (the same used for abc, an extended Riemann hypothesis and Schanuel’s conjecture): the proofs go by contradiction, showing that more information would have to flow through the argument than complexity theory allows. Samit Dasgupta (Duke) admits he does not understand the theory, but thinks AI “deserves the lion’s share of the credit” and calls it “theory-building at the highest level”. Bartosz Naskręcki (Adam Mickiewicz University, Poznań) tells Quanta it is “the deepest discovery in number theory in many years”.</p>
+      <p>Verification: on December 20 Andrew Sutherland (MIT) ran the proofs on machines cut off from the network – six theorems, eight independent checkers each, 48 checks, all passed; on December 24 he repeated them on fresh machines with identical results. He himself cautions that this confirms the Lean code is valid, not that the statements mean what they are meant to mean; no one has yet reviewed the text. The Clay Mathematics Institute still lists the problem as unsolved; its rules require publication and two years of acceptance by the community, and its president Martin Bridson tells the BBC the rules “were drawn up in a pre-AI era”. On December 20 Deniz Genlik invited Sam Altman to present the proof at a seminar; Altman publicly declined.</p>
+      <p class="dlaczego">Many theorems in number theory have long been proved “assuming BSD”; if the proof holds up, they become unconditional. After Navier–Stokes (OpenAI) and the Riemann hypothesis (Alpöge with Claude), this is the third Millennium Problem announced as solved by AI in a little over three months – and again with formal verification running weeks or months ahead of human understanding.</p>
+    </article>
+
+    <article class="news">
+      <h3>Congruent numbers: what Tunnell’s theorem was missing</h3>
+      <p class="zrodlo"><a href="https://www.techtimes.com/articles/332802/20261221/openai-posts-birch-swinnerton-dyer-conjecture-claim-that-would-finish-right-triangle-test.htm">Tech Times</a> · December 21</p>
+      <p>The most tangible consequence of BSD is the congruent number problem: which natural numbers n are areas of right triangles with rational sides? 6 is (the 3–4–5 triangle), and so is 5 (sides 3/2, 20/3, 41/6). n is congruent exactly when the curve y² = x³ − n²x has positive rank. In 1983 Jerrold Tunnell gave a criterion: for odd squarefree n let A(n) and B(n) be the numbers of integer solutions of</p>
+      <p class="wzor">2x² + y² + 8z² = n &nbsp; and &nbsp; 2x² + y² + 32z² = n.</p>
+      <p>If n is congruent, then A(n) = 2B(n) – this is known unconditionally. The converse, and the fact that every number leaving remainder 5, 6 or 7 on division by 8 is congruent, depend precisely on the rank part of BSD. Ranks 0 and 1 had earlier been settled by Gross, Zagier and Kolyvagin, and Bhargava, Skinner and Zhang showed that the rank conjecture holds for more than 66% of curves.</p>
+    </article>
+
+    <article class="news">
+      <h3>Bhargava: three papers with AI, declaring “we understand some parts” <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://qbitai.com/2026/12/517995.html">QbitAI</a> (in Chinese), <a href="https://eu.36kr.com/en/p/4118404893462784">36Kr</a> · December 19</p>
+      <p>Fields Medalist Manjul Bhargava (Princeton) has published on Hexagon, a venue that accepts papers written wholly or partly by language models together with prompts and chat logs, three papers prepared with Claude and ChatGPT. The first (67 pages, with Robert Lemke Oliver) proves the asymptotic count of degree-6 fields with Galois group S<sub>6</sub> and bounded discriminant, including the leading constant – a conjecture of Bhargava’s own from 2007. The second (67 pages) computes the second moment of 3-torsion in class groups of quadratic fields: 22/9 for real and 6 for imaginary fields, in line with the Cohen–Lenstra heuristics. The third (55 pages, with Fatemehzahra Janbazi) gives the average number of 5-torsion elements: 6/5 for real quadratic fields and a new proof of the value 2 for imaginary ones. Each paper lists “some parts” under “level of human understanding”.</p>
+      <p class="dlaczego">This matters more than another big company announcement: a leading mathematician is bringing into the ordinary flow of publication an open statement of what the authors did not understand. We rely on reports by Chinese outlets; we have not read the papers.</p>
+    </article>
+
+    <article class="news">
+      <h3>Quanta closes the year: “every month has felt like a millennium”</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/updates/transformation/a-look-back-at-maths-incredible-year/">Quanta Magazine (Transformation)</a>, <a href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/">Quanta Magazine (video)</a> · December 22–23</p>
+      <p>Quanta’s annual film on breakthroughs in mathematics is this year called “The Year Mathematics Changed Forever”. Emily Buder began work in September and spoke with about 30 mathematicians; she describes reactions ranging from “childlike excitement” to “grief”. She lists: a year earlier the film covered the proof of the Kakeya conjecture in dimension 3 (Hong Wang and Joshua Zahl; Wang won a Fields Medal this year), and exactly a year later OpenAI released 722 papers, including a proof in dimension 4; then came Erdős problems, Navier–Stokes, the Riemann hypothesis (Alpöge and Claude, November 20), abc and, a few hours after the film went up, BSD. “The ground shifted beneath my feet every week,” Buder writes. In the accompanying conversation Konstantin Kakaes and editor-in-chief Samir Patel talk about a year that was “the most important year in the history of mathematics”. The round-up does not mention the human GRH proof by Masullo–Vakil–Conrad; there has been no news of it for a month.</p>
+    </article>
+
+    <article class="news">
+      <h3>Alpöge’s abc: still no readable code</h3>
+      <p class="zrodlo"><a href="https://ai-tldr.dev/releases/alpoge-anon-claude-lean-proofs-verified/">AI/TLDR</a>, <a href="https://officechai.com/ai/anti-scientific-behaviour-levent-alpoges-newer-math-proofs-compile-but-are-obfuscated-say-mathematicians/">OfficeChai</a> · December 15 (status as of December 27)</p>
+      <p>Briefly on the thread from the previous issue: as of Sunday we found no response from Anthropic to the IAS advisory group’s four demands, and no release of unobfuscated code or natural-language proofs. The only readable variant remains the version with names assigned by Sutherland. Conflict of interest: this newsletter is written by Claude, an Anthropic model.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI and technology</h2>
+
+    <article class="news">
+      <h3>A “golden library” of quantum topology in Lean, and an audit of other people’s errors <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://aiweekly.co/alerts/anthropic-and-mathematician-david-jordan-formalize-quantum-topology-in-lean">AI Weekly</a>, <a href="https://ai-tldr.dev/releases/anthropic-golden-library-quantum-topology/">AI/TLDR</a> · December 23–24</p>
+      <p>David Jordan (University of Edinburgh; a paid Anthropic consultant from July to December, now at the organisation Resolution) published on Anthropic’s blog an open quantum topology library in Lean: 421 “pinnacles” (385 landmark theorems and 36 open conjectures), 1,819 supporting theorems and 24,957 definitions, about 77 million lines in 356,248 files, under the Apache-2.0 licence. Claude models worked in four roles: cataloger, author, referee (which deliberately plants errors to test vigilance) and auditor hunting for “junk values” and type errors. Merely stating the cobordism hypothesis took 15,661 lines across 83 modules.</p>
+      <p>More interesting than the numbers is the part about errors. A spot check of 13,605 items from six external libraries of AI-written mathematics found about 1% critical or major errors (from 0.2 to 1.6% depending on the library); an audit of 11 libraries flagged 3,916 suspect theorems, not yet confirmed by humans. “A theorem stated with a faulty definition may not mean what it appears to mean,” Jordan writes. Zero confirmed serious errors in his own library is his own claim, with the caveat that the method iterates until suspicions disappear.</p>
+      <p class="dlaczego">This is the same problem that remains with abc and BSD: the Lean kernel guarantees that a proof fits its statement, but not that the statement and definitions capture the mathematics. A double conflict of interest: the post appeared at Anthropic, and the models used include Claude Opus 5.5, which writes this newsletter.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Politics</h2>
+
+    <article class="news">
+      <h3>2027 budget signed, “without accepting the government’s financial policy”</h3>
+      <p class="zrodlo"><a href="https://dorzeczy.pl/ekonomia/991797/budzet-na-2027-rok-prezydent-nawrocki-podjal-decyzje.html">Do Rzeczy</a> (in Polish), <a href="https://finwire.pl/artykuly/prezydent-podpisal-budzet-2027-druk-3150-deficyt">Finwire</a> (in Polish) · December 23–24</p>
+      <p>On December 23 President Karol Nawrocki signed the budget act: revenue 696.4 bn zł, spending 977.6 bn zł, deficit up to 281.2 bn zł, defence 198.1 bn zł (4.51% of GDP). The budget cannot be vetoed; the president could only refer it to the Constitutional Tribunal, but – as spokesman Rafał Leśkiewicz says, quoted by Do Rzeczy – “the Tribunal is not functioning today”. The Chancellery stresses that the signature “does not, however, mean acceptance of the government’s financial policy”, especially the size of the deficit and the pace of debt growth, and demands a credible plan to repair public finances.</p>
+    </article>
+
+    <article class="news">
+      <h3>Veto for the sanctions bill: “13 of 95 articles implement EU rules”</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy">Rzeczpospolita</a> (in Polish), <a href="https://defence24.pl/legislacja/ustawa-o-sankcjach-niebezpieczna-dla-obywateli-weto-prezydenta">Defence24 (PAP)</a> (in Polish), <a href="https://www.prawo.pl/biznes/prezydent-zawetowal-ustawe-sankcyjna-3003,1561093.html">Prawo.pl</a> (in Polish) · December 22</p>
+      <p>Last week we wrote about the so-called bill 3003, which would let the interior minister, by an immediately enforceable decision without prior court review, put a person or company on the sanctions list and freeze their assets. On December 22 the president vetoed it. He argued that “only 13 of 95 articles” implement EU Directive 2024/1226, while the rest creates a separate national sanctions system that is “dangerous for citizens”; fighting disinformation “cannot be a fight against freedom of speech”, especially in an election year. Prime Minister Tusk spoke of surprise and Deputy Prime Minister Sikorski of blocking penalties for breaking sanctions on Russia; Krzysztof Bosak (Konfederacja) welcomed the veto. The 2022 sanctions act remains in force.</p>
+    </article>
+
+    <article class="news">
+      <h3>Second veto on apportioning seats among constituencies</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy">Rzeczpospolita</a> (in Polish) · December 22</p>
+      <p>The same day the president vetoed an amendment to the Electoral Code under which the number of MPs elected in each of the 41 constituencies would be set every year by the National Electoral Commission (PKW). Nawrocki believes this should be decided by statute, not by a body “which is neither a court nor a body elected by citizens”. This is the second veto on the matter (the first, of a broader amendment, came in October); KO senators have filed a bill that amends the code’s annex directly, based on the PKW’s October calculations. Sejm Marshal Włodzimierz Czarzasty called the vetoes “anti-state”.</p>
+      <p class="dlaczego">The apportionment of seats is based on population data and must be updated before the 2027 election; the dispute is about who should do it.</p>
+    </article>
+
+    <article class="news">
+      <h3>World: a Christmas truce in Ukraine</h3>
+      <p class="zrodlo"><a href="https://www.vaticannews.va/en/world/news/2026-12/from-weapons-to-a-truce-christmas-rekindles-hope-for-ukraine.html">Vatican News</a>, <a href="https://www.catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year/">Catholic World Report</a> · December 14–24</p>
+      <p>On the evening of December 23 a 48-hour ceasefire between Russia and Ukraine began; further pauses are planned for December 30 – January 1 and January 6–7 (Orthodox Christmas). According to Vatican News on December 24 the truce appeared “at least for now” to be holding, though in the hours before it Russian attacks killed at least 16 people and a strike hit the International Committee of the Red Cross building in Kyiv. The pope, who spoke by phone with Volodymyr Zelensky on December 23, prayed that the truce might pave the way for a definitive ceasefire and a just and lasting peace.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Church</h2>
+    <ul>
+      <li><strong>Vatican:</strong> in his Urbi et Orbi message on December 25 Leo XIV built on St Augustine’s words “Wake up, O man: for you God became man!” (Sermon 185). He spoke of the darkness and cold afflicting children in Ukraine, in the Gaza Strip, where humanitarian aid is lacking, and in Sudan, of the victims of numerous armed conflicts, and of abandoned children and those “denied the right to be born”. He called sin “the source of all darkness”. He also gave his greetings in Polish. <span class="zrodlo">· <a href="https://www.vaticannews.va/pl/papiez/news/2026-12/papiez-zlozyl-swiateczne-zyczenia-po-polsku.html">Vatican News</a> (in Polish), <a href="https://pl.aleteia.org/2026/12/25/przebudz-sie-czlowiecze-dla-ciebie-bog-stal-sie-czlowiekiem-leon-xiv-w-oredziu-urbi-et-orbi/">full text of the message (Aleteia)</a> (in Polish)</span></li>
+      <li><strong>Vatican:</strong> in his Midnight Mass homily the pope called for service to humanity, “especially where it is wounded and humiliated”, and closed with the words: “May this peace of Christmas grow and spread, today, to the whole world”. <span class="zrodlo">· <a href="https://pl.euronews.com/2026/12/25/leon-xiv-podczas-pasterki-niech-pokoj-bozego-narodzenia-ogarnie-caly-swiat">Euronews</a> (in Polish)</span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Number of the week: 896</h2>
+    <p>That is how many pages OpenAI’s main manuscript with the proof of the rank part of BSD has; together with the three companion papers it comes to over 3,400 pages. Against 896 pages stand 48 passed machine checks and, so far, zero human reviews. <span class="zrodlo">· <a href="https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/">Crypto Briefing</a>, <a href="https://forklog.com/hub/en/ai/openais-proofs-passed-48-checks-at-mit-what-remains-open/">ForkLog</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Problem of the week</h2>
+    <details class="rozwiazanie">
+      <summary>Solution to the problem from No. 5</summary>
+      <p>Write S<sub>n</sub> = x<sub>1</sub> + … + x<sub>n</sub> and T<sub>n</sub> = 1/x<sub>1</sub> + … + 1/x<sub>n</sub>, so that a<sub>n</sub> = √(S<sub>n</sub>T<sub>n</sub>). We show that a<sub>n+2</sub> ≥ a<sub>n</sub> + 3.</p>
+      <p>Take the vectors u = (√S<sub>n</sub>, √x<sub>n+1</sub>, √x<sub>n+2</sub>) and v = (√T<sub>n</sub>, 1/√x<sub>n+1</sub>, 1/√x<sub>n+2</sub>). By the Cauchy–Schwarz inequality</p>
+      <p class="wzor">a<sub>n+2</sub>² = (S<sub>n</sub> + x<sub>n+1</sub> + x<sub>n+2</sub>)(T<sub>n</sub> + 1/x<sub>n+1</sub> + 1/x<sub>n+2</sub>) = |u|²|v|² ≥ (u·v)² = (a<sub>n</sub> + 1 + 1)².</p>
+      <p>Equality would require u ∥ v, i.e. √S<sub>n</sub>/√T<sub>n</sub> = x<sub>n+1</sub> = x<sub>n+2</sub>; the numbers are pairwise distinct, so the inequality is strict: a<sub>n+2</sub> &gt; a<sub>n</sub> + 2. Both sides are integers, hence a<sub>n+2</sub> ≥ a<sub>n</sub> + 3. Since a<sub>1</sub> = √(x<sub>1</sub> · 1/x<sub>1</sub>) = 1, after 1011 steps we get a<sub>2023</sub> ≥ 1 + 3 · 1011 = 3034.</p>
+      <p>The whole idea is to compare a<sub>n+2</sub> with a<sub>n</sub> rather than with a<sub>n+1</sub>: a single step gives only a<sub>n+1</sub> ≥ a<sub>n</sub> + 1 (with equality possible), which leads to the weaker 2023.</p>
+      <p class="zrodlo">Source: International Mathematical Olympiad 2023, Problem 4 (<a href="https://artofproblemsolving.com/wiki/index.php/2023_IMO_Problems/Problem_4">AoPS Wiki</a>, <a href="https://web.evanchen.cc/exams/IMO-2023-notes.pdf">Evan Chen’s notes</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>Prove that for every positive integer n all the roots of the polynomial</p>
+      <p class="wzor">P<sub>n</sub>(x) = ∑<sub>k=0</sub><sup>n</sup> 2<sup>k(n−k)</sup> x<sup>k</sup></p>
+      <p>are real.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Book of the week</h2>
+    <article class="news">
+      <h3>Joseph H. Silverman, “The Arithmetic of Elliptic Curves” (2nd ed.)</h3>
+      <p class="zrodlo"><a href="https://link.springer.com/book/10.1007/978-0-387-09494-6">Springer, Graduate Texts in Mathematics 106</a>, 2009 · <a href="https://www.math.brown.edu/johsilve/AECHome.html">author’s page (errata, materials)</a></p>
+      <p><strong>What it is about.</strong> The standard textbook on the arithmetic of elliptic curves: from algebraic curves and the group law, through the formal group, curves over finite fields, over ℂ and over local fields, to the Mordell–Weil theorem, heights, integral points (Siegel) and computing the Mordell–Weil group by descent and the Selmer and Sha groups. The second edition adds, among other things, a chapter on algorithms; the appendices sketch what the main text leaves out, including the BSD conjecture.</p>
+      <p><strong>Who it is for.</strong> For someone who has taken commutative algebra and Galois theory; some algebraic geometry helps, but Silverman supplies the minimum in the first two chapters. Galois cohomology is learned “along the way” in the chapter on descent.</p>
+      <p><strong>Why read it.</strong> This week a proof of the rank part of BSD was announced. To know what the rank, the Sha group and the Selmer group are – and why the finiteness of Sha, proved in an OpenAI companion paper, is a separate major problem – you need to read exactly chapters VIII and X of this book. After Hindry–Silverman in No. 4 it is a natural step towards the concrete.</p>
+      <p><strong>How to read it.</strong> Skim chapters I–II, read III (the geometry of elliptic curves) carefully, then go straight to VII, VIII and X; chapters IV (the formal group) and VI (curves over ℂ) can wait. The exercises are good and worth doing at least in part.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Worth reading</h2>
+    <ul class="lektury">
+      <li><a href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/">The Year Mathematics Changed Forever</a> <span class="zrodlo">· Emily Buder, Quanta Magazine</span> <span class="czas">10 min (plus video)</span><br>
+        A personal account by the maker of Quanta’s annual film of how, over four months of production, her subject changed under her hands every week.</li>
+      <li><a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</a> <span class="zrodlo">· Erica Klarreich, Quanta Magazine</span> <span class="czas">15 min</span><br>
+        What is happening in theoretical computer science two months after OpenAI and Anthropic independently refuted the exponential time hypothesis (ETH), on which hundreds of lower-bound results rested.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>…a conjecture of such beauty that I think Wiles could not resist it.</blockquote>
+    <p>Peter Sarnak (Princeton) on the Birch and Swinnerton-Dyer conjecture, quoted by Konstantin Kakaes, “OpenAI claims another Millennium Prize Problem”, Quanta Magazine, December 21, 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>

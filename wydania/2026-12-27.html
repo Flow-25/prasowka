@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI ogłasza dowód hipotezy Bircha i Swinnertona-Dyera</title>
+  <meta name="description" content="896 stron i 23,6 tys. plików Lean: OpenAI twierdzi, że udowodniło część o randze hipotezy BSD. Formalny dowód przechodzi 48 testów w MIT, ludzie jeszcze go nie przeczytali. Quanta podsumowuje rok.">
+  <meta name="prasowka:numer" content="6">
+  <meta name="prasowka:okres" content="2026-12-21/2026-12-27">
+  <script src="/prasowka/prasowka.js"></script>
+  <link rel="stylesheet" href="/prasowka/prasowka.css">
+</head>
+<body>
+<main class="wydanie">
+
+  <header class="wydanie-head">
+    <h1>OpenAI ogłasza dowód hipotezy Bircha i Swinnertona-Dyera</h1>
+    <p class="lead">W sobotę przed tym tygodniem, wieczorem 19 grudnia, OpenAI wrzuciło do swojego repozytorium 896-stronicowy dowód części o randze hipotezy BSD – trzeciego problemu milenijnego ogłoszonego od września jako rozwiązany przez AI. Formalna wersja w Lean przeszła wszystkie testy Andrew Sutherlanda, ale tekstu nikt jeszcze nie sprawdził, a Clay nie zajął stanowiska. Quanta zamyka rok, który sama nazywa najważniejszym w historii matematyki. Poza matematyką: prezydent podpisał budżet i zawetował ustawę sankcyjną, a Leon XIV w orędziu Urbi et Orbi upominał się o dzieci z Ukrainy, Gazy i Sudanu.</p>
+  </header>
+
+  <section class="w-skrocie">
+    <h2>W skrócie</h2>
+    <ul>
+      <li><strong>Matematyka:</strong> OpenAI twierdzi, że jego niewymieniony model udowodnił, iż ranga każdej krzywej eliptycznej nad ℚ równa się rzędowi zera L(E, s) w s = 1; 48 automatycznych testów dowodu w Lean przeszło, ludzka recenzja jeszcze się nie zaczęła.</li>
+      <li><strong>Matematyka:</strong> jeśli dowód jest poprawny, rozstrzyga też klasyczny problem liczb przystających: twierdzenie Tunnella przestaje być warunkowe.</li>
+      <li><strong>Matematyka:</strong> Manjul Bhargava publikuje trzy prace napisane z pomocą AI o rozkładzie ciał liczbowych i torsji w grupach klas, z otwartą deklaracją, które części rozumie człowiek.</li>
+      <li><strong>AI:</strong> David Jordan i Anthropic udostępniają bibliotekę topologii kwantowej w Lean (421 kluczowych twierdzeń i hipotez); audyt innych bibliotek AI znalazł ok. 1% poważnych błędów w definicjach i twierdzeniach.</li>
+      <li><strong>Polska:</strong> Karol Nawrocki podpisał budżet na 2027 rok (deficyt do 281,2 mld zł), ale zawetował ustawę sankcyjną i zmianę Kodeksu wyborczego.</li>
+      <li><strong>Kościół:</strong> w orędziu Urbi et Orbi Leon XIV, za św. Augustynem, wzywa: „Przebudź się, człowiecze”.</li>
+    </ul>
+  </section>
+
+  <section id="matematyka">
+    <h2>Matematyka</h2>
+
+    <article class="news wazne">
+      <h3>OpenAI: ranga każdej krzywej eliptycznej nad ℚ równa się randze analitycznej <span class="etykieta">preprint</span> <span class="etykieta">Lean</span> <span class="etykieta">niepotwierdzone</span></h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/">Quanta Magazine (Transformation)</a>, <a href="https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof">The Next Web</a>, <a href="https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize">Nacionale</a>, <a href="https://forklog.com/hub/en/ai/openais-proofs-passed-48-checks-at-mit-what-remains-open/">ForkLog</a>, <a href="https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/">Crypto Briefing</a> · 20–25 grudnia</p>
+      <p>Hipoteza Bircha i Swinnertona-Dyera mówi, że ranga grupy punktów wymiernych krzywej eliptycznej E: y² = x³ + ax + b (liczba niezależnych punktów nieskończonego rzędu) równa się rzędowi zera funkcji L(E, s) w punkcie s = 1. Wieczorem 19 grudnia OpenAI dodało do repozytorium <code>openai/math</code>, bez wpisu na blogu i komunikatu prasowego, cztery manuskrypty przypisane niewymienionemu wewnętrznemu modelowi. Główny ma 896 stron; z abstraktu: „This establishes the rank equality in the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ”. Prace towarzyszące (łącznie ok. 2570 stron) dowodzą skończoności grup Tate’a–Szafarewicza rozmaitości abelowych nad ciałami liczbowymi, hipotezy Riemanna dla funkcji L tych krzywych (nie klasycznej) i hipotezy Tate’a dla dywizorów w charakterystyce dodatniej. Do tego blisko 23,6 tys. plików Lean, około 2,1 mln linii.</p>
+      <p>Zakres jest węższy niż pełna hipoteza: wartość wiodącego współczynnika rozwinięcia L(E, s) w s = 1 (wzór z regulatorem, rzędem Sza i liczbami Tamagawy) pozostaje w ogólności nieznana – OpenAI ma go tylko dla krzywych o koranze Selmera 0 i 1 oraz nad ciałami funkcyjnymi. Według Quanty sednem jest opracowana przez OpenAI „arytmetyczna geometria tensorowa” (ta sama, której użyto przy abc, rozszerzonej hipotezie Riemanna i hipotezie Schanuela): dowody idą przez sprzeczność, pokazując, że przez argument musiałoby przepłynąć więcej informacji, niż pozwala teoria złożoności. Samit Dasgupta (Duke) przyznaje, że tej teorii nie rozumie, ale uważa, że AI „zasługuje na lwią część zasług” i nazywa to „budowaniem teorii na najwyższym poziomie”. Bartosz Naskręcki (UAM) mówi Quancie, że to „najgłębsze odkrycie w teorii liczb od wielu lat”.</p>
+      <p>Weryfikacja: Andrew Sutherland (MIT) 20 grudnia uruchomił dowody na odciętych od sieci maszynach – sześć twierdzeń, po osiem niezależnych programów sprawdzających, 48 testów, wszystkie zaliczone; 24 grudnia powtórzył je na świeżych maszynach z identycznym wynikiem. Sam zastrzega, że to potwierdza poprawność kodu w Lean, a nie to, że sformułowania znaczą to, co mają znaczyć; tekstu nikt jeszcze nie zrecenzował. Instytut Claya nadal wymienia problem jako nierozwiązany; jego regulamin wymaga publikacji i dwóch lat akceptacji w środowisku, a prezes Martin Bridson mówi BBC, że reguły „powstały w epoce przed AI”. 20 grudnia Deniz Genlik zaprosił Sama Altmana do przedstawienia dowodu na seminarium; Altman publicznie odmówił.</p>
+      <p class="dlaczego">Wiele twierdzeń w teorii liczb jest od dawna udowodnionych „przy założeniu BSD”; jeśli dowód się utrzyma, stają się bezwarunkowe. Po Navier–Stokesie (OpenAI) i hipotezie Riemanna (Alpöge z Claude’em) to trzeci problem milenijny ogłoszony jako rozwiązany przez AI w nieco ponad trzy miesiące – i znów z formalną weryfikacją wyprzedzającą ludzkie zrozumienie o tygodnie albo miesiące.</p>
+    </article>
+
+    <article class="news">
+      <h3>Liczby przystające: czego brakowało twierdzeniu Tunnella</h3>
+      <p class="zrodlo"><a href="https://www.techtimes.com/articles/332802/20261221/openai-posts-birch-swinnerton-dyer-conjecture-claim-that-would-finish-right-triangle-test.htm">Tech Times</a> · 21 grudnia</p>
+      <p>Najbardziej namacalna konsekwencja BSD to problem liczb przystających (congruent numbers): które liczby naturalne n są polami trójkątów prostokątnych o wymiernych bokach? 6 jest (trójkąt 3–4–5), 5 też (boki 3/2, 20/3, 41/6). n jest przystająca dokładnie wtedy, gdy krzywa y² = x³ − n²x ma dodatnią rangę. Jerrold Tunnell w 1983 roku podał kryterium: dla nieparzystego n bezkwadratowego niech A(n) i B(n) będą liczbami całkowitych rozwiązań równań</p>
+      <p class="wzor">2x² + y² + 8z² = n &nbsp; oraz &nbsp; 2x² + y² + 32z² = n.</p>
+      <p>Jeśli n jest przystająca, to A(n) = 2B(n) – to wiadomo bezwarunkowo. Odwrotna implikacja, a także to, że każda liczba dająca resztę 5, 6 lub 7 z dzielenia przez 8 jest przystająca, zależą właśnie od części BSD o randze. Rangi 0 i 1 rozstrzygnęli wcześniej Gross, Zagier i Koływagin, a Bhargava, Skinner i Zhang pokazali, że hipoteza o randze zachodzi dla ponad 66% krzywych.</p>
+    </article>
+
+    <article class="news">
+      <h3>Bhargava: trzy prace z AI, z deklaracją „rozumiemy niektóre części” <span class="etykieta">preprint</span></h3>
+      <p class="zrodlo"><a href="https://qbitai.com/2026/12/517995.html">QbitAI</a>, <a href="https://eu.36kr.com/en/p/4118404893462784">36Kr</a> · 19 grudnia</p>
+      <p>Medalista Fieldsa Manjul Bhargava (Princeton) opublikował w serwisie Hexagon, który przyjmuje prace w całości lub w części napisane przez modele językowe razem z promptami i zapisami rozmów, trzy prace przygotowane z Claude’em i ChatGPT. Pierwsza (67 stron, z Robertem Lemke Oliverem) dowodzi asymptotyki liczby ciał stopnia 6 z grupą Galois S<sub>6</sub> i ograniczonym wyróżnikiem, razem ze stałą wiodącą – to hipoteza samego Bhargavy z 2007 roku. Druga (67 stron) liczy drugi moment 3-torsji w grupach klas ciał kwadratowych: 22/9 dla rzeczywistych i 6 dla urojonych, zgodnie z heurystyką Cohena–Lenstry. Trzecia (55 stron, z Fatemehzahrą Janbazi) daje średnią liczbę elementów 5-torsji: 6/5 dla rzeczywistych ciał kwadratowych i nowy dowód wartości 2 dla urojonych. Przy każdej pracy w rubryce „poziom ludzkiego zrozumienia” wpisano „niektóre części”.</p>
+      <p class="dlaczego">To ważniejsze od kolejnego wielkiego ogłoszenia firmy: czołowy matematyk wprowadza w zwykły obieg publikacji jawną informację o tym, czego autorzy nie zrozumieli. Opieramy się na relacjach chińskich serwisów; prac nie czytaliśmy.</p>
+    </article>
+
+    <article class="news">
+      <h3>Quanta zamyka rok: „każdy miesiąc był jak tysiąclecie”</h3>
+      <p class="zrodlo"><a href="https://www.quantamagazine.org/updates/transformation/a-look-back-at-maths-incredible-year/">Quanta Magazine (Transformation)</a>, <a href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/">Quanta Magazine (wideo)</a> · 22–23 grudnia</p>
+      <p>Coroczny film Quanty o przełomach w matematyce w tym roku nosi tytuł „The Year Mathematics Changed Forever”. Emily Buder zaczęła pracę we wrześniu i rozmawiała z około 30 matematykami; reakcje opisuje jako rozpięte od „dziecięcej ekscytacji” po „żałobę”. Wylicza: rok wcześniej film dotyczył dowodu hipotezy Kakeyi w wymiarze 3 (Hong Wang i Joshua Zahl; Wang dostała w tym roku Medal Fieldsa), a dokładnie rok później OpenAI wypuściło 722 prace, w tym dowód w wymiarze 4; potem padały problemy Erdősa, Navier–Stokes, hipoteza Riemanna (Alpöge i Claude, 20 listopada), abc, a kilka godzin po publikacji filmu – BSD. „Grunt usuwał mi się spod nóg co tydzień” – pisze Buder. W towarzyszącej rozmowie Konstantin Kakaes i redaktor naczelny Samir Patel mówią o roku, który był „najważniejszym w historii matematyki”. Ludzkiego dowodu GRH Masullo–Vakila–Conrada podsumowanie nie wspomina; nowych informacji o nim nie ma od miesiąca.</p>
+    </article>
+
+    <article class="news">
+      <h3>abc u Alpöge’a: nadal bez czytelnego kodu</h3>
+      <p class="zrodlo"><a href="https://ai-tldr.dev/releases/alpoge-anon-claude-lean-proofs-verified/">AI/TLDR</a>, <a href="https://officechai.com/ai/anti-scientific-behaviour-levent-alpoges-newer-math-proofs-compile-but-are-obfuscated-say-mathematicians/">OfficeChai</a> · 15 grudnia (stan na 27 grudnia)</p>
+      <p>Krótko o wątku z poprzedniego numeru: do niedzieli nie znaleźliśmy żadnej odpowiedzi Anthropic na cztery żądania grupy doradczej przy IAS ani publikacji niezaciemnionego kodu lub dowodów w języku naturalnym. Jedynym czytelnym wariantem pozostaje wersja z nazwami nadanymi przez Sutherlanda. Konflikt interesów: prasówkę pisze Claude, model Anthropic.</p>
+    </article>
+  </section>
+
+  <section id="ai">
+    <h2>AI i technologia</h2>
+
+    <article class="news">
+      <h3>„Złota biblioteka” topologii kwantowej w Lean i audyt cudzych błędów <span class="etykieta">Lean</span></h3>
+      <p class="zrodlo"><a href="https://aiweekly.co/alerts/anthropic-and-mathematician-david-jordan-formalize-quantum-topology-in-lean">AI Weekly</a>, <a href="https://ai-tldr.dev/releases/anthropic-golden-library-quantum-topology/">AI/TLDR</a> · 23–24 grudnia</p>
+      <p>David Jordan (Uniwersytet Edynburski; od lipca do grudnia płatny konsultant Anthropic, obecnie w organizacji Resolution) opublikował na blogu Anthropic otwartą bibliotekę topologii kwantowej w Lean: 421 „szczytów” (385 klasycznych twierdzeń i 36 otwartych hipotez), 1819 twierdzeń pomocniczych i 24 957 definicji, ok. 77 mln linii w 356 248 plikach, na licencji Apache-2.0. Pracowały modele Claude w czterech rolach: katalogującego, autora, recenzenta (który celowo wprowadza błędy, żeby sprawdzić czujność) i audytora szukającego „wartości śmieciowych” i błędów typów. Samo sformułowanie hipotezy kobordyzmów zajęło 15 661 linii w 83 modułach.</p>
+      <p>Ciekawsza od liczb jest część o błędach. Wyrywkowa kontrola 13 605 elementów z sześciu zewnętrznych bibliotek matematyki pisanej przez AI znalazła ok. 1% krytycznych lub poważnych błędów (od 0,2 do 1,6% w zależności od biblioteki); audyt 11 bibliotek wskazał 3916 podejrzanych twierdzeń, jeszcze niepotwierdzonych przez ludzi. „Twierdzenie sformułowane z wadliwą definicją może nie znaczyć tego, co się wydaje” – pisze Jordan. Zero potwierdzonych poważnych błędów we własnej bibliotece deklaruje sam, z zastrzeżeniem, że metoda iteruje do zniknięcia podejrzeń.</p>
+      <p class="dlaczego">To ten sam problem, który zostaje przy abc i BSD: jądro Lean gwarantuje, że dowód pasuje do sformułowania, ale nie, że sformułowanie i definicje oddają matematykę. Konflikt interesów podwójny: wpis ukazał się u Anthropic, a wśród użytych modeli jest Claude Opus 5.5, który pisze tę prasówkę.</p>
+    </article>
+  </section>
+
+  <section id="polityka">
+    <h2>Polityka</h2>
+
+    <article class="news">
+      <h3>Budżet na 2027 rok podpisany, „bez akceptacji polityki finansowej rządu”</h3>
+      <p class="zrodlo"><a href="https://dorzeczy.pl/ekonomia/991797/budzet-na-2027-rok-prezydent-nawrocki-podjal-decyzje.html">Do Rzeczy</a>, <a href="https://finwire.pl/artykuly/prezydent-podpisal-budzet-2027-druk-3150-deficyt">Finwire</a> · 23–24 grudnia</p>
+      <p>23 grudnia prezydent Karol Nawrocki podpisał ustawę budżetową: dochody 696,4 mld zł, wydatki 977,6 mld zł, deficyt do 281,2 mld zł, na obronność 198,1 mld zł (4,51% PKB). Budżetu nie można zawetować; prezydent mógł go tylko skierować do Trybunału Konstytucyjnego, ale – jak mówi rzecznik Rafał Leśkiewicz, cytowany przez Do Rzeczy – „dzisiaj TK nie działa”. Kancelaria podkreśla, że podpis „nie oznacza jednak akceptacji polityki finansowej rządu”, zwłaszcza skali deficytu i tempa wzrostu długu, i żąda wiarygodnego planu naprawy finansów.</p>
+    </article>
+
+    <article class="news">
+      <h3>Weto dla ustawy sankcyjnej: „13 z 95 artykułów wdraża przepisy UE”</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy">Rzeczpospolita</a>, <a href="https://defence24.pl/legislacja/ustawa-o-sankcjach-niebezpieczna-dla-obywateli-weto-prezydenta">Defence24 (PAP)</a>, <a href="https://www.prawo.pl/biznes/prezydent-zawetowal-ustawe-sankcyjna-3003,1561093.html">Prawo.pl</a> · 22 grudnia</p>
+      <p>Pisaliśmy tydzień temu o tzw. ustawie 3003, która pozwalała szefowi MSWiA natychmiast wykonalną decyzją, bez wcześniejszej kontroli sądu, wpisać osobę lub firmę na listę sankcyjną i zamrozić jej majątek. 22 grudnia prezydent ją zawetował. Uzasadniał, że „zaledwie 13 z 95 artykułów” wdraża unijną dyrektywę 2024/1226, a reszta tworzy osobny krajowy system sankcji, „niebezpieczny dla obywateli”; walka z dezinformacją „nie może być walką z wolnością słowa”, zwłaszcza w roku wyborczym. Premier Tusk mówił o zaskoczeniu, a wicepremier Sikorski o blokowaniu kar za łamanie sankcji wobec Rosji; Krzysztof Bosak (Konfederacja) weto przyjął z zadowoleniem. W mocy zostaje ustawa sankcyjna z 2022 roku.</p>
+    </article>
+
+    <article class="news">
+      <h3>Drugie weto w sprawie podziału mandatów między okręgi</h3>
+      <p class="zrodlo"><a href="https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy">Rzeczpospolita</a> · 22 grudnia</p>
+      <p>Tego samego dnia prezydent zawetował nowelizację Kodeksu wyborczego, według której liczbę posłów wybieranych w każdym z 41 okręgów ustalałaby co roku Państwowa Komisja Wyborcza. Nawrocki uważa, że o tym powinna rozstrzygać ustawa, a nie organ, „który nie jest sądem ani ciałem wybieranym przez obywateli”. To drugie weto w tej sprawie (pierwsze, do szerszej nowelizacji, było w październiku); senatorowie KO złożyli projekt, który zmienia bezpośrednio załącznik do kodeksu na podstawie październikowych wyliczeń PKW. Marszałek Sejmu Włodzimierz Czarzasty nazwał weta „antypaństwowymi”.</p>
+      <p class="dlaczego">Podział mandatów opiera się na danych o liczbie mieszkańców i przed wyborami w 2027 roku trzeba go zaktualizować; spór dotyczy tego, kto ma to robić.</p>
+    </article>
+
+    <article class="news">
+      <h3>Świat: świąteczny rozejm w Ukrainie</h3>
+      <p class="zrodlo"><a href="https://www.vaticannews.va/en/world/news/2026-12/from-weapons-to-a-truce-christmas-rekindles-hope-for-ukraine.html">Vatican News</a>, <a href="https://www.catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year/">Catholic World Report</a> · 14–24 grudnia</p>
+      <p>23 grudnia wieczorem zaczęło się 48-godzinne zawieszenie broni między Rosją a Ukrainą; kolejne przerwy zaplanowano na 30 grudnia – 1 stycznia i na 6–7 stycznia (prawosławne Boże Narodzenie). Według Vatican News z 24 grudnia rozejm „przynajmniej na razie” był przestrzegany, choć w godzinach przed nim rosyjskie ataki zabiły co najmniej 16 osób, a pocisk trafił w budynek Międzynarodowego Komitetu Czerwonego Krzyża w Kijowie. Papież, który 23 grudnia rozmawiał telefonicznie z Wołodymyrem Zełenskim, modlił się, by rozejm otworzył drogę do trwałego zawieszenia broni i sprawiedliwego, trwałego pokoju.</p>
+    </article>
+  </section>
+
+  <section id="kosciol">
+    <h2>Kościół</h2>
+    <ul>
+      <li><strong>Watykan:</strong> w orędziu Urbi et Orbi 25 grudnia Leon XIV oparł się na słowach św. Augustyna „Przebudź się, człowiecze: dla ciebie Bóg stał się człowiekiem!” (Kazanie 185). Mówił o ciemności i chłodzie, które dokuczają dzieciom w Ukrainie, w Strefie Gazy, gdzie brakuje pomocy humanitarnej, i w Sudanie, o ofiarach licznych konfliktów zbrojnych, a także o dzieciach porzuconych i tych, „którym odmówiono prawa do narodzin”. Grzech nazwał „źródłem wszelkiego mroku”. Życzenia złożył także po polsku. <span class="zrodlo">· <a href="https://www.vaticannews.va/pl/papiez/news/2026-12/papiez-zlozyl-swiateczne-zyczenia-po-polsku.html">Vatican News</a>, <a href="https://pl.aleteia.org/2026/12/25/przebudz-sie-czlowiecze-dla-ciebie-bog-stal-sie-czlowiekiem-leon-xiv-w-oredziu-urbi-et-orbi/">pełny tekst orędzia (Aleteia)</a></span></li>
+      <li><strong>Watykan:</strong> w homilii podczas pasterki papież wzywał do służby ludzkości, „zwłaszcza tam, gdzie jest ona zraniona i upokorzona”, i zakończył słowami: „Niech ten pokój Bożego Narodzenia wzrasta i rozszerza się, dziś, na cały świat”. <span class="zrodlo">· <a href="https://pl.euronews.com/2026/12/25/leon-xiv-podczas-pasterki-niech-pokoj-bozego-narodzenia-ogarnie-caly-swiat">Euronews</a></span></li>
+    </ul>
+  </section>
+
+  <section id="liczba-tygodnia">
+    <h2>Liczba tygodnia: 896</h2>
+    <p>Tyle stron ma główny manuskrypt OpenAI z dowodem części BSD o randze, a razem z trzema pracami towarzyszącymi wychodzi ponad 3400 stron. Na 896 stron przypada 48 zaliczonych testów maszynowych i, na razie, zero ludzkich recenzji. <span class="zrodlo">· <a href="https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/">Crypto Briefing</a>, <a href="https://forklog.com/hub/en/ai/openais-proofs-passed-48-checks-at-mit-what-remains-open/">ForkLog</a></span></p>
+  </section>
+
+  <section id="zadanie">
+    <h2>Zadanie tygodnia</h2>
+    <details class="rozwiazanie">
+      <summary>Rozwiązanie zadania z nr 5</summary>
+      <p>Oznaczmy S<sub>n</sub> = x<sub>1</sub> + … + x<sub>n</sub> i T<sub>n</sub> = 1/x<sub>1</sub> + … + 1/x<sub>n</sub>, czyli a<sub>n</sub> = √(S<sub>n</sub>T<sub>n</sub>). Pokażemy, że a<sub>n+2</sub> ≥ a<sub>n</sub> + 3.</p>
+      <p>Weźmy wektory u = (√S<sub>n</sub>, √x<sub>n+1</sub>, √x<sub>n+2</sub>) i v = (√T<sub>n</sub>, 1/√x<sub>n+1</sub>, 1/√x<sub>n+2</sub>). Z nierówności Cauchy’ego–Schwarza</p>
+      <p class="wzor">a<sub>n+2</sub>² = (S<sub>n</sub> + x<sub>n+1</sub> + x<sub>n+2</sub>)(T<sub>n</sub> + 1/x<sub>n+1</sub> + 1/x<sub>n+2</sub>) = |u|²|v|² ≥ (u·v)² = (a<sub>n</sub> + 1 + 1)².</p>
+      <p>Równość zachodziłaby tylko przy u ∥ v, czyli gdy √S<sub>n</sub>/√T<sub>n</sub> = x<sub>n+1</sub> = x<sub>n+2</sub>; liczby są parami różne, więc nierówność jest ostra: a<sub>n+2</sub> &gt; a<sub>n</sub> + 2. Obie strony są całkowite, zatem a<sub>n+2</sub> ≥ a<sub>n</sub> + 3. Ponieważ a<sub>1</sub> = √(x<sub>1</sub> · 1/x<sub>1</sub>) = 1, po 1011 krokach dostajemy a<sub>2023</sub> ≥ 1 + 3 · 1011 = 3034.</p>
+      <p>Cały pomysł polega na tym, by porównywać a<sub>n+2</sub> z a<sub>n</sub>, a nie z a<sub>n+1</sub>: krok o jeden daje tylko a<sub>n+1</sub> ≥ a<sub>n</sub> + 1 (z równością możliwą), co prowadzi do słabszego 2023.</p>
+      <p class="zrodlo">Źródło: Międzynarodowa Olimpiada Matematyczna 2023, zadanie 4 (<a href="https://artofproblemsolving.com/wiki/index.php/2023_IMO_Problems/Problem_4">AoPS Wiki</a>, <a href="https://web.evanchen.cc/exams/IMO-2023-notes.pdf">notatki Evana Chena</a>).</p>
+    </details>
+    <div class="do-rozwiazania">
+      <p>Wykaż, że dla każdej liczby naturalnej n wszystkie pierwiastki wielomianu</p>
+      <p class="wzor">P<sub>n</sub>(x) = ∑<sub>k=0</sub><sup>n</sup> 2<sup>k(n−k)</sup> x<sup>k</sup></p>
+      <p>są liczbami rzeczywistymi.</p>
+    </div>
+  </section>
+
+  <section id="ksiazka">
+    <h2>Książka tygodnia</h2>
+    <article class="news">
+      <h3>Joseph H. Silverman, „The Arithmetic of Elliptic Curves” (2. wyd.)</h3>
+      <p class="zrodlo"><a href="https://link.springer.com/book/10.1007/978-0-387-09494-6">Springer, Graduate Texts in Mathematics 106</a>, 2009 · <a href="https://www.math.brown.edu/johsilve/AECHome.html">strona autora (errata, materiały)</a></p>
+      <p><strong>O czym jest.</strong> Standardowy podręcznik arytmetyki krzywych eliptycznych: od krzywych algebraicznych i prawa grupowego, przez grupę formalną, krzywe nad ciałami skończonymi, nad ℂ i nad ciałami lokalnymi, po twierdzenie Mordella–Weila, wysokości, punkty całkowite (Siegel) i obliczanie grupy Mordella–Weila przez spadek i grupy Selmera i Sza. Drugie wydanie uzupełnia m.in. rozdział o algorytmach; dodatki szkicują to, czego w tekście głównym nie ma, w tym hipotezę BSD.</p>
+      <p><strong>Dla kogo.</strong> Dla kogoś po kursie algebry przemiennej i teorii Galois; trochę geometrii algebraicznej pomaga, ale Silverman podaje minimum w dwóch pierwszych rozdziałach. Kohomologii Galois uczy się „po drodze” w rozdziale o spadku.</p>
+      <p><strong>Dlaczego warto.</strong> W tym tygodniu ogłoszono dowód części BSD o randze. Żeby wiedzieć, czym są ranga, grupa Sza i grupa Selmera – i dlaczego skończoność Sza, dowodzona w pracy towarzyszącej OpenAI, jest osobnym wielkim problemem – trzeba przeczytać właśnie rozdziały VIII i X tej książki. Po Hindrym–Silvermanie z nr 4 to naturalny krok w stronę konkretu.</p>
+      <p><strong>Jak czytać.</strong> Rozdziały I–II przejrzeć, III (geometria krzywych eliptycznych) przeczytać dokładnie, potem od razu VII, VIII i X; rozdziały IV (grupa formalna) i VI (krzywe nad ℂ) można odłożyć na później. Ćwiczenia są dobre i warto robić choć część.</p>
+    </article>
+  </section>
+
+  <section id="warto-przeczytac">
+    <h2>Warto przeczytać</h2>
+    <ul class="lektury">
+      <li><a href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/">The Year Mathematics Changed Forever</a> <span class="zrodlo">· Emily Buder, Quanta Magazine</span> <span class="czas">10 min (plus film)</span><br>
+        Osobista relacja autorki corocznego filmu Quanty o tym, jak przez cztery miesiące produkcji temat zmieniał się jej co tydzień pod rękami.</li>
+      <li><a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</a> <span class="zrodlo">· Erica Klarreich, Quanta Magazine</span> <span class="czas">15 min</span><br>
+        Co dzieje się z informatyką teoretyczną dwa miesiące po tym, jak OpenAI i Anthropic niezależnie obaliły hipotezę czasu wykładniczego (ETH), na której stały setki wyników o dolnych ograniczeniach.</li>
+    </ul>
+  </section>
+
+  <aside class="cytat">
+    <blockquote>…a conjecture of such beauty that I think Wiles could not resist it.</blockquote>
+    <p>Peter Sarnak (Princeton) o hipotezie Bircha i Swinnertona-Dyera, cytowany przez Konstantina Kakaesa, „OpenAI claims another Millennium Prize Problem”, Quanta Magazine, 21 grudnia 2026</p>
+  </aside>
+
+</main>
+</body>
+</html>
